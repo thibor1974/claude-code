@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-11-27 17:51:24 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-11-28 23:59:43 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 182
 - **Channels:** 396
@@ -397,7 +397,7 @@ Generated on 2026-11-27 17:51:24 CET by `list_operators.py` from the Red Hat Eco
 | `vcp-operator` | Venafi Control Plane Operator | alpha | 1.0.0 | 2026-02-23 |
 |  |  | stable *(default)* | 1.11.0 | 2026-11-04 |
 | `vfunction-server-operator` | vFunction Operator | stable *(default)* | 5.1.2245 | 2026-11-26 |
-| `victoriametrics-operator` | VictoriaMetrics Operator | beta *(default)* | 0.75.2 | 2026-11-04 |
+| `victoriametrics-operator` | VictoriaMetrics Operator | beta *(default)* | 0.76.0 | 2026-11-27 |
 |  |  | stable | 0.68.5 | 2026-05-27 |
 | `wave` | Wave | stable *(default)* | 3.5.0 | 2026-10-16 |
 | `xspc-operator` | HPE XP Storage Plug-in for Containers | stable *(default)* | 1.18.3 | 2026-08-20 |

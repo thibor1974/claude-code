@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-11-27 17:51:27 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-11-28 23:59:46 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 322
 - **Channels:** 531
@@ -101,8 +101,8 @@ Generated on 2026-11-27 17:51:27 CET by `list_operators.py` from the Red Hat Eco
 | `apicurio-api-controller` | Apicurio API Controller | 0.x *(default)* | 0.0.1 | 2026-03-20 |
 | `apicurio-registry` | Apicurio Registry Operator | 2.x *(default)* | 1.1.3-v2.6.4.final | 2026-03-20 |
 | `apicurio-registry-3` | Apicurio Registry 3 | 3.2.x | 3.2.6 | 2026-08-04 |
-|  |  | 3.3.x | 3.3.5 | 2026-11-26 |
-|  |  | 3.x *(default)* | 3.3.5 | 2026-11-26 |
+|  |  | 3.3.x | 3.3.6 | 2026-11-28 |
+|  |  | 3.x *(default)* | 3.3.6 | 2026-11-28 |
 | `apicurito` | API Designer | 1.0.x | 1.0.3 | 2026-03-20 |
 |  |  | candidate | 1.0.3 | 2026-03-20 |
 |  |  | latest *(default)* | 1.0.3 | 2026-03-20 |
@@ -188,7 +188,7 @@ Generated on 2026-11-27 17:51:27 CET by `list_operators.py` from the Red Hat Eco
 | `deployment-validation-operator` | Deployment Validation Operator | alpha *(default)* | 0.7.12 | 2026-03-20 |
 | `devopsinabox` | Devops-in-a-box | alpha *(default)* | 0.0.45 | 2026-03-20 |
 | `dns-operator` | DNS Operator | stable *(default)* | 0.6.0 | 2026-03-20 |
-| `dotvirt-operator` | dotvirt operator | stable-v0 *(default)* | 0.2.5 | 2026-11-23 |
+| `dotvirt-operator` | dotvirt operator | stable-v0 *(default)* | 0.2.6 | 2026-11-28 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
 | `eclipse-amlen-operator` | eclipse-amlen-operator | alpha *(default)* | 1.0.0 | 2026-03-20 |
 |  |  | stable | 1.1.3 | 2026-03-20 |
@@ -365,7 +365,7 @@ Generated on 2026-11-27 17:51:27 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.0.28 | 2026-03-20 |
 | `oc-mirror` | oc-mirror Operator | alpha *(default)* | 0.1.13 | 2026-11-26 |
 | `oci-ccm-operator` | oci-ccm-operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
-| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.36 | 2026-11-25 |
+| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.37 | 2026-11-28 |
 | `odoo-operator` | Odoo Operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `openclaw-operator` | OpenClaw Operator | stable *(default)* | 0.40.0 | 2026-09-07 |
 | `opendatahub-operator` | Open Data Hub Operator | fast | 2.35.0 | 2026-09-03 |
@@ -462,9 +462,9 @@ Generated on 2026-11-27 17:51:27 CET by `list_operators.py` from the Red Hat Eco
 | `sosreport-operator` | sosreport-operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `spark-helm-operator` | Spark Helm Operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `special-resource-operator` | Special Resource Operator | alpha *(default)* | 4.9.0 | 2026-03-20 |
-| `stackgres-community` | StackGres | candidate | 1.19.4 | 2026-11-27 |
-|  |  | fast | 1.19.4 | 2026-11-27 |
-|  |  | stable *(default)* | 1.19.4 | 2026-11-27 |
+| `stackgres-community` | StackGres | candidate | 1.19.5 | 2026-11-27 |
+|  |  | fast | 1.19.5 | 2026-11-27 |
+|  |  | stable *(default)* | 1.19.5 | 2026-11-27 |
 | `storage-based-remediation` | Storage-Based Remediation - Community Edition | stable *(default)* | 0.3.0 | 2026-06-19 |
 | `strimzi-kafka-operator` | Strimzi | stable | 0.51.0 | 2026-03-20 |
 |  |  | strimzi-0.23.x | 0.23.0 | 2026-03-20 |
@@ -536,7 +536,7 @@ Generated on 2026-11-27 17:51:27 CET by `list_operators.py` from the Red Hat Eco
 | `vault-config-operator` | Vault Config Operator | alpha *(default)* | 1.0.4 | 2026-10-18 |
 | `verticadb-operator` | VerticaDB Operator | stable | 1.11.2 | 2026-03-20 |
 |  |  | v2-stable *(default)* | 26.2.2-0 | 2026-09-03 |
-| `victoriametrics-operator` | VictoriaMetrics Operator | beta *(default)* | 0.75.2 | 2026-10-29 |
+| `victoriametrics-operator` | VictoriaMetrics Operator | beta *(default)* | 0.76.0 | 2026-11-28 |
 |  |  | stable | 0.68.5 | 2026-05-29 |
 | `volume-expander-operator` | Volume Expander Operator | alpha *(default)* | 0.3.6 | 2026-03-20 |
 | `wandb-operator` | Weights & Biases Operator | stable *(default)* | 1.23.6 | 2026-11-25 |
