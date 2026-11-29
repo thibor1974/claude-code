@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-11-28 23:59:43 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 182
 - **Channels:** 396
@@ -29,7 +29,7 @@ Generated on 2026-11-28 23:59:43 CET by `list_operators.py` from the Red Hat Eco
 | `appian-operator` | Appian operator | alpha *(default)* | 0.218.0 | 2026-10-26 |
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.3 | 2026-10-30 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.941 | 2026-10-15 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 2.2.5 | 2026-11-23 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.0.0 | 2026-11-29 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-02-23 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-02-23 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-02-23 |
@@ -367,7 +367,7 @@ Generated on 2026-11-28 23:59:43 CET by `list_operators.py` from the Red Hat Eco
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
-|  |  | candidate-v3 *(default)* | 3.2.0-rc5 | 2026-11-26 |
+|  |  | candidate-v3 *(default)* | 3.2.0-rc6 | 2026-11-29 |
 |  |  | fast-v3 | 3.1.1 | 2026-10-13 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
 |  |  | release-0.1 *(default)* | 0.1.8 | 2026-09-17 |
