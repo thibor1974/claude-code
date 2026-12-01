@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-01 08:57:35 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 152
-- **Channels:** 474
+- **Channels:** 469
 - **redhat-operators:** 152 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -16,8 +16,8 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | threescale-mas | 0.11.8-mas | 2026-01-16 |
 | `advanced-cluster-management` | Advanced Cluster Management for Kubernetes | release-2.16 | 2.16.7 | 2026-11-14 |
 |  |  | release-2.17 | 2.17.4 | 2026-11-06 |
-|  |  | release-5.0 *(default)* | 5.0.0 | 2026-11-07 |
-|  |  | stable-5.0 | 5.0.0 | 2026-11-07 |
+|  |  | release-5.0 *(default)* | 5.0.1 | 2026-12-01 |
+|  |  | stable-5.0 | 5.0.1 | 2026-12-01 |
 | `agent-sandbox-operator` | Red Hat build of Agent Sandbox | preview-0.9 *(default)* | 0.9.0 | 2026-06-25 |
 | `amq-broker-rhel8` | Red Hat Integration - AMQ Broker for RHEL 8 (Multiarch) | 7.10.x | 7.10.7-opr-1 | 2026-01-15 |
 |  |  | 7.11.x | 7.11.8-opr-1 | 2026-01-15 |
@@ -76,7 +76,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 | `automation-orchestrator-operator` | Automation Orchestrator Operator | early-access | 2026.8.1795693421 | 2026-11-26 |
 |  |  | stable *(default)* | 2026.8.1795521034 | 2026-11-25 |
 | `automation-portal-operator` | Ansible automation portal (Technology Preview) | fast *(default)* | 2.3.20261123 | 2026-11-24 |
-| `aws-efs-csi-driver-operator` | AWS EFS CSI Driver Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `aws-efs-csi-driver-operator` | AWS EFS CSI Driver Operator | stable *(default)* | 4.22.0-202611240145 | 2026-11-30 |
 | `aws-load-balancer-operator` | AWS Load Balancer Operator | stable-v1 *(default)* | 1.3.4 | 2026-11-12 |
 |  |  | stable-v1.1 | 1.1.1 | 2026-05-11 |
 |  |  | stable-v1.2 | 1.2.1 | 2026-10-21 |
@@ -97,7 +97,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-6.7 *(default)* | 6.7.0 | 2026-11-04 |
 | `cluster-observability-operator` | Cluster Observability Operator | fast | 1.5.5 | 2026-11-05 |
 |  |  | stable *(default)* | 1.5.5 | 2026-11-05 |
-| `clusterresourceoverride` | ClusterResourceOverride Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `clusterresourceoverride` | ClusterResourceOverride Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `compliance-operator` | Compliance Operator | 4.7 | 0.1.32 | 2026-03-31 |
 |  |  | release-0.1 | 0.1.61 | 2026-03-31 |
 |  |  | stable *(default)* | 1.10.1 | 2026-11-06 |
@@ -114,9 +114,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.14 | 3.14.10 | 2026-11-11 |
 |  |  | stable-3.15 | 3.15.9 | 2026-11-11 |
 |  |  | stable-3.16 | 3.16.7 | 2026-11-11 |
-|  |  | stable-3.17 | 3.17.7 | 2026-11-11 |
-|  |  | stable-3.18 | 3.18.4 | 2026-11-25 |
-|  |  | stable-5.0 *(default)* | 5.0.0 | 2026-11-25 |
+|  |  | stable-3.17 | 3.17.8 | 2026-12-01 |
 | `costmanagement-metrics-operator` | Cost Management Metrics Operator | stable *(default)* | 4.5.1 | 2026-11-04 |
 | `cryostat-operator` | Red Hat build of Cryostat | stable *(default)* | 4.2.0+16 | 2026-11-25 |
 | `datagrid` | Data Grid | 8.2.x | 8.2.8 | 2026-01-15 |
@@ -145,8 +143,8 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 3.20 | 3.20.2 | 2026-10-30 |
 |  |  | 3.21 | 3.21.2 | 2026-10-30 |
 |  |  | stable *(default)* | 3.21.2 | 2026-10-30 |
-| `gcp-filestore-csi-driver-operator` | GCP Filestore CSI Driver Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
-| `ingress-node-firewall` | Ingress Node Firewall Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `gcp-filestore-csi-driver-operator` | GCP Filestore CSI Driver Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
+| `ingress-node-firewall` | Ingress Node Firewall Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `job-set` | Job Set Operator | stable-v1.0 *(default)* | 1.0.1 | 2026-09-24 |
 | `jws-operator` | WebServer | alpha *(default)* | 2.3.4 | 2026-10-27 |
 | `kernel-module-management` | Kernel Module Management | release-2.0 | 2.0.2 | 2026-03-24 |
@@ -169,7 +167,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 2.7.1 | 2026-10-01 |
 | `kiali-ossm` | Kiali Operator | candidate | 2.1.2 | 2026-02-10 |
 |  |  | stable *(default)* | 2.33.1 | 2026-10-29 |
-| `kubernetes-nmstate-operator` | Kubernetes NMState Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `kubernetes-nmstate-operator` | Kubernetes NMState Operator | stable *(default)* | 4.22.0-202611240145 | 2026-11-30 |
 | `kubevirt-hyperconverged` | OpenShift Virtualization | candidate | 4.22.17 | 2026-11-02 |
 |  |  | stable *(default)* | 4.22.16 | 2026-11-11 |
 | `kueue-operator` | Red Hat build of Kueue | stable-v1.3 | 1.3.2 | 2026-09-03 |
@@ -181,7 +179,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 | `lightspeed-operator` | OpenShift Lightspeed Operator | alpha | 2.0.1 | 2026-11-11 |
 |  |  | stable *(default)* | 2.0.1 | 2026-11-11 |
 | `limitador-operator` | Limitador Operator | stable *(default)* | 1.4.3 | 2026-10-15 |
-| `local-storage-operator` | Local Storage | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `local-storage-operator` | Local Storage | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `logic-operator` | OpenShift Serverless Logic Operator | stable *(default)* | 1.39.2 | 2026-11-03 |
 |  |  | stable-1.37 | 1.37.6 | 2026-11-03 |
 |  |  | stable-1.38 | 1.38.4 | 2026-11-03 |
@@ -195,7 +193,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 | `mcg-operator` | NooBaa Operator | stable-4.21 | 4.21.17-rhodf | 2026-11-29 |
 |  |  | stable-4.22 *(default)* | 4.22.11-rhodf | 2026-11-29 |
 | `mcp-gateway` | MCP Gateway Operator (Tech Preview) | preview *(default)* | 0.7.1 | 2026-06-25 |
-| `metallb-operator` | MetalLB Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `metallb-operator` | MetalLB Operator | stable *(default)* | 4.22.0-202611232143 | 2026-11-30 |
 | `model-validation-operator` | Model Validation Operator | tech-preview *(default)* | 0.1.4 | 2026-11-04 |
 | `mta-operator` | Migration Toolkit for Applications Operator | stable-v6.0 | 6.0.3 | 2026-01-16 |
 |  |  | stable-v6.1 | 6.1.4 | 2026-01-16 |
@@ -205,7 +203,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v7.2 | 7.2.3 | 2026-01-16 |
 |  |  | stable-v7.3 | 7.3.2 | 2026-01-16 |
 |  |  | stable-v8.0 | 8.0.1 | 2026-01-16 |
-|  |  | stable-v8.3 *(default)* | 8.3.3 | 2026-10-28 |
+|  |  | stable-v8.3 *(default)* | 8.3.4 | 2026-11-30 |
 | `mtr-operator` | Migration Toolkit for Runtimes Operator | alpha *(default)* | 1.2.7 | 2026-01-15 |
 | `mtv-operator` | Migration Toolkit for Virtualization Operator | release-v2.11 | 2.11.7 | 2026-06-08 |
 |  |  | release-v2.12 *(default)* | 2.12.11 | 2026-11-26 |
@@ -213,12 +211,11 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 | `multiarch-tuning-operator` | Multiarch Tuning Operator | stable *(default)* | 1.4.0 | 2026-10-28 |
 | `multicluster-engine` | multicluster engine for Kubernetes | stable-2.11 | 2.11.8 | 2026-11-14 |
 |  |  | stable-2.17 | 2.17.4 | 2026-11-06 |
-|  |  | stable-5.0 *(default)* | 5.0.0 | 2026-11-07 |
-| `multicluster-global-hub-operator-rh` | Multicluster Global Hub Operator | release-1.8 | 1.8.2 | 2026-10-01 |
-|  |  | release-5.0 *(default)* | 5.0.0 | 2026-11-04 |
+|  |  | stable-5.0 *(default)* | 5.0.1 | 2026-11-30 |
+| `multicluster-global-hub-operator-rh` | Multicluster Global Hub Operator | release-1.8 *(default)* | 1.8.3 | 2026-12-01 |
 | `netobserv-operator` | Network Observability | stable *(default)* | 2.0.0 | 2026-10-21 |
 |  |  | v1.0.x | 1.3.0 | 2026-02-18 |
-| `nfd` | Node Feature Discovery Operator | stable *(default)* | 4.22.0-202611040403 | 2026-11-06 |
+| `nfd` | Node Feature Discovery Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `node-healthcheck-operator` | Node Health Check Operator | stable *(default)* | 0.12.1 | 2026-08-12 |
 | `node-maintenance-operator` | Node Maintenance Operator | stable *(default)* | 5.7.1 | 2026-08-12 |
 | `node-observability-operator` | Node Observability Operator | alpha *(default)* | 0.2.0 | 2026-01-15 |
@@ -256,9 +253,10 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 | `openshift-builds-operator` | Builds for Red Hat OpenShift Operator | builds-1.8 | 1.8.3 | 2026-10-25 |
 |  |  | builds-1.9 | 1.9.2 | 2026-10-25 |
 |  |  | latest *(default)* | 1.9.2 | 2026-10-25 |
-| `openshift-cert-manager-operator` | cert-manager Operator for Red Hat OpenShift | stable-v1 *(default)* | 1.20.1 | 2026-09-29 |
+| `openshift-cert-manager-operator` | cert-manager Operator for Red Hat OpenShift | stable-v1 *(default)* | 1.21.0 | 2026-11-30 |
 |  |  | stable-v1.19 | 1.19.2 | 2026-09-03 |
 |  |  | stable-v1.20 | 1.20.1 | 2026-09-29 |
+|  |  | stable-v1.21 | 1.21.0 | 2026-11-30 |
 | `openshift-custom-metrics-autoscaler-operator` | Custom Metrics Autoscaler | stable *(default)* | 2.19.0-4 | 2026-09-23 |
 | `openshift-external-secrets-operator` | External Secrets Operator for Red Hat OpenShift | stable-v1 *(default)* | 1.3.0 | 2026-11-24 |
 |  |  | stable-v1.0 | 1.0.1 | 2026-07-16 |
@@ -279,24 +277,24 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | gitops-1.17 | 1.17.5 | 2026-03-26 |
 |  |  | gitops-1.18 | 1.18.6 | 2026-05-26 |
 |  |  | gitops-1.19 | 1.19.7 | 2026-09-03 |
-|  |  | gitops-1.20 | 1.20.12 | 2026-11-24 |
-|  |  | gitops-1.21 | 1.21.8 | 2026-11-24 |
-|  |  | gitops-1.22 | 1.22.4 | 2026-11-24 |
-|  |  | latest *(default)* | 1.22.4 | 2026-11-24 |
-| `openshift-pipelines-operator-rh` | Red Hat OpenShift Pipelines | latest *(default)* | 1.24.3 | 2026-10-31 |
+|  |  | gitops-1.20 | 1.20.13 | 2026-11-30 |
+|  |  | gitops-1.21 | 1.21.9 | 2026-11-30 |
+|  |  | gitops-1.22 | 1.22.5 | 2026-11-30 |
+|  |  | latest *(default)* | 1.22.5 | 2026-11-30 |
+| `openshift-pipelines-operator-rh` | Red Hat OpenShift Pipelines | latest *(default)* | 1.24.4 | 2026-11-30 |
 |  |  | pipelines-1.21 | 1.21.3 | 2026-07-09 |
 |  |  | pipelines-1.22 | 1.22.7 | 2026-10-13 |
 |  |  | pipelines-1.23 | 1.23.4 | 2026-11-02 |
-|  |  | pipelines-1.24 | 1.24.3 | 2026-10-31 |
+|  |  | pipelines-1.24 | 1.24.4 | 2026-11-30 |
 | `openshift-secondary-scheduler-operator` | Secondary Scheduler Operator for Red Hat OpenShift | stable *(default)* | 1.6.1 | 2026-11-04 |
 | `openshift-zero-trust-workload-identity-manager` | Zero Trust Workload Identity Manager | stable-v1 *(default)* | 1.1.3 | 2026-11-03 |
 | `openstack-operator` | OpenStack | stable-v1.0 *(default)* | 1.24.0 | 2026-11-24 |
-| `opentelemetry-product` | Red Hat build of OpenTelemetry | stable *(default)* | 0.158.0-202611041238 | 2026-11-05 |
-| `pf-status-relay-operator` | pf-status-relay-operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `opentelemetry-product` | Red Hat build of OpenTelemetry | stable *(default)* | 0.158.0-202611240509 | 2026-11-30 |
+| `pf-status-relay-operator` | pf-status-relay-operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `policy-controller-operator` | Policy Controller Operator | stable *(default)* | 1.1.2 | 2026-11-10 |
 |  |  | stable-v1.0 | 1.0.4 | 2026-11-11 |
 |  |  | stable-v1.1 | 1.1.2 | 2026-11-10 |
-| `ptp-operator` | PTP Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `ptp-operator` | PTP Operator | stable *(default)* | 4.22.0-202611232143 | 2026-11-30 |
 | `quay-bridge-operator` | Quay Bridge Operator | quay-v3.4 | 3.4.7 | 2026-02-24 |
 |  |  | quay-v3.5 | 3.5.7 | 2026-02-24 |
 |  |  | stable-3.6 | 3.6.10 | 2026-02-24 |
@@ -309,9 +307,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.14 | 3.14.10 | 2026-11-11 |
 |  |  | stable-3.15 | 3.15.9 | 2026-11-11 |
 |  |  | stable-3.16 | 3.16.7 | 2026-11-11 |
-|  |  | stable-3.17 | 3.17.7 | 2026-11-11 |
-|  |  | stable-3.18 | 3.18.4 | 2026-11-25 |
-|  |  | stable-5.0 *(default)* | 5.0.0 | 2026-11-25 |
+|  |  | stable-3.17 | 3.17.8 | 2026-12-01 |
 | `quay-operator` | Red Hat Quay | quay-v3.4 | 3.4.7 | 2026-02-24 |
 |  |  | quay-v3.5 | 3.5.7 | 2026-02-24 |
 |  |  | stable-3.6 | 3.6.10 | 2026-02-24 |
@@ -324,8 +320,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.14 | 3.14.10 | 2026-11-11 |
 |  |  | stable-3.15 | 3.15.9 | 2026-11-11 |
 |  |  | stable-3.16 | 3.16.7 | 2026-11-11 |
-|  |  | stable-3.17 | 3.17.7 | 2026-11-11 |
-|  |  | stable-3.18 | 3.18.4 | 2026-11-25 |
+|  |  | stable-3.17 | 3.17.8 | 2026-12-01 |
 |  |  | stable-5.0 *(default)* | 5.0.0 | 2026-11-25 |
 | `recipe` | Recipe | stable-4.21 | 4.21.17-rhodf | 2026-11-29 |
 |  |  | stable-4.22 *(default)* | 4.22.11-rhodf | 2026-11-29 |
@@ -430,7 +425,7 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.13.1 | 2026-07-27 |
 |  |  | stable-1.2 | 1.2.2 | 2026-01-16 |
 |  |  | stable-1.3 | 1.3.3 | 2026-01-16 |
-| `secrets-store-csi-driver-operator` | Secrets Store CSI Driver Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `secrets-store-csi-driver-operator` | Secrets Store CSI Driver Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `security-profiles-operator` | Security Profiles Operator | release-alpha-rhel-8 *(default)* | 1.0.1 | 2026-11-10 |
 | `self-node-remediation` | Self Node Remediation Operator | stable *(default)* | 0.13.1 | 2026-08-12 |
 | `serverless-operator` | Red Hat OpenShift Serverless | stable *(default)* | 1.37.3 | 2026-11-05 |
@@ -466,19 +461,19 @@ Generated on 2026-11-30 00:23:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-2.0 | 2.0.1-rh-4 | 2026-01-16 |
 |  |  | stable-2.1 | 2.1.4-rh-3 | 2026-05-12 |
 |  |  | stable-2.2 | 2.2.4-rh-2 | 2026-11-04 |
-| `smb-csi-driver-operator` | CIFS/SMB CSI Driver Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
-| `sriov-network-operator` | SR-IOV Network Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `smb-csi-driver-operator` | CIFS/SMB CSI Driver Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
+| `sriov-network-operator` | SR-IOV Network Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `storage-based-remediation` | Storage-Based Remediation Operator | stable *(default)* | 0.3.1 | 2026-08-12 |
 | `submariner` | Submariner | stable-0.24 | 0.24.1 | 2026-09-03 |
 |  |  | stable-0.25 *(default)* | 0.25.0 | 2026-11-04 |
-| `support-log-gather-operator` | support log gather | tech-preview *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `support-log-gather-operator` | support log gather | tech-preview *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `tang-operator` | NBDE Tang Server | alpha *(default)* | 1.0.0 | 2026-01-15 |
 |  |  | stable | 1.0.3 | 2026-01-16 |
 | `tempo-product` | Tempo Operator | stable *(default)* | 0.22.0-5 | 2026-11-03 |
 | `topology-aware-lifecycle-manager` | Topology Aware Lifecycle Manager | 4.22 | 4.22.2 | 2026-11-04 |
 |  |  | stable *(default)* | 4.22.2 | 2026-11-04 |
 | `trustee-operator` | Red Hat build of Trustee | stable *(default)* | 1.2.1 | 2026-07-21 |
-| `vertical-pod-autoscaler` | Vertical Pod Autoscaler Operator | stable *(default)* | 4.22.0-202611031655 | 2026-11-06 |
+| `vertical-pod-autoscaler` | Vertical Pod Autoscaler Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `volsync-product` | VolSync | stable *(default)* | 0.17.1 | 2026-10-27 |
 |  |  | stable-0.15 | 0.15.4 | 2026-10-27 |
 |  |  | stable-0.16 | 0.16.3 | 2026-10-27 |

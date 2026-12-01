@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-11-30 00:23:33 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 322
-- **Channels:** 531
-- **community-operators:** 322 operators
+- **Operators:** 323
+- **Channels:** 532
+- **community-operators:** 323 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -20,7 +20,7 @@ Generated on 2026-11-30 00:23:33 CET by `list_operators.py` from the Red Hat Eco
 | `ack-apigatewayv2-controller` | AWS Controllers for Kubernetes - Amazon API Gateway v2 | alpha *(default)* | 1.9.0 | 2026-11-11 |
 | `ack-applicationautoscaling-controller` | AWS Controllers for Kubernetes - Amazon Application Auto Scaling | alpha *(default)* | 1.10.0 | 2026-11-11 |
 | `ack-athena-controller` | AWS Controllers for Kubernetes - Amazon Athena | alpha *(default)* | 1.11.1 | 2026-11-25 |
-| `ack-autoscaling-controller` | AWS Controllers for Kubernetes - Amazon EC2 Auto Scaling | alpha *(default)* | 1.6.0 | 2026-11-11 |
+| `ack-autoscaling-controller` | AWS Controllers for Kubernetes - Amazon EC2 Auto Scaling | alpha *(default)* | 1.7.0 | 2026-12-01 |
 | `ack-backup-controller` | AWS Controllers for Kubernetes - Amazon Backup | alpha *(default)* | 1.6.0 | 2026-11-11 |
 | `ack-bedrock-controller` | AWS Controllers for Kubernetes - Amazon Bedrock | alpha *(default)* | 1.7.0 | 2026-11-11 |
 | `ack-bedrockagent-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent | alpha *(default)* | 1.7.0 | 2026-11-11 |
@@ -42,7 +42,7 @@ Generated on 2026-11-30 00:23:33 CET by `list_operators.py` from the Red Hat Eco
 | `ack-efs-controller` | AWS Controllers for Kubernetes - Amazon Elastic File System (Amazon EFS) | alpha *(default)* | 1.9.0 | 2026-11-12 |
 | `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.27.0 | 2026-11-13 |
 | `ack-elasticache-controller` | AWS Controllers for Kubernetes - Amazon ElastiCache | alpha *(default)* | 1.13.0 | 2026-11-11 |
-| `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.10.0 | 2026-11-13 |
+| `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.11.0 | 2026-11-30 |
 | `ack-emr-controller` | AWS Controllers for Kubernetes - Amazon EMR | alpha *(default)* | 0.5.0 | 2026-11-14 |
 | `ack-emrcontainers-controller` | AWS Controllers for Kubernetes - Amazon EMR on EKS | alpha *(default)* | 1.10.0 | 2026-11-13 |
 | `ack-emrserverless-controller` | AWS Controllers for Kubernetes - Amazon EMR Serverless | alpha *(default)* | 1.5.0 | 2026-11-13 |
@@ -189,6 +189,7 @@ Generated on 2026-11-30 00:23:33 CET by `list_operators.py` from the Red Hat Eco
 | `devopsinabox` | Devops-in-a-box | alpha *(default)* | 0.0.45 | 2026-03-20 |
 | `dns-operator` | DNS Operator | stable *(default)* | 0.6.0 | 2026-03-20 |
 | `dotvirt-operator` | dotvirt operator | stable-v0 *(default)* | 0.2.6 | 2026-11-28 |
+| `dx-delivery-operator` | DX Delivery Operator | alpha *(default)* | 0.17.0 | 2026-11-30 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
 | `eclipse-amlen-operator` | eclipse-amlen-operator | alpha *(default)* | 1.0.0 | 2026-03-20 |
 |  |  | stable | 1.1.3 | 2026-03-20 |
@@ -280,7 +281,7 @@ Generated on 2026-11-30 00:23:33 CET by `list_operators.py` from the Red Hat Eco
 | `kollect` | Kollect | stable *(default)* | 0.18.0 | 2026-08-19 |
 | `konflux-operator` | Konflux | candidate-v0.0 | 0.0.15-rc.7 | 2026-07-29 |
 |  |  | candidate-v0.1 | 0.1.13-rc.0 | 2026-07-29 |
-|  |  | candidate-v0.2 | 0.2.3-rc.10 | 2026-11-23 |
+|  |  | candidate-v0.2 | 0.2.3-rc.11 | 2026-11-30 |
 |  |  | stable-v0.0 | 0.0.14 | 2026-07-29 |
 |  |  | stable-v0.1 | 0.1.13 | 2026-07-29 |
 |  |  | stable-v0.2 *(default)* | 0.2.2 | 2026-09-08 |
@@ -436,7 +437,7 @@ Generated on 2026-11-30 00:23:33 CET by `list_operators.py` from the Red Hat Eco
 | `service-binding-operator` | Service Binding Operator | beta | 0.10.0 | 2026-03-20 |
 |  |  | candidate | 0.11.0 | 2026-03-20 |
 |  |  | stable *(default)* | 1.4.0 | 2026-03-20 |
-| `shellwarden-operator` | Denegra Shellwarden for NVIDIA OpenShell | alpha *(default)* | 0.1.2 | 2026-11-13 |
+| `shellwarden-operator` | Denegra Shellwarden for OpenShell | alpha *(default)* | 0.1.3 | 2026-11-30 |
 | `shiftwise-operator` | ShiftWise Operator | stable *(default)* | 1.0.14 | 2026-10-28 |
 | `sigstore-helm-operator` | sigstore | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `silicom-sts-operator` | Silicom STS Operator | alpha *(default)* | 0.0.6 | 2026-03-20 |
@@ -462,9 +463,9 @@ Generated on 2026-11-30 00:23:33 CET by `list_operators.py` from the Red Hat Eco
 | `sosreport-operator` | sosreport-operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `spark-helm-operator` | Spark Helm Operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `special-resource-operator` | Special Resource Operator | alpha *(default)* | 4.9.0 | 2026-03-20 |
-| `stackgres-community` | StackGres | candidate | 1.19.5 | 2026-11-27 |
-|  |  | fast | 1.19.5 | 2026-11-27 |
-|  |  | stable *(default)* | 1.19.5 | 2026-11-27 |
+| `stackgres-community` | StackGres | candidate | 1.19.6 | 2026-11-30 |
+|  |  | fast | 1.19.6 | 2026-11-30 |
+|  |  | stable *(default)* | 1.19.6 | 2026-11-30 |
 | `storage-based-remediation` | Storage-Based Remediation - Community Edition | stable *(default)* | 0.3.0 | 2026-06-19 |
 | `strimzi-kafka-operator` | Strimzi | stable | 0.51.0 | 2026-03-20 |
 |  |  | strimzi-0.23.x | 0.23.0 | 2026-03-20 |

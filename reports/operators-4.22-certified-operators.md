@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-01 08:57:42 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 182
 - **Channels:** 396
@@ -29,7 +29,7 @@ Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Eco
 | `appian-operator` | Appian operator | alpha *(default)* | 0.218.0 | 2026-10-26 |
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.3 | 2026-10-30 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.941 | 2026-10-15 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.0.0 | 2026-11-29 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.2.0 | 2026-12-01 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-02-23 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-02-23 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-02-23 |
@@ -41,8 +41,8 @@ Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 1.16 *(default)* | 1.16.16+xf0717b8 | 2026-02-23 |
 | `cisco-intersight` | Cisco Intersight | stable *(default)* | 1.0.5 | 2026-11-11 |
 | `clife` | Isovalent Networking for Kubernetes | 1.16 | 1.16.23-cee.1 | 2026-08-05 |
-|  |  | 1.17 | 1.17.21-cee.1 | 2026-11-02 |
-|  |  | 1.18 | 1.18.15-cee.1 | 2026-10-29 |
+|  |  | 1.17 | 1.17.22-cee.1 | 2026-11-30 |
+|  |  | 1.18 | 1.18.17-cee.1 | 2026-12-01 |
 |  |  | 1.19 *(default)* | 1.19.9-cee.1 | 2026-11-02 |
 | `cloud-native-postgresql` | EDB Postgres for Kubernetes | candidate | 1.31.0-rc1 | 2026-11-26 |
 |  |  | fast *(default)* | 1.30.2 | 2026-11-20 |
@@ -188,7 +188,7 @@ Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Eco
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
 |  |  | stable *(default)* | 0.27.0 | 2026-11-10 |
 | `ipm-controller` | Intel® Infrastructure Power Manager | stable *(default)* | 26.11.0 | 2026-11-26 |
-| `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.11 | 2026-11-19 |
+| `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.12 | 2026-12-01 |
 | `k8s-triliovault` | Trilio for Kubernetes | 3.1.x | 3.1.3 | 2026-07-27 |
 |  |  | 4.0.x | 4.0.5 | 2026-07-27 |
 |  |  | 5.0.x | 5.0.4 | 2026-07-27 |
@@ -253,7 +253,7 @@ Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v1.6 *(default)* | 1.6.3 | 2026-10-07 |
 | `operator-aims-mobile` | AIMS Mobile Operator | alpha | 0.0.27 | 2026-08-21 |
 |  |  | stable *(default)* | 0.1.28 | 2026-11-26 |
-| `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.2 | 2026-09-04 |
+| `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.3 | 2026-12-01 |
 | `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.0 | 2026-09-12 |
 | `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.23.1 | 2026-10-08 |
 | `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-02 |
@@ -367,7 +367,7 @@ Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Eco
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
-|  |  | candidate-v3 *(default)* | 3.2.0-rc6 | 2026-11-29 |
+|  |  | candidate-v3 *(default)* | 3.2.0-rc7 | 2026-12-01 |
 |  |  | fast-v3 | 3.1.1 | 2026-10-13 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
 |  |  | release-0.1 *(default)* | 0.1.8 | 2026-09-17 |
@@ -392,7 +392,7 @@ Generated on 2026-11-30 00:23:30 CET by `list_operators.py` from the Red Hat Eco
 | `tvo-operator` | Trilio for OpenStack | 6.0.x *(default)* | 6.1.1 | 2026-02-23 |
 |  |  | 6.1.x | 6.1.13 | 2026-05-22 |
 |  |  | 6.2.x | 6.2.6 | 2026-11-19 |
-| `vast-csi-operator` | VAST CSI driver operator | stable *(default)* | 2.7.3 | 2026-10-28 |
+| `vast-csi-operator` | VAST CSI driver operator | stable *(default)* | 2.7.4 | 2026-11-30 |
 | `vault-secrets-operator` | Vault Secrets Operator | stable *(default)* | 2.0.0 | 2026-11-13 |
 | `vcp-operator` | Venafi Control Plane Operator | alpha | 1.0.0 | 2026-02-23 |
 |  |  | stable *(default)* | 1.11.0 | 2026-11-04 |
