@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-01 08:57:42 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 182
 - **Channels:** 396
@@ -28,7 +28,7 @@ Generated on 2026-12-01 08:57:42 CET by `list_operators.py` from the Red Hat Eco
 | `appdynamics-operator` | AppDynamics Operator for Kubernetes | alpha *(default)* | 24.7.0-861 | 2026-02-23 |
 | `appian-operator` | Appian operator | alpha *(default)* | 0.218.0 | 2026-10-26 |
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.3 | 2026-10-30 |
-| `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.941 | 2026-10-15 |
+| `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.2.0 | 2026-12-01 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-02-23 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-02-23 |
@@ -97,7 +97,7 @@ Generated on 2026-12-01 08:57:42 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 7.0 | 7.0.1 | 2026-11-19 |
 |  |  | stable | 6.0.0 | 2026-04-30 |
 | `edb-hcp-operator` | EDB Postgres AI | stable *(default)* | 2.3.0 | 2026-11-10 |
-| `edb-plugin-for-cnpg` | EDB Postgres® AI Plugin for CloudNativePG™ | preview *(default)* | 0.0.9 | 2026-11-09 |
+| `edb-plugin-for-cnpg` | EDB Postgres® AI Plugin for CloudNativePG™ | preview *(default)* | 0.0.10 | 2026-12-02 |
 | `eginnovations-operator` | eG Innovations Universal Agent Operator | beta *(default)* | 0.0.11 | 2026-02-23 |
 | `elasticsearch-eck-operator-certified` | Elasticsearch (ECK) Operator | stable *(default)* | 3.5.0 | 2026-08-04 |
 | `eqube-operator` | eQube® Operator | stable *(default)* | 1.0.4 | 2026-09-16 |
@@ -195,7 +195,7 @@ Generated on 2026-12-01 08:57:42 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 5.1.x | 5.1.2 | 2026-07-27 |
 |  |  | 5.2.x | 5.2.0 | 2026-07-27 |
 |  |  | 5.3.x | 5.3.1 | 2026-07-27 |
-|  |  | 5.4.x *(default)* | 5.4.1 | 2026-10-07 |
+|  |  | 5.4.x *(default)* | 5.4.2 | 2026-12-02 |
 | `kalybr-ent-operator` | Kalybr Enterprise operator | stable *(default)* | 0.2.0 | 2026-09-19 |
 | `kove-operator` | Kove:SDM™ Operator | stable *(default)* | 3.2.1 | 2026-11-23 |
 | `kubearmor-operator-certified` | Kubearmor Operator | alpha | 1.0.0 | 2026-02-23 |
@@ -367,7 +367,7 @@ Generated on 2026-12-01 08:57:42 CET by `list_operators.py` from the Red Hat Eco
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
-|  |  | candidate-v3 *(default)* | 3.2.0-rc7 | 2026-12-01 |
+|  |  | candidate-v3 *(default)* | 3.2.0-rc8 | 2026-12-02 |
 |  |  | fast-v3 | 3.1.1 | 2026-10-13 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
 |  |  | release-0.1 *(default)* | 0.1.8 | 2026-09-17 |
@@ -386,7 +386,7 @@ Generated on 2026-12-01 08:57:42 CET by `list_operators.py` from the Red Hat Eco
 | `tensormesh-platform` | Tensormesh Platform | stable *(default)* | 1.0.1 | 2026-10-27 |
 | `tigera-operator` | Tigera Operator v1.38 | release-v1.42 | 1.42.2 | 2026-06-12 |
 |  |  | release-v1.44 *(default)* | 1.44.0 | 2026-11-10 |
-| `trident-operator` | NetApp Trident | stable *(default)* | 26.10.1 | 2026-11-20 |
+| `trident-operator` | NetApp Trident | stable *(default)* | 26.10.2 | 2026-12-02 |
 | `trident-protect-operator` | NetApp Trident Protect | stable *(default)* | 26.10.0 | 2026-11-18 |
 | `truenas-csi` | TrueNAS CSI Driver | stable *(default)* | 1.1.2 | 2026-07-17 |
 | `tvo-operator` | Trilio for OpenStack | 6.0.x *(default)* | 6.1.1 | 2026-02-23 |

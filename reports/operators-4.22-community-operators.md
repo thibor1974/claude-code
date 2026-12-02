@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-02 15:40:42 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 323
-- **Channels:** 532
-- **community-operators:** 323 operators
+- **Operators:** 325
+- **Channels:** 534
+- **community-operators:** 325 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -15,7 +15,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 |  |  | threescale-2.12 | 0.9.0 | 2026-03-20 |
 |  |  | threescale-2.13 *(default)* | 0.10.1 | 2026-03-20 |
 | `ack-acm-controller` | AWS Controllers for Kubernetes - Amazon ACM | alpha *(default)* | 1.12.0 | 2026-11-11 |
-| `ack-acmpca-controller` | AWS Controllers for Kubernetes - Amazon ACM PCA | alpha *(default)* | 1.8.0 | 2026-11-11 |
+| `ack-acmpca-controller` | AWS Controllers for Kubernetes - Amazon ACM PCA | alpha *(default)* | 1.9.0 | 2026-12-02 |
 | `ack-apigateway-controller` | AWS Controllers for Kubernetes - Amazon API Gateway | alpha *(default)* | 1.12.1 | 2026-11-26 |
 | `ack-apigatewayv2-controller` | AWS Controllers for Kubernetes - Amazon API Gateway v2 | alpha *(default)* | 1.9.0 | 2026-11-11 |
 | `ack-applicationautoscaling-controller` | AWS Controllers for Kubernetes - Amazon Application Auto Scaling | alpha *(default)* | 1.10.0 | 2026-11-11 |
@@ -24,7 +24,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 | `ack-backup-controller` | AWS Controllers for Kubernetes - Amazon Backup | alpha *(default)* | 1.6.0 | 2026-11-11 |
 | `ack-bedrock-controller` | AWS Controllers for Kubernetes - Amazon Bedrock | alpha *(default)* | 1.7.0 | 2026-11-11 |
 | `ack-bedrockagent-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent | alpha *(default)* | 1.7.0 | 2026-11-11 |
-| `ack-bedrockagentcorecontrol-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent Core Control | alpha *(default)* | 1.21.1 | 2026-11-25 |
+| `ack-bedrockagentcorecontrol-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent Core Control | alpha *(default)* | 1.21.2 | 2026-12-02 |
 | `ack-cloudfront-controller` | AWS Controllers for Kubernetes - Amazon CloudFront | alpha *(default)* | 1.11.0 | 2026-11-11 |
 | `ack-cloudtrail-controller` | AWS Controllers for Kubernetes - Amazon CloudTrail | alpha *(default)* | 1.10.0 | 2026-11-11 |
 | `ack-cloudwatch-controller` | AWS Controllers for Kubernetes - Amazon CloudWatch | alpha *(default)* | 1.12.0 | 2026-11-12 |
@@ -34,7 +34,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 | `ack-dms-controller` | AWS Controllers for Kubernetes - Amazon Database Migration Service | alpha *(default)* | 0.5.0 | 2026-11-12 |
 | `ack-documentdb-controller` | AWS Controllers for Kubernetes - Amazon DocumentDB | alpha *(default)* | 1.10.0 | 2026-11-12 |
 | `ack-dsql-controller` | AWS Controllers for Kubernetes - Amazon Aurora DSQL | alpha *(default)* | 1.5.0 | 2026-11-12 |
-| `ack-dynamodb-controller` | AWS Controllers for Kubernetes - Amazon DynamoDB | alpha *(default)* | 1.16.0 | 2026-11-25 |
+| `ack-dynamodb-controller` | AWS Controllers for Kubernetes - Amazon DynamoDB | alpha *(default)* | 1.16.1 | 2026-12-01 |
 | `ack-ec2-controller` | AWS Controllers for Kubernetes - Amazon EC2 | alpha *(default)* | 1.25.1 | 2026-11-19 |
 | `ack-ecr-controller` | AWS Controllers for Kubernetes - Amazon ECR | alpha *(default)* | 1.12.0 | 2026-11-13 |
 | `ack-ecrpublic-controller` | AWS Controllers for Kubernetes - Amazon ECR PUBLIC | alpha *(default)* | 1.8.0 | 2026-11-13 |
@@ -50,7 +50,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 | `ack-firehose-controller` | AWS Controllers for Kubernetes - Amazon Firehose | alpha *(default)* | 0.8.1 | 2026-11-05 |
 | `ack-fsx-controller` | AWS Controllers for Kubernetes - Amazon FSx | alpha *(default)* | 0.4.0 | 2026-11-19 |
 | `ack-glue-controller` | AWS Controllers for Kubernetes - Amazon Glue | alpha *(default)* | 1.6.0 | 2026-11-12 |
-| `ack-iam-controller` | AWS Controllers for Kubernetes - Amazon IAM | alpha *(default)* | 1.12.0 | 2026-11-13 |
+| `ack-iam-controller` | AWS Controllers for Kubernetes - Amazon IAM | alpha *(default)* | 1.13.0 | 2026-12-02 |
 | `ack-kafka-controller` | AWS Controllers for Kubernetes - Amazon Kafka | alpha *(default)* | 1.15.0 | 2026-11-19 |
 | `ack-keyspaces-controller` | AWS Controllers for Kubernetes - Amazon Keyspaces | alpha *(default)* | 1.9.0 | 2026-11-13 |
 | `ack-kinesis-controller` | AWS Controllers for Kubernetes - Amazon Kinesis | alpha *(default)* | 1.8.0 | 2026-11-14 |
@@ -175,6 +175,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 | `dapr-kubernetes-operator` | Dapr Control Plane Operator | alpha *(default)* | 1.19.1 | 2026-11-24 |
 |  |  | dapr-1.18 | 1.18.10 | 2026-11-24 |
 |  |  | dapr-1.19 | 1.19.1 | 2026-11-24 |
+| `dash0-operator` | Dash0 Operator | stable-v0 *(default)* | 0.163.0 | 2026-12-01 |
 | `datadog-operator` | Datadog Operator | alpha | 0.8.4 | 2026-03-20 |
 |  |  | stable *(default)* | 1.32.0 | 2026-11-20 |
 | `datatrucker-operator` | DataTrucker.IO | alpha *(default)* | 2.0.0 | 2026-03-20 |
@@ -191,6 +192,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 | `dotvirt-operator` | dotvirt operator | stable-v0 *(default)* | 0.2.6 | 2026-11-28 |
 | `dx-delivery-operator` | DX Delivery Operator | alpha *(default)* | 0.17.0 | 2026-11-30 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
+| `ea-hub` | EA-Hub | stable *(default)* | 1.3.2 | 2026-12-01 |
 | `eclipse-amlen-operator` | eclipse-amlen-operator | alpha *(default)* | 1.0.0 | 2026-03-20 |
 |  |  | stable | 1.1.3 | 2026-03-20 |
 | `eclipse-che` | Eclipse Che | stable *(default)* | 7.125.0 | 2026-11-19 |
@@ -378,7 +380,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 | `openshift-integration-operator` | OpenShift Integration Operator | candidate-v0 *(default)* | 0.8.2 | 2026-06-19 |
 | `openshift-node-upgrade-mutex-operator` | OpenShift Node Upgrade Mutex Operator | alpha *(default)* | 0.2.66 | 2026-03-20 |
 | `openshift-qiskit-operator` | QiskitPlayground | alpha *(default)* | 0.2.1 | 2026-03-20 |
-| `openstack-lightspeed-operator` | OpenStack Lightspeed (Community) | alpha *(default)* | 0.0.5 | 2026-11-24 |
+| `openstack-lightspeed-operator` | OpenStack Lightspeed (Community) | alpha *(default)* | 0.0.6 | 2026-12-01 |
 | `opentelemetry-operator` | Community OpenTelemetry Operator | alpha *(default)* | 0.164.0 | 2026-11-26 |
 | `paperclip-operator` | Paperclip Operator | stable *(default)* | 0.19.1 | 2026-09-07 |
 | `patch-operator` | Patch Operator | alpha *(default)* | 0.1.11 | 2026-03-20 |
@@ -526,7 +528,7 @@ Generated on 2026-12-01 08:58:07 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v42.21.0 | 42.21.0 | 2026-03-20 |
 |  |  | v42.22.0 | 42.22.0 | 2026-03-20 |
 | `tagger` | Tagger | alpha *(default)* | 2.1.17 | 2026-03-20 |
-| `tempo-operator` | Community Tempo Operator | alpha *(default)* | 0.23.0 | 2026-10-22 |
+| `tempo-operator` | Community Tempo Operator | alpha *(default)* | 0.24.0 | 2026-12-01 |
 | `tf-controller` | Weave GitOps Terraform Controller | stable *(default)* | 0.9.0-rc.8 | 2026-03-20 |
 | `tidb-operator` | TiDB Operator | stable *(default)* | 1.3.1 | 2026-03-20 |
 | `trident-operator` | NetApp Trident | stable *(default)* | 26.2.1 | 2026-07-10 |
