@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-03 20:07:11 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 182
-- **Channels:** 396
+- **Channels:** 400
 - **certified-operators:** 182 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -43,7 +43,7 @@ Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Eco
 | `clife` | Isovalent Networking for Kubernetes | 1.16 | 1.16.23-cee.1 | 2026-08-05 |
 |  |  | 1.17 | 1.17.22-cee.1 | 2026-11-30 |
 |  |  | 1.18 | 1.18.17-cee.1 | 2026-12-01 |
-|  |  | 1.19 *(default)* | 1.19.9-cee.1 | 2026-11-02 |
+|  |  | 1.19 *(default)* | 1.19.11-cee.1 | 2026-12-03 |
 | `cloud-native-postgresql` | EDB Postgres for Kubernetes | candidate | 1.31.0-rc1 | 2026-11-26 |
 |  |  | fast *(default)* | 1.30.2 | 2026-11-20 |
 |  |  | stable | 1.28.6 | 2026-11-20 |
@@ -78,7 +78,7 @@ Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 2.0.33 | 2026-09-17 |
 | `datadog-operator-certified` | Datadog Operator | alpha | 1.0.4 | 2026-02-23 |
 |  |  | stable *(default)* | 1.32.0 | 2026-11-20 |
-| `dell-csm-operator-certified` | Dell Container Storage Modules | stable *(default)* | 1.13.3 | 2026-11-19 |
+| `dell-csm-operator-certified` | Dell Container Storage Modules | stable *(default)* | 1.14.0 | 2026-12-03 |
 | `digitalai-deploy-operator` | Digital.ai Deploy | beta | 26.3.2 | 2026-11-03 |
 |  |  | stable | 24.1.10 | 2026-02-23 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-02-23 |
@@ -89,6 +89,7 @@ Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable | 24.1.10 | 2026-02-23 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-02-23 |
 |  |  | stable-v24.3 *(default)* | 24.3.6 | 2026-02-23 |
+|  |  | stable-v26.3 | 26.3.1-1 | 2026-12-03 |
 | `docling-operator` | Docling Operator | alpha *(default)* | 0.1.0 | 2026-10-13 |
 | `dxoperator` | DxOperator V1 Legacy | alpha *(default)* | 1.0.78 | 2026-03-17 |
 | `dxoperator-v2` | DxOperator | alpha *(default)* | 2.0.89 | 2026-09-10 |
@@ -168,20 +169,23 @@ Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 8.0.300x | 8.0.330 | 2026-02-23 |
 |  |  | 8.0.400x | 8.0.410 | 2026-02-23 |
 |  |  | beta | 9.0.1 | 2026-02-23 |
-|  |  | fast *(default)* | 9.2.1 | 2026-08-21 |
+|  |  | fast *(default)* | 9.3.0 | 2026-12-03 |
 |  |  | stable | 9.2.0 | 2026-06-27 |
+|  |  | stable-9.3 | 9.3.0 | 2026-12-03 |
 | `infoscale-licensing-operator` | InfoScale™ Licensing Operator | 8.0.200x | 8.0.220 | 2026-02-23 |
 |  |  | 8.0.300x | 8.0.330 | 2026-02-23 |
 |  |  | 8.0.400x | 8.0.410 | 2026-02-23 |
 |  |  | beta | 9.0.1 | 2026-02-23 |
-|  |  | fast *(default)* | 9.2.1 | 2026-08-21 |
+|  |  | fast *(default)* | 9.3.0 | 2026-12-03 |
 |  |  | stable | 9.2.0 | 2026-06-27 |
+|  |  | stable-9.3 | 9.3.0 | 2026-12-03 |
 | `infoscale-sds-operator` | InfoScale™ SDS Operator | 8.0.200x | 8.0.230 | 2026-02-23 |
 |  |  | 8.0.300x | 8.0.330 | 2026-02-23 |
 |  |  | 8.0.400x | 8.0.410 | 2026-02-23 |
 |  |  | beta | 9.0.1 | 2026-02-23 |
-|  |  | fast *(default)* | 9.2.1 | 2026-08-21 |
+|  |  | fast *(default)* | 9.3.0 | 2026-12-03 |
 |  |  | stable | 9.2.0 | 2026-06-27 |
+|  |  | stable-9.3 | 9.3.0 | 2026-12-03 |
 | `instana-agent-operator` | Instana Agent Operator | stable *(default)* | 2.2.23 | 2026-10-30 |
 | `intel-device-plugins-operator` | Intel Device Plugins Operator | alpha | 0.32.2 | 2026-02-23 |
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
@@ -208,9 +212,9 @@ Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Eco
 | `kurrentdb-operator` | KurrentDB Operator | stable-v1 *(default)* | 1.6.0-0 | 2026-06-08 |
 | `lightbits-operator` | Lightbits Operator | alpha *(default)* | 1.3.0 | 2026-04-27 |
 | `linstor-operator` | LINSTOR Operator | stable-v2 *(default)* | 2.12.1 | 2026-11-06 |
-| `mariadb-enterprise-operator` | MariaDB Enterprise Operator | stable *(default)* | 26.10.1 | 2026-11-13 |
+| `mariadb-enterprise-operator` | MariaDB Enterprise Operator | stable *(default)* | 26.10.3 | 2026-12-02 |
 |  |  | stable-v25.10 | 25.10.7 | 2026-11-13 |
-|  |  | stable-v26.10 | 26.10.0 | 2026-11-12 |
+|  |  | stable-v26.10 | 26.10.3 | 2026-12-02 |
 | `mediation-openstack-operator` | Turbonomic OpenStack Probe Operator | alpha | 8.19.50-beta.1 | 2026-04-24 |
 |  |  | beta | 8.21.50-beta.1 | 2026-11-04 |
 |  |  | stable *(default)* | 8.21.50 | 2026-11-12 |
@@ -229,7 +233,7 @@ Generated on 2026-12-02 15:40:35 CET by `list_operators.py` from the Red Hat Eco
 | `netscaler-operator` | NetScaler Operator | stable *(default)* | 3.7.5 | 2026-11-19 |
 |  |  | tech-preview | 3.0.1 | 2026-02-23 |
 | `neuvector-certified-operator` | NeuVector Operator | beta *(default)* | 1.6.0 | 2026-11-26 |
-| `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.97.2-1 | 2026-10-23 |
+| `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.99.0-1 | 2026-12-02 |
 | `nginx-gateway-fabric` | NGINX Gateway Fabric | stable *(default)* | 1.7.1 | 2026-11-23 |
 | `nginx-ingress-operator` | Nginx Ingress Operator | alpha *(default)* | 3.9.1 | 2026-11-23 |
 | `nim-operator-certified` | The NVIDIA NIM Operator for Kubernetes | stable *(default)* | 3.1.2 | 2026-08-19 |

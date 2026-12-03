@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 152
 - **Channels:** 471
@@ -15,7 +15,7 @@ Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Eco
 |  |  | threescale-2.16 *(default)* | 0.13.4 | 2026-07-09 |
 |  |  | threescale-mas | 0.11.8-mas | 2026-01-16 |
 | `advanced-cluster-management` | Advanced Cluster Management for Kubernetes | release-2.16 | 2.16.7 | 2026-11-14 |
-|  |  | release-2.17 | 2.17.4 | 2026-11-06 |
+|  |  | release-2.17 | 2.17.5 | 2026-12-02 |
 |  |  | release-5.0 *(default)* | 5.0.1 | 2026-12-01 |
 |  |  | stable-5.0 | 5.0.1 | 2026-12-01 |
 | `agent-sandbox-operator` | Red Hat build of Agent Sandbox | preview-0.9 *(default)* | 0.9.0 | 2026-06-25 |
@@ -168,10 +168,10 @@ Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Eco
 |  |  | release-2.8 | 2.8.0 | 2026-12-01 |
 |  |  | stable *(default)* | 2.8.0 | 2026-12-01 |
 | `kiali-ossm` | Kiali Operator | candidate | 2.1.2 | 2026-02-10 |
-|  |  | stable *(default)* | 2.33.1 | 2026-10-29 |
+|  |  | stable *(default)* | 2.33.2 | 2026-12-03 |
 | `kubernetes-nmstate-operator` | Kubernetes NMState Operator | stable *(default)* | 4.22.0-202611240145 | 2026-11-30 |
-| `kubevirt-hyperconverged` | OpenShift Virtualization | candidate | 4.22.17 | 2026-11-02 |
-|  |  | stable *(default)* | 4.22.16 | 2026-11-11 |
+| `kubevirt-hyperconverged` | OpenShift Virtualization | candidate | 4.22.18 | 2026-12-02 |
+|  |  | stable *(default)* | 4.22.18 | 2026-12-02 |
 | `kueue-operator` | Red Hat build of Kueue | stable-v1.3 | 1.3.2 | 2026-09-03 |
 |  |  | stable-v1.4 | 1.4.4 | 2026-11-06 |
 |  |  | stable-v1.5 *(default)* | 1.5.1 | 2026-12-01 |
@@ -212,7 +212,7 @@ Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Eco
 |  |  | release-v5.0 | 5.0.0 | 2026-11-05 |
 | `multiarch-tuning-operator` | Multiarch Tuning Operator | stable *(default)* | 1.4.0 | 2026-10-28 |
 | `multicluster-engine` | multicluster engine for Kubernetes | stable-2.11 | 2.11.8 | 2026-11-14 |
-|  |  | stable-2.17 | 2.17.4 | 2026-11-06 |
+|  |  | stable-2.17 | 2.17.5 | 2026-12-02 |
 |  |  | stable-5.0 *(default)* | 5.0.1 | 2026-11-30 |
 | `multicluster-global-hub-operator-rh` | Multicluster Global Hub Operator | release-1.8 *(default)* | 1.8.3 | 2026-12-01 |
 | `netobserv-operator` | Network Observability | stable *(default)* | 2.0.1 | 2026-12-01 |
@@ -375,7 +375,7 @@ Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Eco
 | `rhcl-operator` | Red Hat Connectivity Link | stable *(default)* | 1.4.3 | 2026-09-08 |
 |  |  | stable-1.4 | 1.4.4 | 2026-10-15 |
 |  |  | stable-1.5 | 1.5.0 | 2026-10-23 |
-| `rhdh` | Red Hat Developer Hub Operator | fast | 1.10.7 | 2026-11-11 |
+| `rhdh` | Red Hat Developer Hub Operator | fast | 1.10.8 | 2026-12-03 |
 |  |  | fast-1.1 | 1.1.2+0.1714688890.p | 2026-07-20 |
 |  |  | fast-1.2 | 1.2.6 | 2026-07-20 |
 |  |  | fast-1.3 | 1.3.5 | 2026-07-20 |
@@ -385,7 +385,7 @@ Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Eco
 |  |  | fast-1.7 | 1.7.4 | 2026-07-20 |
 |  |  | fast-1.8 | 1.8.7 | 2026-09-03 |
 |  |  | fast-1.9 | 1.9.10 | 2026-10-28 |
-|  |  | fast-1.10 | 1.10.7 | 2026-11-11 |
+|  |  | fast-1.10 | 1.10.8 | 2026-12-03 |
 |  |  | fast-2.1 *(default)* | 2.1.0 | 2026-11-10 |
 | `rhods-operator` | Red Hat OpenShift AI | alpha | 2.25.8 | 2026-07-02 |
 |  |  | beta | 3.6.0-ea.2 | 2026-10-14 |
@@ -445,13 +445,13 @@ Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Eco
 | `servicemeshoperator` | Red Hat OpenShift Service Mesh 2 | 1.0 | 2.6.17-0 | 2026-06-18 |
 |  |  | stable *(default)* | 2.6.17-0 | 2026-06-18 |
 | `servicemeshoperator3` | Red Hat OpenShift Service Mesh 3 | candidates | 3.0.0-tp.2 | 2026-02-24 |
-|  |  | stable *(default)* | 3.5.0 | 2026-10-29 |
+|  |  | stable *(default)* | 3.5.1 | 2026-12-02 |
 |  |  | stable-3.0 | 3.0.17 | 2026-10-29 |
-|  |  | stable-3.1 | 3.1.14 | 2026-10-29 |
-|  |  | stable-3.2 | 3.2.11 | 2026-10-29 |
-|  |  | stable-3.3 | 3.3.9 | 2026-10-29 |
-|  |  | stable-3.4 | 3.4.4 | 2026-10-29 |
-|  |  | stable-3.5 | 3.5.0 | 2026-10-29 |
+|  |  | stable-3.1 | 3.1.15 | 2026-12-02 |
+|  |  | stable-3.2 | 3.2.12 | 2026-12-02 |
+|  |  | stable-3.3 | 3.3.10 | 2026-12-02 |
+|  |  | stable-3.4 | 3.4.5 | 2026-12-02 |
+|  |  | stable-3.5 | 3.5.1 | 2026-12-02 |
 | `skupper-netobs-operator` | Red Hat Service Interconnect Network Observer | stable-2 *(default)* | 2.2.4-rh-2 | 2026-11-04 |
 |  |  | stable-2.1 | 2.1.4-rh-2 | 2026-05-12 |
 |  |  | stable-2.2 | 2.2.4-rh-2 | 2026-11-04 |
@@ -471,7 +471,7 @@ Generated on 2026-12-02 15:40:34 CET by `list_operators.py` from the Red Hat Eco
 | `support-log-gather-operator` | support log gather | tech-preview *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `tang-operator` | NBDE Tang Server | alpha *(default)* | 1.0.0 | 2026-01-15 |
 |  |  | stable | 1.0.3 | 2026-01-16 |
-| `tempo-product` | Tempo Operator | stable *(default)* | 0.22.0-5 | 2026-11-03 |
+| `tempo-product` | Tempo Operator | stable *(default)* | 0.22.0-6 | 2026-12-02 |
 | `topology-aware-lifecycle-manager` | Topology Aware Lifecycle Manager | 4.22 | 4.22.2 | 2026-11-04 |
 |  |  | stable *(default)* | 4.22.2 | 2026-11-04 |
 | `trustee-operator` | Red Hat build of Trustee | stable *(default)* | 1.2.1 | 2026-07-21 |
