@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-05 01:17:15 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-06 00:30:08 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 327
 - **Channels:** 537
@@ -195,7 +195,7 @@ Generated on 2026-12-05 01:17:15 CET by `list_operators.py` from the Red Hat Eco
 | `dotvirt-operator` | dotvirt operator | stable-v0 *(default)* | 0.2.6 | 2026-11-28 |
 | `dx-delivery-operator` | DX Delivery Operator | alpha *(default)* | 0.17.3 | 2026-12-02 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
-| `ea-hub` | EA-Hub | stable *(default)* | 1.6.12 | 2026-12-03 |
+| `ea-hub` | EA-Hub | stable *(default)* | 1.6.18 | 2026-12-05 |
 | `eclipse-amlen-operator` | eclipse-amlen-operator | alpha *(default)* | 1.0.0 | 2026-03-20 |
 |  |  | stable | 1.1.3 | 2026-03-20 |
 | `eclipse-che` | Eclipse Che | stable *(default)* | 7.125.0 | 2026-11-19 |

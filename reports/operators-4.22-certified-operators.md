@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-05 01:17:13 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-06 00:30:04 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 182
 - **Channels:** 401
@@ -225,7 +225,7 @@ Generated on 2026-12-05 01:17:13 CET by `list_operators.py` from the Red Hat Eco
 | `minio-object-store-operator` | MinIO AIStor | stable *(default)* | 2026.11.13230251 | 2026-11-20 |
 | `mongodb-atlas-kubernetes` | MongoDB Atlas Operator | beta | 1.0.0 | 2026-02-23 |
 |  |  | stable *(default)* | 2.8.0 | 2026-02-23 |
-| `mongodb-kubernetes` | MongoDB Controllers for Kubernetes | stable *(default)* | 1.16.0 | 2026-11-24 |
+| `mongodb-kubernetes` | MongoDB Controllers for Kubernetes | stable *(default)* | 1.17.0 | 2026-12-05 |
 | `mto-dependencies-operator` | MTO Dependencies Operator | alpha *(default)* | 0.1.16 | 2026-10-13 |
 | `netai-demo-operator` | netai-demo-operator | alpha *(default)* | 0.0.1 | 2026-02-23 |
 | `netscaler-adm-agent-operator` | Netscaler Adm Agent Operator | alpha | 141.60.38 | 2026-02-23 |
@@ -371,7 +371,7 @@ Generated on 2026-12-05 01:17:13 CET by `list_operators.py` from the Red Hat Eco
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
-|  |  | candidate-v3 *(default)* | 3.2.0-rc8 | 2026-12-02 |
+|  |  | candidate-v3 *(default)* | 3.2.0-rc9 | 2026-12-05 |
 |  |  | candidate-v3.1 | 3.1.2-rc1 | 2026-12-04 |
 |  |  | fast-v3 | 3.1.1 | 2026-10-13 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
