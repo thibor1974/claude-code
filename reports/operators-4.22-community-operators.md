@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-03 20:07:14 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-05 01:17:15 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 326
-- **Channels:** 535
-- **community-operators:** 326 operators
+- **Operators:** 327
+- **Channels:** 537
+- **community-operators:** 327 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -42,13 +42,13 @@ Generated on 2026-12-03 20:07:14 CET by `list_operators.py` from the Red Hat Eco
 | `ack-efs-controller` | AWS Controllers for Kubernetes - Amazon Elastic File System (Amazon EFS) | alpha *(default)* | 1.9.0 | 2026-11-12 |
 | `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.28.0 | 2026-12-03 |
 | `ack-elasticache-controller` | AWS Controllers for Kubernetes - Amazon ElastiCache | alpha *(default)* | 1.13.0 | 2026-11-11 |
-| `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.11.0 | 2026-11-30 |
+| `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.12.0 | 2026-12-04 |
 | `ack-emr-controller` | AWS Controllers for Kubernetes - Amazon EMR | alpha *(default)* | 0.5.0 | 2026-11-14 |
 | `ack-emrcontainers-controller` | AWS Controllers for Kubernetes - Amazon EMR on EKS | alpha *(default)* | 1.10.0 | 2026-11-13 |
 | `ack-emrserverless-controller` | AWS Controllers for Kubernetes - Amazon EMR Serverless | alpha *(default)* | 1.5.0 | 2026-11-13 |
 | `ack-eventbridge-controller` | AWS Controllers for Kubernetes - Amazon EventBridge | alpha *(default)* | 1.10.0 | 2026-11-14 |
 | `ack-firehose-controller` | AWS Controllers for Kubernetes - Amazon Firehose | alpha *(default)* | 0.8.1 | 2026-11-05 |
-| `ack-fsx-controller` | AWS Controllers for Kubernetes - Amazon FSx | alpha *(default)* | 0.4.0 | 2026-11-19 |
+| `ack-fsx-controller` | AWS Controllers for Kubernetes - Amazon FSx | alpha *(default)* | 0.5.0 | 2026-12-04 |
 | `ack-glue-controller` | AWS Controllers for Kubernetes - Amazon Glue | alpha *(default)* | 1.6.0 | 2026-11-12 |
 | `ack-iam-controller` | AWS Controllers for Kubernetes - Amazon IAM | alpha *(default)* | 1.13.0 | 2026-12-02 |
 | `ack-kafka-controller` | AWS Controllers for Kubernetes - Amazon Kafka | alpha *(default)* | 1.15.0 | 2026-11-19 |
@@ -90,7 +90,7 @@ Generated on 2026-12-03 20:07:14 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 4.7.0 | 2026-11-05 |
 | `agent-router-operator` | The Agent Router (Community) | alpha *(default)* | 0.1.1 | 2026-11-18 |
 | `ahv-to-ove-operator` | AHV to OVE Migration Operator | alpha *(default)* | 0.1.0 | 2026-07-16 |
-| `aibom-operator` | Project AIBOM | alpha *(default)* | 1.2.3 | 2026-12-02 |
+| `aibom-operator` | Project AIBOM | alpha *(default)* | 1.4.1 | 2026-12-04 |
 | `airflow-helm-operator` | Airflow Helm Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `alibaba-cloud-csi-operator` | Alibaba Cloud CSI Operator | stable *(default)* | 0.1.14 | 2026-07-16 |
 | `alvearie-imaging-ingestion` | Alvearie Imaging Ingestion Operator | alpha *(default)* | 0.0.3 | 2026-03-20 |
@@ -158,6 +158,8 @@ Generated on 2026-12-03 20:07:14 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.16.5 | 2026-03-20 |
 | `cert-utils-operator` | Cert Utils Operator | alpha *(default)* | 1.3.12 | 2026-03-20 |
 | `clickhouse` | Altinity® Kubernetes Operator for ClickHouse® | latest *(default)* | 0.27.4 | 2026-09-25 |
+| `clickhouse-operator` | clickhouse-operator | fast-v0 | 0.0.8 | 2026-12-03 |
+|  |  | stable-v0 *(default)* | 0.0.8 | 2026-12-03 |
 | `cluster-aas-operator` | Cluster as a service operator | alpha *(default)* | 0.1.5 | 2026-03-20 |
 | `cluster-impairment-operator` | cluster-impairment-operator | beta *(default)* | 1.0.4 | 2026-03-20 |
 | `cluster-manager` | Cluster Manager | stable *(default)* | 0.13.1 | 2026-03-20 |
@@ -193,7 +195,7 @@ Generated on 2026-12-03 20:07:14 CET by `list_operators.py` from the Red Hat Eco
 | `dotvirt-operator` | dotvirt operator | stable-v0 *(default)* | 0.2.6 | 2026-11-28 |
 | `dx-delivery-operator` | DX Delivery Operator | alpha *(default)* | 0.17.3 | 2026-12-02 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
-| `ea-hub` | EA-Hub | stable *(default)* | 1.6.10 | 2026-12-03 |
+| `ea-hub` | EA-Hub | stable *(default)* | 1.6.12 | 2026-12-03 |
 | `eclipse-amlen-operator` | eclipse-amlen-operator | alpha *(default)* | 1.0.0 | 2026-03-20 |
 |  |  | stable | 1.1.3 | 2026-03-20 |
 | `eclipse-che` | Eclipse Che | stable *(default)* | 7.125.0 | 2026-11-19 |
@@ -382,7 +384,7 @@ Generated on 2026-12-03 20:07:14 CET by `list_operators.py` from the Red Hat Eco
 | `openshift-node-upgrade-mutex-operator` | OpenShift Node Upgrade Mutex Operator | alpha *(default)* | 0.2.66 | 2026-03-20 |
 | `openshift-qiskit-operator` | QiskitPlayground | alpha *(default)* | 0.2.1 | 2026-03-20 |
 | `openstack-lightspeed-operator` | OpenStack Lightspeed (Community) | alpha *(default)* | 0.0.6 | 2026-12-01 |
-| `opentelemetry-operator` | Community OpenTelemetry Operator | alpha *(default)* | 0.164.0 | 2026-11-26 |
+| `opentelemetry-operator` | Community OpenTelemetry Operator | alpha *(default)* | 0.165.0 | 2026-12-03 |
 | `paperclip-operator` | Paperclip Operator | stable *(default)* | 0.19.1 | 2026-09-07 |
 | `patch-operator` | Patch Operator | alpha *(default)* | 0.1.11 | 2026-03-20 |
 | `patterns-operator` | Validated Patterns Operator | fast *(default)* | 0.0.84 | 2026-11-25 |

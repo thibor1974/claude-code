@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-05 01:17:12 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 152
-- **Channels:** 471
+- **Channels:** 474
 - **redhat-operators:** 152 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -73,9 +73,9 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 3.x *(default)* | 3.3.4-r1 | 2026-11-24 |
 | `authorino-operator` | Authorino Operator | stable *(default)* | 1.4.4 | 2026-10-15 |
 |  |  | tech-preview-v1 | 1.1.3 | 2026-01-16 |
-| `automation-orchestrator-operator` | Automation Orchestrator Operator | early-access | 2026.8.1795693421 | 2026-11-26 |
+| `automation-orchestrator-operator` | Automation Orchestrator Operator | early-access | 2026.8.1796351428 | 2026-12-04 |
 |  |  | stable *(default)* | 2026.8.1796129084 | 2026-12-01 |
-| `automation-portal-operator` | Ansible automation portal (Technology Preview) | fast *(default)* | 2.3.20261123 | 2026-11-24 |
+| `automation-portal-operator` | Ansible automation portal (Technology Preview) | fast *(default)* | 2.3.20261203 | 2026-12-04 |
 | `aws-efs-csi-driver-operator` | AWS EFS CSI Driver Operator | stable *(default)* | 4.22.0-202611240145 | 2026-11-30 |
 | `aws-load-balancer-operator` | AWS Load Balancer Operator | stable-v1 *(default)* | 1.3.4 | 2026-11-12 |
 |  |  | stable-v1.1 | 1.1.1 | 2026-05-11 |
@@ -84,7 +84,7 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 | `bamoe-businessautomation-operator` | IBM Business Automation | 8.x-stable *(default)* | 8.0.9-3 | 2026-06-29 |
 | `bamoe-kogito-operator` | IBM BAMOE Kogito Operator | 8.x *(default)* | 8.0.5-3 | 2026-01-15 |
 | `bgp-cloud-connector` | BGP cloud connector | alpha | 1.0.0 | 2026-09-28 |
-|  |  | stable *(default)* | 1.1.1 | 2026-11-13 |
+|  |  | stable *(default)* | 1.2.0 | 2026-12-04 |
 | `bpfman-operator` | eBPF Manager Operator | stable *(default)* | 0.6.0 | 2026-06-02 |
 | `businessautomation-operator` | Business Automation | stable *(default)* | 7.13.5-23 | 2026-06-04 |
 | `cephcsi-operator` | CephCSI operator | stable-4.21 | 4.21.17-rhodf | 2026-11-29 |
@@ -113,10 +113,11 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.13 | 3.13.11 | 2026-05-19 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-01 |
 |  |  | stable-3.15 | 3.15.10 | 2026-12-02 |
-|  |  | stable-3.16 | 3.16.7 | 2026-11-11 |
+|  |  | stable-3.16 | 3.16.8 | 2026-12-04 |
 |  |  | stable-3.17 | 3.17.8 | 2026-12-01 |
+|  |  | stable-3.18 *(default)* | 3.18.4 | 2026-11-25 |
 | `costmanagement-metrics-operator` | Cost Management Metrics Operator | stable *(default)* | 4.5.1 | 2026-11-04 |
-| `cryostat-operator` | Red Hat build of Cryostat | stable *(default)* | 4.2.0+16 | 2026-11-25 |
+| `cryostat-operator` | Red Hat build of Cryostat | stable *(default)* | 4.3.0 | 2026-12-04 |
 | `datagrid` | Data Grid | 8.2.x | 8.2.8 | 2026-01-15 |
 |  |  | 8.3.x | 8.3.9 | 2026-01-15 |
 |  |  | 8.4.x | 8.4.16 | 2026-01-15 |
@@ -127,7 +128,7 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 | `dns-operator` | DNS Operator | stable *(default)* | 1.4.3 | 2026-10-15 |
 | `dpu-network-operator` | DPU Network Operator | stable *(default)* | 4.13.0-202309181427 | 2026-01-16 |
 | `dpu-operator` | DPU Operator | stable *(default)* | 4.21.0 | 2026-06-09 |
-| `eap` | JBoss EAP | stable *(default)* | 3.2.27 | 2026-11-02 |
+| `eap` | JBoss EAP | stable *(default)* | 3.2.28 | 2026-12-04 |
 | `exploit-iq-operator` | Red Hat Trusted Profile Analyzer exploit intelligence | stable | 0.0.3 | 2026-08-20 |
 |  |  | stable-v3 *(default)* | 3.1.2 | 2026-11-24 |
 | `external-dns-operator` | ExternalDNS Operator | stable-v1 *(default)* | 1.3.12 | 2026-10-28 |
@@ -137,7 +138,7 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 | `fence-agents-remediation` | Fence Agents Remediation Operator | stable *(default)* | 0.8.1 | 2026-08-12 |
 | `file-integrity-operator` | File Integrity Operator | 4.7 | 0.1.13 | 2026-03-31 |
 |  |  | release-0.1 | 0.1.32 | 2026-03-31 |
-|  |  | stable *(default)* | 1.5.0 | 2026-09-30 |
+|  |  | stable *(default)* | 1.6.0 | 2026-12-04 |
 |  |  | v1 | 1.0.0 | 2026-03-31 |
 | `gatekeeper-operator-product` | Gatekeeper Operator | 3.19 | 3.19.3 | 2026-10-30 |
 |  |  | 3.20 | 3.20.2 | 2026-10-30 |
@@ -259,7 +260,7 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v1.19 | 1.19.2 | 2026-09-03 |
 |  |  | stable-v1.20 | 1.20.1 | 2026-09-29 |
 |  |  | stable-v1.21 | 1.21.0 | 2026-11-30 |
-| `openshift-custom-metrics-autoscaler-operator` | Custom Metrics Autoscaler | stable *(default)* | 2.19.0-4 | 2026-09-23 |
+| `openshift-custom-metrics-autoscaler-operator` | Custom Metrics Autoscaler | stable *(default)* | 2.20.2-1 | 2026-12-04 |
 | `openshift-external-secrets-operator` | External Secrets Operator for Red Hat OpenShift | stable-v1 *(default)* | 1.3.0 | 2026-11-24 |
 |  |  | stable-v1.0 | 1.0.1 | 2026-07-16 |
 |  |  | stable-v1.1 | 1.1.1 | 2026-08-13 |
@@ -308,8 +309,9 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.13 | 3.13.11 | 2026-05-19 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-01 |
 |  |  | stable-3.15 | 3.15.10 | 2026-12-02 |
-|  |  | stable-3.16 | 3.16.7 | 2026-11-11 |
+|  |  | stable-3.16 | 3.16.8 | 2026-12-04 |
 |  |  | stable-3.17 | 3.17.8 | 2026-12-01 |
+|  |  | stable-3.18 *(default)* | 3.18.4 | 2026-11-25 |
 | `quay-operator` | Red Hat Quay | quay-v3.4 | 3.4.7 | 2026-02-24 |
 |  |  | quay-v3.5 | 3.5.7 | 2026-02-24 |
 |  |  | stable-3.6 | 3.6.10 | 2026-02-24 |
@@ -321,8 +323,9 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.13 | 3.13.11 | 2026-05-19 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-01 |
 |  |  | stable-3.15 | 3.15.10 | 2026-12-02 |
-|  |  | stable-3.16 | 3.16.7 | 2026-11-11 |
+|  |  | stable-3.16 | 3.16.8 | 2026-12-04 |
 |  |  | stable-3.17 | 3.17.8 | 2026-12-01 |
+|  |  | stable-3.18 | 3.18.4 | 2026-11-25 |
 |  |  | stable-5.0 *(default)* | 5.0.0 | 2026-11-25 |
 | `recipe` | Recipe | stable-4.21 | 4.21.17-rhodf | 2026-11-29 |
 |  |  | stable-4.22 *(default)* | 4.22.11-rhodf | 2026-11-29 |
@@ -360,9 +363,9 @@ Generated on 2026-12-03 20:07:10 CET by `list_operators.py` from the Red Hat Eco
 |  |  | rhacs-4.8 | 4.8.11 | 2026-04-28 |
 |  |  | rhacs-4.9 | 4.9.11 | 2026-08-25 |
 |  |  | rhacs-4.10 | 4.10.11 | 2026-10-29 |
-|  |  | rhacs-4.11 | 4.11.7 | 2026-11-04 |
-|  |  | rhacs-5.0 | 5.0.0 | 2026-11-05 |
-|  |  | stable *(default)* | 5.0.0 | 2026-11-05 |
+|  |  | rhacs-4.11 | 4.11.8 | 2026-12-04 |
+|  |  | rhacs-5.0 | 5.0.1 | 2026-12-04 |
+|  |  | stable *(default)* | 5.0.1 | 2026-12-04 |
 | `rhbk-operator` | Keycloak Operator | stable-v22 | 22.0.13-opr.1 | 2026-06-15 |
 |  |  | stable-v22.0 | 22.0.13-opr.1 | 2026-06-15 |
 |  |  | stable-v24 | 24.0.11-opr.1 | 2026-06-15 |

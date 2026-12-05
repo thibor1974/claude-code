@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-03 20:07:11 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-05 01:17:13 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 182
-- **Channels:** 400
+- **Channels:** 401
 - **certified-operators:** 182 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -57,7 +57,7 @@ Generated on 2026-12-03 20:07:11 CET by `list_operators.py` from the Red Hat Eco
 | `cloudera-streams-messaging-kubernetes-operator` | Cloudera Streams Messaging - Kubernetes Operator for Apache Kafka | 1.2.x | 1.4.0-b199 | 2026-02-23 |
 |  |  | 1.5.x | 1.5.0-b123 | 2026-02-23 |
 |  |  | stable *(default)* | 1.5.0-b123 | 2026-02-23 |
-| `cloudnative-pg` | CloudNativePG | candidate | 1.31.0-rc1 | 2026-11-25 |
+| `cloudnative-pg` | CloudNativePG | candidate | 1.31.0-rc2 | 2026-12-04 |
 |  |  | stable-v1 *(default)* | 1.30.2 | 2026-11-19 |
 | `cockroachdb-certified` | CockroachDB Public Operator | stable *(default)* | 2.18.7 | 2026-11-05 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-02-27 |
@@ -114,7 +114,7 @@ Generated on 2026-12-03 20:07:11 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.0.9 | 2026-11-22 |
 | `falcon-operator` | CrowdStrike Falcon Platform - Operator | certified-1.0 *(default)* | 1.16.1 | 2026-11-19 |
 | `flow-cni-operator` | nutanix-flow-cni | alpha *(default)* | 1.1.0 | 2026-09-22 |
-| `fujitsu-enterprise-postgres-operator` | Fujitsu Enterprise Postgres Operator | stable *(default)* | 8.3.6 | 2026-11-24 |
+| `fujitsu-enterprise-postgres-operator` | Fujitsu Enterprise Postgres Operator | stable *(default)* | 8.3.7 | 2026-12-04 |
 |  |  | stable-z | 7.3.7 | 2026-09-02 |
 | `function-mesh` | Function Mesh Operator | alpha *(default)* | 0.7.0 | 2026-02-23 |
 | `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.3 | 2026-11-26 |
@@ -372,6 +372,7 @@ Generated on 2026-12-03 20:07:11 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
 |  |  | candidate-v3 *(default)* | 3.2.0-rc8 | 2026-12-02 |
+|  |  | candidate-v3.1 | 3.1.2-rc1 | 2026-12-04 |
 |  |  | fast-v3 | 3.1.1 | 2026-10-13 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
 |  |  | release-0.1 *(default)* | 0.1.8 | 2026-09-17 |
