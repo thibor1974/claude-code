@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-06 00:30:04 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-08 06:49:34 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 182
-- **Channels:** 401
-- **certified-operators:** 182 operators
+- **Operators:** 183
+- **Channels:** 402
+- **certified-operators:** 183 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -85,7 +85,7 @@ Generated on 2026-12-06 00:30:04 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v24.3 *(default)* | 24.3.6 | 2026-02-23 |
 |  |  | stable-v25.3 | 25.3.10 | 2026-11-03 |
 |  |  | stable-v26.1 | 26.1.6 | 2026-11-04 |
-| `digitalai-release-operator` | Digital.ai Release | beta | 26.3.1 | 2026-10-07 |
+| `digitalai-release-operator` | Digital.ai Release | beta | 26.3.3 | 2026-12-07 |
 |  |  | stable | 24.1.10 | 2026-02-23 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-02-23 |
 |  |  | stable-v24.3 *(default)* | 24.3.6 | 2026-02-23 |
@@ -100,7 +100,7 @@ Generated on 2026-12-06 00:30:04 CET by `list_operators.py` from the Red Hat Eco
 | `edb-hcp-operator` | EDB Postgres AI | stable *(default)* | 2.3.0 | 2026-11-10 |
 | `edb-plugin-for-cnpg` | EDB Postgres® AI Plugin for CloudNativePG™ | preview *(default)* | 0.0.10 | 2026-12-02 |
 | `eginnovations-operator` | eG Innovations Universal Agent Operator | beta *(default)* | 0.0.11 | 2026-02-23 |
-| `elasticsearch-eck-operator-certified` | Elasticsearch (ECK) Operator | stable *(default)* | 3.5.0 | 2026-08-04 |
+| `elasticsearch-eck-operator-certified` | Elasticsearch (ECK) Operator | stable *(default)* | 3.6.0 | 2026-12-07 |
 | `eqube-operator` | eQube® Operator | stable *(default)* | 1.0.4 | 2026-09-16 |
 | `exascaler-csi-driver-operator` | EXAScaler CSI File Driver | alpha *(default)* | 2.10.0 | 2026-09-19 |
 | `f5-ai-security-operator` | F5 Ai Security Operator | alpha | 0.4.3 | 2026-09-04 |
@@ -191,6 +191,7 @@ Generated on 2026-12-06 00:30:04 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
 |  |  | stable *(default)* | 0.27.0 | 2026-11-10 |
+| `iomete-operator` | IOMETE Operator | stable *(default)* | 1.0.0 | 2026-12-08 |
 | `ipm-controller` | Intel® Infrastructure Power Manager | stable *(default)* | 26.11.0 | 2026-11-26 |
 | `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.12 | 2026-12-01 |
 | `k8s-triliovault` | Trilio for Kubernetes | 3.1.x | 3.1.3 | 2026-07-27 |
@@ -258,7 +259,7 @@ Generated on 2026-12-06 00:30:04 CET by `list_operators.py` from the Red Hat Eco
 | `operator-aims-mobile` | AIMS Mobile Operator | alpha | 0.0.27 | 2026-08-21 |
 |  |  | stable *(default)* | 0.1.28 | 2026-11-26 |
 | `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.3 | 2026-12-01 |
-| `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.0 | 2026-09-12 |
+| `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
 | `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.23.1 | 2026-10-08 |
 | `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-02 |
 | `portworx-certified` | Portworx Enterprise | alpha | 26.5.0 | 2026-11-12 |
@@ -288,7 +289,7 @@ Generated on 2026-12-06 00:30:04 CET by `list_operators.py` from the Red Hat Eco
 | `runtime-fabric-operator` | Runtime Fabric Operator | alpha | 3.0.41102 | 2026-11-19 |
 |  |  | stable *(default)* | 3.0.41102 | 2026-11-19 |
 | `seawise-backup-operator` | Seawise Backup Dashboard | alpha *(default)* | 0.1.2 | 2026-06-29 |
-| `simplyblock-operator` | Simplyblock Operator | alpha *(default)* | 26.4.0-beta6.2 | 2026-11-26 |
+| `simplyblock-operator` | Simplyblock Operator | alpha *(default)* | 26.4.0-beta7 | 2026-12-08 |
 | `sn-operator` | StreamNative Operator | alpha *(default)* | 0.21.21 | 2026-11-27 |
 |  |  | beta | 0.21.21 | 2026-11-27 |
 |  |  | stable | 0.21.21 | 2026-11-27 |

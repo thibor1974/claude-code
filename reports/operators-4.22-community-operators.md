@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 327
-- **Channels:** 537
-- **community-operators:** 327 operators
+- **Operators:** 326
+- **Channels:** 542
+- **community-operators:** 326 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -85,7 +85,7 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `ack-sns-controller` | AWS Controllers for Kubernetes - Amazon SNS | alpha *(default)* | 1.14.0 | 2026-11-14 |
 | `ack-sqs-controller` | AWS Controllers for Kubernetes - Amazon SQS | alpha *(default)* | 1.10.0 | 2026-11-20 |
 | `ack-ssm-controller` | AWS Controllers for Kubernetes - Amazon SSM | alpha *(default)* | 1.9.0 | 2026-11-12 |
-| `ack-wafv2-controller` | AWS Controllers for Kubernetes - Amazon WAFV2 | alpha *(default)* | 1.9.0 | 2026-11-20 |
+| `ack-wafv2-controller` | AWS Controllers for Kubernetes - Amazon WAFV2 | alpha *(default)* | 1.10.0 | 2026-12-07 |
 | `aerospike-kubernetes-operator` | Aerospike Kubernetes Operator | alpha | 2.5.0 | 2026-03-20 |
 |  |  | stable *(default)* | 4.7.0 | 2026-11-05 |
 | `agent-router-operator` | The Agent Router (Community) | alpha *(default)* | 0.1.1 | 2026-11-18 |
@@ -192,7 +192,6 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `deployment-validation-operator` | Deployment Validation Operator | alpha *(default)* | 0.7.12 | 2026-03-20 |
 | `devopsinabox` | Devops-in-a-box | alpha *(default)* | 0.0.45 | 2026-03-20 |
 | `dns-operator` | DNS Operator | stable *(default)* | 0.6.0 | 2026-03-20 |
-| `dotvirt-operator` | dotvirt operator | stable-v0 *(default)* | 0.2.6 | 2026-11-28 |
 | `dx-delivery-operator` | DX Delivery Operator | alpha *(default)* | 0.17.3 | 2026-12-02 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
 | `ea-hub` | EA-Hub | stable *(default)* | 1.6.23 | 2026-12-06 |
@@ -212,11 +211,11 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `eventing-kogito` | Kogito Knative Eventing Source | alpha *(default)* | 1.2.0 | 2026-03-20 |
 | `external-secrets-operator` | External Secrets Operator | alpha *(default)* | 0.11.0 | 2026-03-20 |
 |  |  | stable | 0.11.0 | 2026-03-20 |
-| `fence-agents-remediation` | Fence Agents Remediation Operator - Community Edition | stable *(default)* | 0.8.0 | 2026-06-18 |
+| `fence-agents-remediation` | Fence Agents Remediation Operator - Community Edition | stable *(default)* | 0.8.1 | 2026-12-07 |
 | `file-integrity-console-plugin` | File Integrity Console Plugin | stable-4.22 *(default)* | 0.4.1 | 2026-08-08 |
 | `flink-kubernetes-operator` | Flink Kubernetes Operator | alpha *(default)* | 1.16.1 | 2026-11-03 |
 | `flux` | Flux | stable *(default)* | 2.3.0 | 2026-03-20 |
-| `flux-operator` | Flux Operator | stable *(default)* | 0.64.0 | 2026-11-26 |
+| `flux-operator` | Flux Operator | stable *(default)* | 0.64.1 | 2026-12-07 |
 | `flyway-operator` | Flyway Operator | stable-v0 | 0.7.1 | 2026-11-10 |
 |  |  | stable-v0.7 *(default)* | 0.7.1 | 2026-11-10 |
 | `fossul-operator` | Fossul Operator | alpha *(default)* | 0.6.0 | 2026-03-20 |
@@ -286,7 +285,7 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `kollect` | Kollect | stable *(default)* | 0.18.0 | 2026-08-19 |
 | `konflux-operator` | Konflux | candidate-v0.0 | 0.0.15-rc.7 | 2026-07-29 |
 |  |  | candidate-v0.1 | 0.1.13-rc.0 | 2026-07-29 |
-|  |  | candidate-v0.2 | 0.2.3-rc.11 | 2026-11-30 |
+|  |  | candidate-v0.2 | 0.2.3-rc.12 | 2026-12-07 |
 |  |  | stable-v0.0 | 0.0.14 | 2026-07-29 |
 |  |  | stable-v0.1 | 0.1.13 | 2026-07-29 |
 |  |  | stable-v0.2 *(default)* | 0.2.2 | 2026-09-08 |
@@ -330,7 +329,7 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `loki-helm-operator` | Loki Helm Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `loki-operator` | Community Loki Operator | alpha *(default)* | 0.12.0 | 2026-10-09 |
 | `machine-deletion-remediation` | Machine Deletion Remediation Operator - Community Edition | candidate | 0.1.0 | 2026-03-20 |
-|  |  | stable *(default)* | 0.7.0 | 2026-06-17 |
+|  |  | stable *(default)* | 0.7.1 | 2026-12-07 |
 | `mariadb-operator` | MariaDB Operator | alpha *(default)* | 26.10.2 | 2026-10-28 |
 | `marin3r` | MARIN3R | alpha | 0.13.1 | 2026-03-20 |
 |  |  | stable *(default)* | 0.13.1 | 2026-03-20 |
@@ -361,8 +360,8 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `node-discovery-operator` | node-discovery-operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `node-healthcheck-operator` | Node Health Check Operator | alpha | 0.1.1 | 2026-03-20 |
 |  |  | candidate | 0.3.0 | 2026-03-20 |
-|  |  | stable *(default)* | 0.12.0 | 2026-06-18 |
-| `node-maintenance-operator` | Node Maintenance Operator - Community Edition | stable *(default)* | 0.21.0 | 2026-06-18 |
+|  |  | stable *(default)* | 0.12.1 | 2026-12-07 |
+| `node-maintenance-operator` | Node Maintenance Operator - Community Edition | stable *(default)* | 0.21.1 | 2026-12-07 |
 | `nsm-operator` | nsm-operator | alpha *(default)* | 1.8.0 | 2026-03-20 |
 | `oadp-operator` | OADP Operator | beta | 0.4.2 | 2026-03-20 |
 |  |  | stable *(default)* | 0.5.6 | 2026-03-20 |
@@ -390,7 +389,7 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `patterns-operator` | Validated Patterns Operator | fast *(default)* | 0.0.84 | 2026-11-25 |
 | `pcc-operator` | Prisma Cloud Compute Operator | stable *(default)* | 0.2.0 | 2026-03-20 |
 | `pelorus-operator` | Pelorus Operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
-| `percona-postgresql-operator` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.0 | 2026-09-17 |
+| `percona-postgresql-operator` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
 | `percona-server-mongodb-operator` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.23.1 | 2026-10-09 |
 | `percona-server-mysql-operator` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-24 |
 | `percona-xtradb-cluster-operator` | Percona XtraDB Cluster Operator | stable *(default)* | 1.9.0 | 2026-03-20 |
@@ -399,10 +398,16 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 | `project-quay` | Project Quay | stable-3.6 | 3.6.2 | 2026-03-20 |
 |  |  | stable-3.7 | 3.7.11 | 2026-03-20 |
 |  |  | stable-3.8 | 3.8.13 | 2026-03-20 |
+|  |  | stable-3.9 | 3.9.28 | 2026-11-24 |
+|  |  | stable-3.10 | 3.10.28 | 2026-11-24 |
 |  |  | stable-3.11 | 3.11.13 | 2026-03-20 |
 |  |  | stable-3.12 | 3.12.24 | 2026-11-18 |
 |  |  | stable-3.13 | 3.13.11 | 2026-03-20 |
+|  |  | stable-3.14 | 3.14.10 | 2026-11-21 |
 |  |  | stable-3.15 | 3.15.8 | 2026-09-04 |
+|  |  | stable-3.16 | 3.16.8 | 2026-12-07 |
+|  |  | stable-3.17 *(default)* | 3.17.7 | 2026-11-19 |
+|  |  | stable-3.18 | 3.18.3 | 2026-11-24 |
 | `prometheus` | Prometheus Operator | beta *(default)* | 0.56.3 | 2026-03-20 |
 | `prometheus-exporter-operator` | Prometheus Exporter Operator | alpha *(default)* | 0.7.0 | 2026-03-20 |
 | `pubsubplus-eventbroker-operator` | Solace PubSub+ Event Broker Operator | stable *(default)* | 1.4.2 | 2026-08-19 |
@@ -438,7 +443,7 @@ Generated on 2026-12-07 00:40:10 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.0.12 | 2026-03-20 |
 | `sap-hana-express-operator` | SAP Hana Express Operator | stable *(default)* | 1.0.2 | 2026-03-20 |
 | `seldon-operator` | Seldon Operator | stable *(default)* | 1.14.1 | 2026-03-20 |
-| `self-node-remediation` | Self Node Remediation Operator - Community Edition | stable *(default)* | 0.13.0 | 2026-06-17 |
+| `self-node-remediation` | Self Node Remediation Operator - Community Edition | stable *(default)* | 0.13.1 | 2026-12-07 |
 | `service-binding-operator` | Service Binding Operator | beta | 0.10.0 | 2026-03-20 |
 |  |  | candidate | 0.11.0 | 2026-03-20 |
 |  |  | stable *(default)* | 1.4.0 | 2026-03-20 |
