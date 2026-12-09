@@ -1,15 +1,16 @@
 # OpenShift 4.22 releases (amd64)
 
-Generated on 2026-12-08 06:56:09 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
+Generated on 2026-12-09 04:07:07 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
 
-- **Releases:** 37
-- **Latest in candidate-4.22:** 4.22.24 (released 2026-11-30)
-- **Latest in fast-4.22:** 4.22.24 (released 2026-11-30)
-- **Latest in stable-4.22:** 4.22.24 (released 2026-11-30)
-- **Latest in eus-4.22:** 4.22.24 (released 2026-11-30)
+- **Releases:** 38
+- **Latest in candidate-4.22:** 4.22.25 (released 2026-12-08)
+- **Latest in fast-4.22:** 4.22.25 (released 2026-12-08)
+- **Latest in stable-4.22:** 4.22.25 (released 2026-12-08)
+- **Latest in eus-4.22:** 4.22.25 (released 2026-12-08)
 
 | Version | Released | candidate | fast | stable | eus | Errata |
 |---|---|---|---|---|---|---|
+| 4.22.25 | 2026-12-08 | ✓ | ✓ | ✓ | ✓ | [RHSA-2026:108659](https://access.redhat.com/errata/RHSA-2026:108659) |
 | 4.22.24 | 2026-11-30 | ✓ | ✓ | ✓ | ✓ | [RHSA-2026:103453](https://access.redhat.com/errata/RHSA-2026:103453) |
 | 4.22.23 | 2026-11-13* | ✓ |  |  |  | [RHSA-2026:99759](https://access.redhat.com/errata/RHSA-2026:99759) |
 | 4.22.22 | 2026-11-06 | ✓ | ✓ | ✓ | ✓ | [RHSA-2026:95347](https://access.redhat.com/errata/RHSA-2026:95347) |
