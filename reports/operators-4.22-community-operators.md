@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 326
-- **Channels:** 542
+- **Channels:** 538
 - **community-operators:** 326 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -35,12 +35,12 @@ Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Eco
 | `ack-documentdb-controller` | AWS Controllers for Kubernetes - Amazon DocumentDB | alpha *(default)* | 1.10.0 | 2026-11-12 |
 | `ack-dsql-controller` | AWS Controllers for Kubernetes - Amazon Aurora DSQL | alpha *(default)* | 1.5.0 | 2026-11-12 |
 | `ack-dynamodb-controller` | AWS Controllers for Kubernetes - Amazon DynamoDB | alpha *(default)* | 1.16.1 | 2026-12-01 |
-| `ack-ec2-controller` | AWS Controllers for Kubernetes - Amazon EC2 | alpha *(default)* | 1.25.1 | 2026-11-19 |
+| `ack-ec2-controller` | AWS Controllers for Kubernetes - Amazon EC2 | alpha *(default)* | 1.26.0 | 2026-12-08 |
 | `ack-ecr-controller` | AWS Controllers for Kubernetes - Amazon ECR | alpha *(default)* | 1.12.0 | 2026-11-13 |
 | `ack-ecrpublic-controller` | AWS Controllers for Kubernetes - Amazon ECR PUBLIC | alpha *(default)* | 1.8.0 | 2026-11-13 |
 | `ack-ecs-controller` | AWS Controllers for Kubernetes - Amazon ECS | alpha *(default)* | 1.10.0 | 2026-11-13 |
 | `ack-efs-controller` | AWS Controllers for Kubernetes - Amazon Elastic File System (Amazon EFS) | alpha *(default)* | 1.9.0 | 2026-11-12 |
-| `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.28.0 | 2026-12-03 |
+| `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.28.1 | 2026-12-08 |
 | `ack-elasticache-controller` | AWS Controllers for Kubernetes - Amazon ElastiCache | alpha *(default)* | 1.13.0 | 2026-11-11 |
 | `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.12.0 | 2026-12-04 |
 | `ack-emr-controller` | AWS Controllers for Kubernetes - Amazon EMR | alpha *(default)* | 0.5.0 | 2026-11-14 |
@@ -90,7 +90,7 @@ Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 4.7.0 | 2026-11-05 |
 | `agent-router-operator` | The Agent Router (Community) | alpha *(default)* | 0.1.1 | 2026-11-18 |
 | `ahv-to-ove-operator` | AHV to OVE Migration Operator | alpha *(default)* | 0.1.0 | 2026-07-16 |
-| `aibom-operator` | Project AIBOM | alpha *(default)* | 1.4.1 | 2026-12-04 |
+| `aibom-operator` | Project AIBOM | alpha *(default)* | 1.4.2 | 2026-12-08 |
 | `airflow-helm-operator` | Airflow Helm Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `alibaba-cloud-csi-operator` | Alibaba Cloud CSI Operator | stable *(default)* | 0.1.14 | 2026-07-16 |
 | `alvearie-imaging-ingestion` | Alvearie Imaging Ingestion Operator | alpha *(default)* | 0.0.3 | 2026-03-20 |
@@ -157,7 +157,7 @@ Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Eco
 | `cert-manager` | cert-manager | candidate | 1.16.5 | 2026-03-20 |
 |  |  | stable *(default)* | 1.16.5 | 2026-03-20 |
 | `cert-utils-operator` | Cert Utils Operator | alpha *(default)* | 1.3.12 | 2026-03-20 |
-| `clickhouse` | Altinity® Kubernetes Operator for ClickHouse® | latest *(default)* | 0.27.4 | 2026-09-25 |
+| `clickhouse` | Altinity® Kubernetes Operator for ClickHouse® | latest *(default)* | 0.28.0 | 2026-12-08 |
 | `clickhouse-operator` | clickhouse-operator | fast-v0 | 0.0.8 | 2026-12-03 |
 |  |  | stable-v0 *(default)* | 0.0.8 | 2026-12-03 |
 | `cluster-aas-operator` | Cluster as a service operator | alpha *(default)* | 0.1.5 | 2026-03-20 |
@@ -386,7 +386,6 @@ Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Eco
 | `opentelemetry-operator` | Community OpenTelemetry Operator | alpha *(default)* | 0.165.0 | 2026-12-03 |
 | `paperclip-operator` | Paperclip Operator | stable *(default)* | 0.19.1 | 2026-09-07 |
 | `patch-operator` | Patch Operator | alpha *(default)* | 0.1.11 | 2026-03-20 |
-| `patterns-operator` | Validated Patterns Operator | fast *(default)* | 0.0.84 | 2026-11-25 |
 | `pcc-operator` | Prisma Cloud Compute Operator | stable *(default)* | 0.2.0 | 2026-03-20 |
 | `pelorus-operator` | Pelorus Operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
 | `percona-postgresql-operator` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
@@ -398,16 +397,12 @@ Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Eco
 | `project-quay` | Project Quay | stable-3.6 | 3.6.2 | 2026-03-20 |
 |  |  | stable-3.7 | 3.7.11 | 2026-03-20 |
 |  |  | stable-3.8 | 3.8.13 | 2026-03-20 |
-|  |  | stable-3.9 | 3.9.28 | 2026-11-24 |
-|  |  | stable-3.10 | 3.10.28 | 2026-11-24 |
 |  |  | stable-3.11 | 3.11.13 | 2026-03-20 |
 |  |  | stable-3.12 | 3.12.24 | 2026-11-18 |
 |  |  | stable-3.13 | 3.13.11 | 2026-03-20 |
 |  |  | stable-3.14 | 3.14.10 | 2026-11-21 |
 |  |  | stable-3.15 | 3.15.8 | 2026-09-04 |
-|  |  | stable-3.16 | 3.16.8 | 2026-12-07 |
 |  |  | stable-3.17 *(default)* | 3.17.7 | 2026-11-19 |
-|  |  | stable-3.18 | 3.18.3 | 2026-11-24 |
 | `prometheus` | Prometheus Operator | beta *(default)* | 0.56.3 | 2026-03-20 |
 | `prometheus-exporter-operator` | Prometheus Exporter Operator | alpha *(default)* | 0.7.0 | 2026-03-20 |
 | `pubsubplus-eventbroker-operator` | Solace PubSub+ Event Broker Operator | stable *(default)* | 1.4.2 | 2026-08-19 |
@@ -539,6 +534,7 @@ Generated on 2026-12-08 06:49:40 CET by `list_operators.py` from the Red Hat Eco
 | `tempo-operator` | Community Tempo Operator | alpha *(default)* | 0.24.0 | 2026-12-01 |
 | `tf-controller` | Weave GitOps Terraform Controller | stable *(default)* | 0.9.0-rc.8 | 2026-03-20 |
 | `tidb-operator` | TiDB Operator | stable *(default)* | 1.3.1 | 2026-03-20 |
+| `tls-compliance-operator` | TLS Compliance Operator | stable *(default)* | 1.2.2 | 2026-12-08 |
 | `trident-operator` | NetApp Trident | stable *(default)* | 26.2.1 | 2026-07-10 |
 | `trustify-operator` | Trustify Operator | alpha *(default)* | 0.1.0-alpha.9 | 2026-03-20 |
 | `ucs-ci-solutions-operator` | UCS-CI-Solutions-Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |

@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-08 06:49:34 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 183
-- **Channels:** 402
+- **Channels:** 403
 - **certified-operators:** 183 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -39,11 +39,12 @@ Generated on 2026-12-08 06:49:34 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 1.14 | 1.14.22+x6d86c88 | 2026-02-23 |
 |  |  | 1.15 | 1.15.22+xfb6ee71 | 2026-02-23 |
 |  |  | 1.16 *(default)* | 1.16.16+xf0717b8 | 2026-02-23 |
-| `cisco-intersight` | Cisco Intersight | stable *(default)* | 1.0.5 | 2026-11-11 |
+| `cisco-intersight` | Cisco Intersight | stable *(default)* | 2.0.0 | 2026-12-08 |
 | `clife` | Isovalent Networking for Kubernetes | 1.16 | 1.16.23-cee.1 | 2026-08-05 |
 |  |  | 1.17 | 1.17.22-cee.1 | 2026-11-30 |
 |  |  | 1.18 | 1.18.17-cee.1 | 2026-12-01 |
-|  |  | 1.19 *(default)* | 1.19.11-cee.1 | 2026-12-03 |
+|  |  | 1.19 | 1.19.11-cee.1 | 2026-12-03 |
+|  |  | 1.20 *(default)* | 1.20.5-cee.1 | 2026-12-08 |
 | `cloud-native-postgresql` | EDB Postgres for Kubernetes | candidate | 1.31.0-rc1 | 2026-11-26 |
 |  |  | fast *(default)* | 1.30.2 | 2026-11-20 |
 |  |  | stable | 1.28.6 | 2026-11-20 |
@@ -159,8 +160,8 @@ Generated on 2026-12-08 06:49:34 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v1.14 | 1.14.1 | 2026-11-01 |
 | `ibm-data-reporter-operator` | IBM Data Reporter Operator | beta | 2.24.11 | 2026-11-08 |
 |  |  | stable *(default)* | 2.24.11 | 2026-11-08 |
-| `ibm-metrics-operator` | IBM Metrics Operator | beta | 2.24.11 | 2026-11-06 |
-|  |  | stable *(default)* | 2.24.11 | 2026-11-06 |
+| `ibm-metrics-operator` | IBM Metrics Operator | beta | 2.25.0 | 2026-12-09 |
+|  |  | stable *(default)* | 2.25.0 | 2026-12-09 |
 | `ibm-security-verify-access-operator` | IBM Verify Identity Access Operator | stable *(default)* | 26.5.0 | 2026-05-26 |
 | `ibm-storage-odf-operator` | IBM Storage ODF operator | stable-v1.9 *(default)* | 1.9.1 | 2026-10-06 |
 | `infinibox-operator-certified` | InfiniBox CSI Driver - Operator | alpha | 2.31.0 | 2026-11-13 |

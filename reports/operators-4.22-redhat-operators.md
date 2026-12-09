@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-09 03:56:54 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 152
 - **Channels:** 475
@@ -59,8 +59,8 @@ Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Eco
 |  |  | latest | 1.10.20 | 2026-01-15 |
 | `ansible-automation-platform-operator` | Ansible Automation Platform | stable-2.6 | 2.6.0+0.1796204974 | 2026-12-07 |
 |  |  | stable-2.6-cluster-scoped | 2.6.0+0.1796204866 | 2026-12-07 |
-|  |  | stable-2.7 *(default)* | 2.7.0+0.1796209106 | 2026-12-07 |
-|  |  | stable-2.7-cluster-scoped | 2.7.0+0.1796209118 | 2026-12-07 |
+|  |  | stable-2.7 *(default)* | 2.7.0+0.1796272882 | 2026-12-09 |
+|  |  | stable-2.7-cluster-scoped | 2.7.0+0.1796272171 | 2026-12-09 |
 | `ansible-cloud-addons-operator` | Ansible Cloud Addons | stable-2.5-cluster-scoped *(default)* | 2.5.0+0.1761049779 | 2026-01-16 |
 | `apicast-operator` | Red Hat Integration - 3scale APIcast gateway | threescale-2.11 | 0.5.3 | 2026-01-16 |
 |  |  | threescale-2.12 | 0.6.4 | 2026-01-16 |
@@ -95,8 +95,8 @@ Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Eco
 | `cluster-logging` | Red Hat OpenShift Logging | stable-6.5 | 6.5.4 | 2026-11-12 |
 |  |  | stable-6.6 | 6.6.2 | 2026-10-29 |
 |  |  | stable-6.7 *(default)* | 6.7.0 | 2026-11-04 |
-| `cluster-observability-operator` | Cluster Observability Operator | fast | 1.5.5 | 2026-11-05 |
-|  |  | stable *(default)* | 1.5.5 | 2026-11-05 |
+| `cluster-observability-operator` | Cluster Observability Operator | fast | 1.5.6 | 2026-12-08 |
+|  |  | stable *(default)* | 1.5.6 | 2026-12-08 |
 | `clusterresourceoverride` | ClusterResourceOverride Operator | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `compliance-operator` | Compliance Operator | 4.7 | 0.1.32 | 2026-03-31 |
 |  |  | release-0.1 | 0.1.61 | 2026-03-31 |
@@ -107,9 +107,9 @@ Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.6 | 3.6.10 | 2026-02-24 |
 |  |  | stable-3.7 | 3.7.14 | 2026-02-24 |
 |  |  | stable-3.8 | 3.8.15 | 2026-02-24 |
-|  |  | stable-3.9 | 3.9.28 | 2026-11-11 |
-|  |  | stable-3.10 | 3.10.28 | 2026-11-11 |
-|  |  | stable-3.12 | 3.12.24 | 2026-11-11 |
+|  |  | stable-3.9 | 3.9.29 | 2026-12-08 |
+|  |  | stable-3.10 | 3.10.29 | 2026-12-08 |
+|  |  | stable-3.12 | 3.12.25 | 2026-12-08 |
 |  |  | stable-3.13 | 3.13.11 | 2026-05-19 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-01 |
 |  |  | stable-3.15 | 3.15.10 | 2026-12-02 |
@@ -174,7 +174,7 @@ Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Eco
 | `kubevirt-hyperconverged` | OpenShift Virtualization | candidate | 4.22.18 | 2026-12-02 |
 |  |  | stable *(default)* | 4.22.18 | 2026-12-02 |
 | `kueue-operator` | Red Hat build of Kueue | stable-v1.3 | 1.3.2 | 2026-09-03 |
-|  |  | stable-v1.4 | 1.4.4 | 2026-11-06 |
+|  |  | stable-v1.4 | 1.4.5 | 2026-12-09 |
 |  |  | stable-v1.5 *(default)* | 1.5.1 | 2026-12-01 |
 | `leader-worker-set` | Leader Worker Set Operator | stable-v1.0 | 1.0.1 | 2026-09-21 |
 |  |  | stable-v1.1 *(default)* | 1.1.0 | 2026-12-07 |
@@ -184,7 +184,7 @@ Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 2.0.2 | 2026-12-08 |
 | `limitador-operator` | Limitador Operator | stable *(default)* | 1.4.4 | 2026-12-07 |
 | `local-storage-operator` | Local Storage | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
-| `logic-operator` | OpenShift Serverless Logic Operator | stable *(default)* | 1.39.2 | 2026-11-03 |
+| `logic-operator` | OpenShift Serverless Logic Operator | stable *(default)* | 1.39.3 | 2026-12-08 |
 |  |  | stable-1.37 | 1.37.6 | 2026-11-03 |
 |  |  | stable-1.38 | 1.38.4 | 2026-11-03 |
 | `logic-operator-rhel8` | OpenShift Serverless Logic Operator (Alpha) | alpha *(default)* | 1.36.1 | 2026-01-22 |
@@ -304,9 +304,9 @@ Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.6 | 3.6.10 | 2026-02-24 |
 |  |  | stable-3.7 | 3.7.14 | 2026-02-24 |
 |  |  | stable-3.8 | 3.8.15 | 2026-02-24 |
-|  |  | stable-3.9 | 3.9.28 | 2026-11-11 |
-|  |  | stable-3.10 | 3.10.28 | 2026-11-11 |
-|  |  | stable-3.12 | 3.12.24 | 2026-11-11 |
+|  |  | stable-3.9 | 3.9.29 | 2026-12-08 |
+|  |  | stable-3.10 | 3.10.29 | 2026-12-08 |
+|  |  | stable-3.12 | 3.12.25 | 2026-12-08 |
 |  |  | stable-3.13 | 3.13.11 | 2026-05-19 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-01 |
 |  |  | stable-3.15 | 3.15.10 | 2026-12-02 |
@@ -318,9 +318,9 @@ Generated on 2026-12-08 06:49:33 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.6 | 3.6.10 | 2026-02-24 |
 |  |  | stable-3.7 | 3.7.14 | 2026-02-24 |
 |  |  | stable-3.8 | 3.8.15 | 2026-02-24 |
-|  |  | stable-3.9 | 3.9.28 | 2026-11-11 |
-|  |  | stable-3.10 | 3.10.28 | 2026-11-11 |
-|  |  | stable-3.12 | 3.12.24 | 2026-11-11 |
+|  |  | stable-3.9 | 3.9.29 | 2026-12-08 |
+|  |  | stable-3.10 | 3.10.29 | 2026-12-08 |
+|  |  | stable-3.12 | 3.12.25 | 2026-12-08 |
 |  |  | stable-3.13 | 3.13.11 | 2026-05-19 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-01 |
 |  |  | stable-3.15 | 3.15.10 | 2026-12-02 |
