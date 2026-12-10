@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 183
 - **Channels:** 403
@@ -29,7 +29,7 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 | `appian-operator` | Appian operator | alpha *(default)* | 0.218.0 | 2026-10-26 |
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.3 | 2026-10-30 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.2.0 | 2026-12-01 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.3.0 | 2026-12-10 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-02-23 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-02-23 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-02-23 |
@@ -39,13 +39,13 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 1.14 | 1.14.22+x6d86c88 | 2026-02-23 |
 |  |  | 1.15 | 1.15.22+xfb6ee71 | 2026-02-23 |
 |  |  | 1.16 *(default)* | 1.16.16+xf0717b8 | 2026-02-23 |
-| `cisco-intersight` | Cisco Intersight | stable *(default)* | 2.0.0 | 2026-12-08 |
+| `cisco-intersight` | Cisco Intersight | stable *(default)* | 2.0.1 | 2026-12-10 |
 | `clife` | Isovalent Networking for Kubernetes | 1.16 | 1.16.23-cee.1 | 2026-08-05 |
 |  |  | 1.17 | 1.17.22-cee.1 | 2026-11-30 |
 |  |  | 1.18 | 1.18.17-cee.1 | 2026-12-01 |
 |  |  | 1.19 | 1.19.11-cee.1 | 2026-12-03 |
 |  |  | 1.20 *(default)* | 1.20.5-cee.1 | 2026-12-08 |
-| `cloud-native-postgresql` | EDB Postgres for Kubernetes | candidate | 1.31.0-rc1 | 2026-11-26 |
+| `cloud-native-postgresql` | EDB Postgres for Kubernetes | candidate | 1.31.0-rc2 | 2026-12-10 |
 |  |  | fast *(default)* | 1.30.2 | 2026-11-20 |
 |  |  | stable | 1.28.6 | 2026-11-20 |
 |  |  | stable-v1.25 | 1.25.9 | 2026-07-02 |
@@ -62,7 +62,7 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v1 *(default)* | 1.30.2 | 2026-11-19 |
 | `cockroachdb-certified` | CockroachDB Public Operator | stable *(default)* | 2.18.7 | 2026-11-05 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-02-27 |
-| `commvault-operator` | Commvault for OpenShift | stable *(default)* | 1.0.2 | 2026-10-29 |
+| `commvault-operator` | Commvault for OpenShift | stable *(default)* | 1.0.3 | 2026-12-09 |
 | `confluent-for-kubernetes` | Confluent for Kubernetes | 3.3 | 3.3.2 | 2026-11-25 |
 |  |  | 3.4 *(default)* | 3.4.1 | 2026-11-25 |
 | `conjur-follower-operator` | Conjur Enterprise Follower Operator | 2.5 | 2.5.3 | 2026-02-23 |
@@ -158,8 +158,8 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-1.14.0 | 1.14.0 | 2026-09-16 |
 |  |  | stable-1.14.1 | 1.14.1 | 2026-11-01 |
 |  |  | stable-v1.14 | 1.14.1 | 2026-11-01 |
-| `ibm-data-reporter-operator` | IBM Data Reporter Operator | beta | 2.24.11 | 2026-11-08 |
-|  |  | stable *(default)* | 2.24.11 | 2026-11-08 |
+| `ibm-data-reporter-operator` | IBM Data Reporter Operator | beta | 2.25.0 | 2026-12-09 |
+|  |  | stable *(default)* | 2.25.0 | 2026-12-09 |
 | `ibm-metrics-operator` | IBM Metrics Operator | beta | 2.25.0 | 2026-12-09 |
 |  |  | stable *(default)* | 2.25.0 | 2026-12-09 |
 | `ibm-security-verify-access-operator` | IBM Verify Identity Access Operator | stable *(default)* | 26.5.0 | 2026-05-26 |
@@ -192,7 +192,7 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
 |  |  | stable *(default)* | 0.27.0 | 2026-11-10 |
-| `iomete-operator` | IOMETE Operator | stable *(default)* | 1.0.0 | 2026-12-08 |
+| `iomete-operator` | IOMETE Operator | stable *(default)* | 1.0.1 | 2026-12-09 |
 | `ipm-controller` | Intel® Infrastructure Power Manager | stable *(default)* | 26.11.0 | 2026-11-26 |
 | `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.12 | 2026-12-01 |
 | `k8s-triliovault` | Trilio for Kubernetes | 3.1.x | 3.1.3 | 2026-07-27 |
@@ -218,7 +218,7 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v25.10 | 25.10.7 | 2026-11-13 |
 |  |  | stable-v26.10 | 26.10.3 | 2026-12-02 |
 | `mediation-openstack-operator` | Turbonomic OpenStack Probe Operator | alpha | 8.19.50-beta.1 | 2026-04-24 |
-|  |  | beta | 8.21.50-beta.1 | 2026-11-04 |
+|  |  | beta | 8.22.0-beta.1 | 2026-12-10 |
 |  |  | stable *(default)* | 8.21.50 | 2026-11-12 |
 | `merak-ai-agent` | Merak AI Agent Operator | alpha *(default)* | 0.3.0 | 2026-10-27 |
 | `microsoft-defender-for-containers-operator` | Microsoft Defender for Containers Operator | insiderfast *(default)* | 0.0.2 | 2026-11-19 |
@@ -237,7 +237,7 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 | `neuvector-certified-operator` | NeuVector Operator | beta *(default)* | 1.6.0 | 2026-11-26 |
 | `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.99.0-1 | 2026-12-02 |
 | `nginx-gateway-fabric` | NGINX Gateway Fabric | stable *(default)* | 1.7.1 | 2026-11-23 |
-| `nginx-ingress-operator` | Nginx Ingress Operator | alpha *(default)* | 3.9.1 | 2026-11-23 |
+| `nginx-ingress-operator` | Nginx Ingress Operator | alpha *(default)* | 3.9.2 | 2026-12-09 |
 | `nim-operator-certified` | The NVIDIA NIM Operator for Kubernetes | stable *(default)* | 3.1.2 | 2026-08-19 |
 | `nspc-operator` | NEC Storage Plug-in for Containers | stable *(default)* | 1.18.3 | 2026-10-27 |
 | `nutanixcsioperator` | Nutanix CSI Operator | stable-3.x *(default)* | 3.9.0 | 2026-10-16 |
@@ -368,7 +368,7 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.19.6 | 2026-11-26 |
 | `synaxg-operator` | SynaXG vDU card 102X Operator | alpha *(default)* | 1.2.0 | 2026-02-23 |
 | `synology-csi-operator` | Synology CSI Operator | alpha *(default)* | 0.4.2 | 2026-09-03 |
-| `t8c-certified` | Turbonomic Platform Operator | beta | 42.119.0-beta.1 | 2026-11-05 |
+| `t8c-certified` | Turbonomic Platform Operator | beta | 42.120.0-beta.1 | 2026-12-10 |
 |  |  | stable *(default)* | 42.119.0 | 2026-11-12 |
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
@@ -399,7 +399,7 @@ Generated on 2026-12-09 03:56:55 CET by `list_operators.py` from the Red Hat Eco
 | `tvo-operator` | Trilio for OpenStack | 6.0.x *(default)* | 6.1.1 | 2026-02-23 |
 |  |  | 6.1.x | 6.1.13 | 2026-05-22 |
 |  |  | 6.2.x | 6.2.6 | 2026-11-19 |
-| `vast-csi-operator` | VAST CSI driver operator | stable *(default)* | 2.7.4 | 2026-11-30 |
+| `vast-csi-operator` | VAST CSI driver operator | stable *(default)* | 2.7.5 | 2026-12-09 |
 | `vault-secrets-operator` | Vault Secrets Operator | stable *(default)* | 2.0.0 | 2026-11-13 |
 | `vcp-operator` | Venafi Control Plane Operator | alpha | 1.0.0 | 2026-02-23 |
 |  |  | stable *(default)* | 1.11.0 | 2026-11-04 |

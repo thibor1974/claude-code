@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 326
-- **Channels:** 538
+- **Channels:** 542
 - **community-operators:** 326 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -50,7 +50,7 @@ Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Eco
 | `ack-firehose-controller` | AWS Controllers for Kubernetes - Amazon Firehose | alpha *(default)* | 0.8.1 | 2026-11-05 |
 | `ack-fsx-controller` | AWS Controllers for Kubernetes - Amazon FSx | alpha *(default)* | 0.5.0 | 2026-12-04 |
 | `ack-glue-controller` | AWS Controllers for Kubernetes - Amazon Glue | alpha *(default)* | 1.6.0 | 2026-11-12 |
-| `ack-iam-controller` | AWS Controllers for Kubernetes - Amazon IAM | alpha *(default)* | 1.13.0 | 2026-12-02 |
+| `ack-iam-controller` | AWS Controllers for Kubernetes - Amazon IAM | alpha *(default)* | 1.13.1 | 2026-12-10 |
 | `ack-kafka-controller` | AWS Controllers for Kubernetes - Amazon Kafka | alpha *(default)* | 1.15.0 | 2026-11-19 |
 | `ack-keyspaces-controller` | AWS Controllers for Kubernetes - Amazon Keyspaces | alpha *(default)* | 1.9.0 | 2026-11-13 |
 | `ack-kinesis-controller` | AWS Controllers for Kubernetes - Amazon Kinesis | alpha *(default)* | 1.8.0 | 2026-11-14 |
@@ -194,7 +194,7 @@ Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Eco
 | `dns-operator` | DNS Operator | stable *(default)* | 0.6.0 | 2026-03-20 |
 | `dx-delivery-operator` | DX Delivery Operator | alpha *(default)* | 0.17.3 | 2026-12-02 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
-| `ea-hub` | EA-Hub | stable *(default)* | 1.6.23 | 2026-12-06 |
+| `ea-hub` | EA-Hub | stable *(default)* | 1.6.24 | 2026-12-09 |
 | `eclipse-amlen-operator` | eclipse-amlen-operator | alpha *(default)* | 1.0.0 | 2026-03-20 |
 |  |  | stable | 1.1.3 | 2026-03-20 |
 | `eclipse-che` | Eclipse Che | stable *(default)* | 7.125.0 | 2026-11-19 |
@@ -222,8 +222,8 @@ Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Eco
 | `fqdn-egress-operator` | FQDN Egress Operator | stable *(default)* | 1.0.7 | 2026-10-05 |
 | `frappe-operator` | Frappe Operator | alpha *(default)* | 5.2.7 | 2026-10-05 |
 | `github-arc-operator` | github-arc-operator | alpha *(default)* | 1.1.0 | 2026-03-20 |
-| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.3 | 2026-11-26 |
-|  |  | unstable | 3.6.3 | 2026-11-26 |
+| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.4 | 2026-12-10 |
+|  |  | unstable | 3.6.4 | 2026-12-10 |
 | `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.55.2 | 2026-12-03 |
 | `gitops-primer` | gitops-primer | alpha *(default)* | 0.0.11 | 2026-03-20 |
 | `gitwebhook-operator` | GitWebhook operator | alpha *(default)* | 0.1.2 | 2026-03-20 |
@@ -355,7 +355,7 @@ Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Eco
 | `neuvector-community-operator` | NeuVector Operator | beta *(default)* | 1.6.5 | 2026-11-26 |
 | `nexus-operator` | EDP Nexus Operator | alpha *(default)* | 3.0.0 | 2026-03-20 |
 | `nexus-operator-m88i` | Nexus Operator | alpha *(default)* | 0.6.0 | 2026-03-20 |
-| `nfs-provisioner-operator` | NFS Provisioner Operator | alpha *(default)* | 0.0.9 | 2026-04-16 |
+| `nfs-provisioner-operator` | NFS Provisioner Operator | alpha *(default)* | 0.0.10 | 2026-12-10 |
 | `nlp-server` | nlp-server | alpha *(default)* | 0.8.6 | 2026-03-20 |
 | `node-discovery-operator` | node-discovery-operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `node-healthcheck-operator` | Node Health Check Operator | alpha | 0.1.1 | 2026-03-20 |
@@ -397,12 +397,16 @@ Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Eco
 | `project-quay` | Project Quay | stable-3.6 | 3.6.2 | 2026-03-20 |
 |  |  | stable-3.7 | 3.7.11 | 2026-03-20 |
 |  |  | stable-3.8 | 3.8.13 | 2026-03-20 |
+|  |  | stable-3.9 | 3.9.28 | 2026-11-24 |
+|  |  | stable-3.10 | 3.10.28 | 2026-11-24 |
 |  |  | stable-3.11 | 3.11.13 | 2026-03-20 |
 |  |  | stable-3.12 | 3.12.24 | 2026-11-18 |
 |  |  | stable-3.13 | 3.13.11 | 2026-03-20 |
-|  |  | stable-3.14 | 3.14.10 | 2026-11-21 |
+|  |  | stable-3.14 | 3.14.11 | 2026-12-10 |
 |  |  | stable-3.15 | 3.15.8 | 2026-09-04 |
+|  |  | stable-3.16 | 3.16.8 | 2026-12-07 |
 |  |  | stable-3.17 *(default)* | 3.17.7 | 2026-11-19 |
+|  |  | stable-3.18 | 3.18.3 | 2026-11-24 |
 | `prometheus` | Prometheus Operator | beta *(default)* | 0.56.3 | 2026-03-20 |
 | `prometheus-exporter-operator` | Prometheus Exporter Operator | alpha *(default)* | 0.7.0 | 2026-03-20 |
 | `pubsubplus-eventbroker-operator` | Solace PubSub+ Event Broker Operator | stable *(default)* | 1.4.2 | 2026-08-19 |
@@ -471,7 +475,7 @@ Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Eco
 | `stackgres-community` | StackGres | candidate | 1.19.6 | 2026-11-30 |
 |  |  | fast | 1.19.6 | 2026-11-30 |
 |  |  | stable *(default)* | 1.19.6 | 2026-11-30 |
-| `storage-based-remediation` | Storage-Based Remediation - Community Edition | stable *(default)* | 0.3.0 | 2026-06-19 |
+| `storage-based-remediation` | Storage-Based Remediation - Community Edition | stable *(default)* | 0.3.1 | 2026-12-09 |
 | `strimzi-kafka-operator` | Strimzi | stable | 0.51.0 | 2026-03-20 |
 |  |  | strimzi-0.23.x | 0.23.0 | 2026-03-20 |
 |  |  | strimzi-0.24.x | 0.24.0 | 2026-03-20 |
@@ -534,7 +538,7 @@ Generated on 2026-12-09 03:57:01 CET by `list_operators.py` from the Red Hat Eco
 | `tempo-operator` | Community Tempo Operator | alpha *(default)* | 0.24.0 | 2026-12-01 |
 | `tf-controller` | Weave GitOps Terraform Controller | stable *(default)* | 0.9.0-rc.8 | 2026-03-20 |
 | `tidb-operator` | TiDB Operator | stable *(default)* | 1.3.1 | 2026-03-20 |
-| `tls-compliance-operator` | TLS Compliance Operator | stable *(default)* | 1.2.2 | 2026-12-08 |
+| `tls-compliance-operator` | TLS Compliance Operator | stable *(default)* | 1.2.3 | 2026-12-10 |
 | `trident-operator` | NetApp Trident | stable *(default)* | 26.2.1 | 2026-07-10 |
 | `trustify-operator` | Trustify Operator | alpha *(default)* | 0.1.0-alpha.9 | 2026-03-20 |
 | `ucs-ci-solutions-operator` | UCS-CI-Solutions-Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
