@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 183
-- **Channels:** 403
-- **certified-operators:** 183 operators
+- **Operators:** 184
+- **Channels:** 408
+- **certified-operators:** 184 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -29,7 +29,8 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 | `appian-operator` | Appian operator | alpha *(default)* | 0.218.0 | 2026-10-26 |
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.3 | 2026-10-30 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.3.0 | 2026-12-10 |
+| `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-11 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.4.0 | 2026-12-10 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-02-23 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-02-23 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-02-23 |
@@ -90,7 +91,7 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable | 24.1.10 | 2026-02-23 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-02-23 |
 |  |  | stable-v24.3 *(default)* | 24.3.6 | 2026-02-23 |
-|  |  | stable-v26.3 | 26.3.1-1 | 2026-12-03 |
+|  |  | stable-v26.3 | 26.3.2-1 | 2026-12-10 |
 | `docling-operator` | Docling Operator | alpha *(default)* | 0.1.0 | 2026-10-13 |
 | `dxoperator` | DxOperator V1 Legacy | alpha *(default)* | 1.0.78 | 2026-03-17 |
 | `dxoperator-v2` | DxOperator | alpha *(default)* | 2.0.89 | 2026-09-10 |
@@ -106,7 +107,7 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 | `exascaler-csi-driver-operator` | EXAScaler CSI File Driver | alpha *(default)* | 2.10.0 | 2026-09-19 |
 | `f5-ai-security-operator` | F5 Ai Security Operator | alpha | 0.4.3 | 2026-09-04 |
 |  |  | release-testing | 0.0.3 | 2026-09-04 |
-|  |  | stable *(default)* | 0.19.0 | 2026-11-23 |
+|  |  | stable *(default)* | 0.20.0 | 2026-12-10 |
 | `f5-bigip-ctlr-operator` | F5 Container Ingress Services | alpha | 1.24.0 | 2026-11-20 |
 |  |  | beta | 1.24.0 | 2026-11-20 |
 |  |  | stable *(default)* | 1.24.0 | 2026-11-20 |
@@ -115,7 +116,7 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.0.9 | 2026-11-22 |
 | `falcon-operator` | CrowdStrike Falcon Platform - Operator | certified-1.0 *(default)* | 1.16.1 | 2026-11-19 |
 | `flow-cni-operator` | nutanix-flow-cni | alpha *(default)* | 1.1.0 | 2026-09-22 |
-| `fujitsu-enterprise-postgres-operator` | Fujitsu Enterprise Postgres Operator | stable *(default)* | 8.3.7 | 2026-12-04 |
+| `fujitsu-enterprise-postgres-operator` | Fujitsu Enterprise Postgres Operator | stable *(default)* | 8.3.8 | 2026-12-10 |
 |  |  | stable-z | 7.3.7 | 2026-09-02 |
 | `function-mesh` | Function Mesh Operator | alpha *(default)* | 0.7.0 | 2026-02-23 |
 | `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.3 | 2026-11-26 |
@@ -192,7 +193,7 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
 |  |  | stable *(default)* | 0.27.0 | 2026-11-10 |
-| `iomete-operator` | IOMETE Operator | stable *(default)* | 1.0.1 | 2026-12-09 |
+| `iomete-operator` | IOMETE Operator | stable *(default)* | 1.0.2 | 2026-12-10 |
 | `ipm-controller` | Intel® Infrastructure Power Manager | stable *(default)* | 26.11.0 | 2026-11-26 |
 | `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.12 | 2026-12-01 |
 | `k8s-triliovault` | Trilio for Kubernetes | 3.1.x | 3.1.3 | 2026-07-27 |
@@ -209,7 +210,7 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 | `kubeblocks` | KubeBlocks | stable *(default)* | 1.0.1 | 2026-02-23 |
 | `kubecost-operator` | Kubecost | alpha | 2.8.2 | 2026-07-29 |
 |  |  | stable *(default)* | 3.3.2 | 2026-11-20 |
-| `kubeturbo-certified` | Kubeturbo Operator | beta | 8.21.50-beta.1 | 2026-11-04 |
+| `kubeturbo-certified` | Kubeturbo Operator | beta | 8.22.0-beta.1 | 2026-12-10 |
 |  |  | stable *(default)* | 8.21.50 | 2026-11-11 |
 | `kurrentdb-operator` | KurrentDB Operator | stable-v1 *(default)* | 1.6.0-0 | 2026-06-08 |
 | `lightbits-operator` | Lightbits Operator | alpha *(default)* | 1.3.0 | 2026-04-27 |
@@ -249,7 +250,7 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v26.4 | 26.4.1 | 2026-07-23 |
 |  |  | v26.7 | 26.7.1 | 2026-11-19 |
 |  |  | v26.10 | 26.10.0-1 | 2026-11-26 |
-| `nxiq-operator-certified` | Nexus IQ Operator | stable *(default)* | 1.204.5-1 | 2026-10-31 |
+| `nxiq-operator-certified` | Nexus IQ Operator | stable *(default)* | 1.204.7-1 | 2026-12-10 |
 | `odigos-operator` | Odigos Operator | alpha *(default)* | 1.37.1 | 2026-09-22 |
 | `open-liberty-certified` | Open Liberty | beta2 | 0.8.1 | 2026-02-23 |
 |  |  | v1.2 | 1.2.2 | 2026-02-23 |
@@ -266,7 +267,7 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 | `portworx-certified` | Portworx Enterprise | alpha | 26.5.0 | 2026-11-12 |
 |  |  | stable *(default)* | 26.5.0 | 2026-11-12 |
 | `portworx-multi-cluster-certified` | Portworx Multi-Cluster Operator | stable *(default)* | 26.2.0 | 2026-10-29 |
-| `prometurbo-certified` | Prometurbo Operator | beta | 8.21.50-beta.1 | 2026-11-04 |
+| `prometurbo-certified` | Prometurbo Operator | beta | 8.22.0-beta.1 | 2026-12-10 |
 |  |  | stable *(default)* | 8.21.50 | 2026-11-11 |
 | `pubsubplus-eventbroker-operator` | Solace PubSub+ Event Broker Operator | stable *(default)* | 1.4.2 | 2026-08-12 |
 | `rbln-npu-operator` | RBLN operator | candidate | 0.6.0 | 2026-10-16 |
@@ -306,11 +307,13 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-09-09 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-10 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-10 |
 | `stackable-druid-operator` | Stackable Operator for Apache Druid | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-10 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-10 |
 | `stackable-hbase-operator` | Stackable Operator for Apache HBase | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
@@ -330,7 +333,8 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 | `stackable-listener-operator` | Stackable Listener Operator | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-10 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-10 |
 | `stackable-nifi-operator` | Stackable Operator for Apache NiFi | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
@@ -346,7 +350,8 @@ Generated on 2026-12-10 08:11:29 CET by `list_operators.py` from the Red Hat Eco
 | `stackable-secret-operator` | Stackable Secret Operator | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-10 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-10 |
 | `stackable-spark-operator` | Stackable Operator for Apache Spark | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |

@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-11 09:42:27 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 326
-- **Channels:** 542
-- **community-operators:** 326 operators
+- **Operators:** 322
+- **Channels:** 537
+- **community-operators:** 322 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -14,20 +14,20 @@ Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Eco
 | `3scale-community-operator` | 3scale API Management | threescale-2.11 | 0.8.2 | 2026-03-20 |
 |  |  | threescale-2.12 | 0.9.0 | 2026-03-20 |
 |  |  | threescale-2.13 *(default)* | 0.10.1 | 2026-03-20 |
-| `ack-acm-controller` | AWS Controllers for Kubernetes - Amazon ACM | alpha *(default)* | 1.12.0 | 2026-11-11 |
-| `ack-acmpca-controller` | AWS Controllers for Kubernetes - Amazon ACM PCA | alpha *(default)* | 1.9.0 | 2026-12-02 |
-| `ack-apigateway-controller` | AWS Controllers for Kubernetes - Amazon API Gateway | alpha *(default)* | 1.12.1 | 2026-11-26 |
+| `ack-acm-controller` | AWS Controllers for Kubernetes - Amazon ACM | alpha *(default)* | 1.13.0 | 2026-12-11 |
+| `ack-acmpca-controller` | AWS Controllers for Kubernetes - Amazon ACM PCA | alpha *(default)* | 1.10.0 | 2026-12-11 |
+| `ack-apigateway-controller` | AWS Controllers for Kubernetes - Amazon API Gateway | alpha *(default)* | 1.13.0 | 2026-12-11 |
 | `ack-apigatewayv2-controller` | AWS Controllers for Kubernetes - Amazon API Gateway v2 | alpha *(default)* | 1.9.0 | 2026-11-11 |
-| `ack-applicationautoscaling-controller` | AWS Controllers for Kubernetes - Amazon Application Auto Scaling | alpha *(default)* | 1.10.0 | 2026-11-11 |
-| `ack-athena-controller` | AWS Controllers for Kubernetes - Amazon Athena | alpha *(default)* | 1.11.1 | 2026-11-25 |
+| `ack-applicationautoscaling-controller` | AWS Controllers for Kubernetes - Amazon Application Auto Scaling | alpha *(default)* | 1.11.0 | 2026-12-11 |
+| `ack-athena-controller` | AWS Controllers for Kubernetes - Amazon Athena | alpha *(default)* | 1.12.0 | 2026-12-11 |
 | `ack-autoscaling-controller` | AWS Controllers for Kubernetes - Amazon EC2 Auto Scaling | alpha *(default)* | 1.7.0 | 2026-12-01 |
 | `ack-backup-controller` | AWS Controllers for Kubernetes - Amazon Backup | alpha *(default)* | 1.6.0 | 2026-11-11 |
 | `ack-bedrock-controller` | AWS Controllers for Kubernetes - Amazon Bedrock | alpha *(default)* | 1.7.0 | 2026-11-11 |
-| `ack-bedrockagent-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent | alpha *(default)* | 1.7.0 | 2026-11-11 |
+| `ack-bedrockagent-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent | alpha *(default)* | 1.8.0 | 2026-12-11 |
 | `ack-bedrockagentcorecontrol-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent Core Control | alpha *(default)* | 1.21.2 | 2026-12-02 |
-| `ack-cloudfront-controller` | AWS Controllers for Kubernetes - Amazon CloudFront | alpha *(default)* | 1.11.0 | 2026-11-11 |
+| `ack-cloudfront-controller` | AWS Controllers for Kubernetes - Amazon CloudFront | alpha *(default)* | 1.12.0 | 2026-12-11 |
 | `ack-cloudtrail-controller` | AWS Controllers for Kubernetes - Amazon CloudTrail | alpha *(default)* | 1.10.0 | 2026-11-11 |
-| `ack-cloudwatch-controller` | AWS Controllers for Kubernetes - Amazon CloudWatch | alpha *(default)* | 1.12.0 | 2026-11-12 |
+| `ack-cloudwatch-controller` | AWS Controllers for Kubernetes - Amazon CloudWatch | alpha *(default)* | 1.13.0 | 2026-12-11 |
 | `ack-cloudwatchlogs-controller` | AWS Controllers for Kubernetes - Amazon CloudWatch Logs | alpha *(default)* | 1.11.0 | 2026-11-12 |
 | `ack-codeartifact-controller` | AWS Controllers for Kubernetes - Amazon codeartifact | alpha *(default)* | 1.10.0 | 2026-11-11 |
 | `ack-cognitoidentityprovider-controller` | AWS Controllers for Kubernetes - Amazon Cognito Identity Provider | alpha *(default)* | 1.10.0 | 2026-11-11 |
@@ -78,7 +78,7 @@ Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Eco
 | `ack-s3files-controller` | AWS Controllers for Kubernetes - Amazon S3Files | alpha *(default)* | 1.5.0 | 2026-11-24 |
 | `ack-s3tables-controller` | AWS Controllers for Kubernetes - Amazon S3 Tables | alpha *(default)* | 1.5.0 | 2026-11-20 |
 | `ack-s3vectors-controller` | AWS Controllers for Kubernetes - Amazon S3 Vectors | alpha *(default)* | 1.5.0 | 2026-11-23 |
-| `ack-sagemaker-controller` | AWS Controllers for Kubernetes - Amazon SageMaker | alpha *(default)* | 1.13.0 | 2026-11-25 |
+| `ack-sagemaker-controller` | AWS Controllers for Kubernetes - Amazon SageMaker | alpha *(default)* | 1.14.0 | 2026-12-11 |
 | `ack-secretsmanager-controller` | AWS Controllers for Kubernetes - Amazon Secrets Manager | alpha *(default)* | 1.9.0 | 2026-11-12 |
 | `ack-ses-controller` | AWS Controllers for Kubernetes - Amazon SES | alpha *(default)* | 1.8.0 | 2026-11-11 |
 | `ack-sfn-controller` | AWS Controllers for Kubernetes - Amazon Step Functions | alpha *(default)* | 1.10.0 | 2026-11-12 |
@@ -124,7 +124,7 @@ Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Eco
 |  |  | ocm-2.10 | 0.7.71 | 2026-03-20 |
 |  |  | ocm-2.11 | 0.7.73 | 2026-03-20 |
 |  |  | ocm-2.13 | 0.7.74 | 2026-03-20 |
-| `attune` | Attune | stable *(default)* | 0.1.40 | 2026-11-26 |
+| `attune` | Attune | stable *(default)* | 0.1.41 | 2026-12-10 |
 | `authorino-operator` | Authorino Operator | alpha | 0.8.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.16.0 | 2026-03-20 |
 | `automotive-infra` | Automotive-CI | alpha *(default)* | 0.0.10 | 2026-03-20 |
@@ -211,11 +211,10 @@ Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Eco
 | `eventing-kogito` | Kogito Knative Eventing Source | alpha *(default)* | 1.2.0 | 2026-03-20 |
 | `external-secrets-operator` | External Secrets Operator | alpha *(default)* | 0.11.0 | 2026-03-20 |
 |  |  | stable | 0.11.0 | 2026-03-20 |
-| `fence-agents-remediation` | Fence Agents Remediation Operator - Community Edition | stable *(default)* | 0.8.1 | 2026-12-07 |
 | `file-integrity-console-plugin` | File Integrity Console Plugin | stable-4.22 *(default)* | 0.4.1 | 2026-08-08 |
 | `flink-kubernetes-operator` | Flink Kubernetes Operator | alpha *(default)* | 1.16.1 | 2026-11-03 |
 | `flux` | Flux | stable *(default)* | 2.3.0 | 2026-03-20 |
-| `flux-operator` | Flux Operator | stable *(default)* | 0.64.1 | 2026-12-07 |
+| `flux-operator` | Flux Operator | stable *(default)* | 0.65.0 | 2026-12-10 |
 | `flyway-operator` | Flyway Operator | stable-v0 | 0.7.1 | 2026-11-10 |
 |  |  | stable-v0.7 *(default)* | 0.7.1 | 2026-11-10 |
 | `fossul-operator` | Fossul Operator | alpha *(default)* | 0.6.0 | 2026-03-20 |
@@ -360,8 +359,6 @@ Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Eco
 | `node-discovery-operator` | node-discovery-operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `node-healthcheck-operator` | Node Health Check Operator | alpha | 0.1.1 | 2026-03-20 |
 |  |  | candidate | 0.3.0 | 2026-03-20 |
-|  |  | stable *(default)* | 0.12.1 | 2026-12-07 |
-| `node-maintenance-operator` | Node Maintenance Operator - Community Edition | stable *(default)* | 0.21.1 | 2026-12-07 |
 | `nsm-operator` | nsm-operator | alpha *(default)* | 1.8.0 | 2026-03-20 |
 | `oadp-operator` | OADP Operator | beta | 0.4.2 | 2026-03-20 |
 |  |  | stable *(default)* | 0.5.6 | 2026-03-20 |
@@ -442,7 +439,6 @@ Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.0.12 | 2026-03-20 |
 | `sap-hana-express-operator` | SAP Hana Express Operator | stable *(default)* | 1.0.2 | 2026-03-20 |
 | `seldon-operator` | Seldon Operator | stable *(default)* | 1.14.1 | 2026-03-20 |
-| `self-node-remediation` | Self Node Remediation Operator - Community Edition | stable *(default)* | 0.13.1 | 2026-12-07 |
 | `service-binding-operator` | Service Binding Operator | beta | 0.10.0 | 2026-03-20 |
 |  |  | candidate | 0.11.0 | 2026-03-20 |
 |  |  | stable *(default)* | 1.4.0 | 2026-03-20 |
@@ -475,7 +471,6 @@ Generated on 2026-12-10 08:11:32 CET by `list_operators.py` from the Red Hat Eco
 | `stackgres-community` | StackGres | candidate | 1.19.6 | 2026-11-30 |
 |  |  | fast | 1.19.6 | 2026-11-30 |
 |  |  | stable *(default)* | 1.19.6 | 2026-11-30 |
-| `storage-based-remediation` | Storage-Based Remediation - Community Edition | stable *(default)* | 0.3.1 | 2026-12-09 |
 | `strimzi-kafka-operator` | Strimzi | stable | 0.51.0 | 2026-03-20 |
 |  |  | strimzi-0.23.x | 0.23.0 | 2026-03-20 |
 |  |  | strimzi-0.24.x | 0.24.0 | 2026-03-20 |
