@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-11 09:42:23 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-12 09:58:17 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 153
 - **Channels:** 477
@@ -120,7 +120,7 @@ Generated on 2026-12-11 09:42:23 CET by `list_operators.py` from the Red Hat Eco
 | `datagrid` | Data Grid | 8.2.x | 8.2.8 | 2026-01-15 |
 |  |  | 8.3.x | 8.3.9 | 2026-01-15 |
 |  |  | 8.4.x | 8.4.16 | 2026-01-15 |
-|  |  | stable *(default)* | 8.6.10 | 2026-11-04 |
+|  |  | stable *(default)* | 8.6.11 | 2026-12-11 |
 | `deployment-validation-operator` | Deployment Validation Operator | alpha *(default)* | 0.7.18 | 2026-09-24 |
 | `devspaces` | Red Hat OpenShift Dev Spaces | stable *(default)* | 3.31.5 | 2026-11-26 |
 | `devworkspace-operator` | DevWorkspace Operator | fast *(default)* | 1.1.1 | 2026-11-26 |
@@ -186,8 +186,8 @@ Generated on 2026-12-11 09:42:23 CET by `list_operators.py` from the Red Hat Eco
 | `limitador-operator` | Limitador Operator | stable *(default)* | 1.4.4 | 2026-12-07 |
 | `local-storage-operator` | Local Storage | stable *(default)* | 4.22.0-202611210521 | 2026-11-30 |
 | `logic-operator` | OpenShift Serverless Logic Operator | stable *(default)* | 1.39.3 | 2026-12-08 |
-|  |  | stable-1.37 | 1.37.6 | 2026-11-03 |
-|  |  | stable-1.38 | 1.38.4 | 2026-11-03 |
+|  |  | stable-1.37 | 1.37.7 | 2026-12-11 |
+|  |  | stable-1.38 | 1.38.5 | 2026-12-11 |
 | `logic-operator-rhel8` | OpenShift Serverless Logic Operator (Alpha) | alpha *(default)* | 1.36.1 | 2026-01-22 |
 | `loki-operator` | Loki Operator | stable-6.5 | 6.5.5 | 2026-12-09 |
 |  |  | stable-6.6 | 6.6.3 | 2026-12-09 |
@@ -399,7 +399,7 @@ Generated on 2026-12-11 09:42:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | eus-2.8 | 2.8.5 | 2026-06-18 |
 |  |  | eus-2.16 | 2.16.3 | 2026-06-18 |
 |  |  | eus-2.25 | 2.25.8 | 2026-07-02 |
-|  |  | eus-3.5 | 3.5.5 | 2026-12-09 |
+|  |  | eus-3.5 | 3.5.6 | 2026-12-11 |
 |  |  | fast | 2.25.8 | 2026-07-02 |
 |  |  | fast-3.x | 3.3.1 | 2026-06-18 |
 |  |  | stable | 2.25.8 | 2026-07-02 |
@@ -412,10 +412,10 @@ Generated on 2026-12-11 09:42:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-2.25 | 2.25.8 | 2026-07-02 |
 |  |  | stable-3.3 | 3.3.4 | 2026-07-02 |
 |  |  | stable-3.4 | 3.4.6 | 2026-11-02 |
-|  |  | stable-3.5 | 3.5.5 | 2026-12-09 |
-|  |  | stable-3.x *(default)* | 3.5.5 | 2026-12-09 |
+|  |  | stable-3.5 | 3.5.6 | 2026-12-11 |
+|  |  | stable-3.x *(default)* | 3.5.6 | 2026-12-11 |
 |  |  | support-required-upgrade | 3.3.4 | 2026-07-02 |
-|  |  | support-required-upgrade-3.5 | 3.5.5 | 2026-12-09 |
+|  |  | support-required-upgrade-3.5 | 3.5.6 | 2026-12-11 |
 | `rhpam-kogito-operator` | RHPAM Kogito Operator | 7.x *(default)* | 7.13.5-4 | 2026-01-15 |
 | `rhsso-operator` | Red Hat Single Sign-On Operator | alpha | 7.5.1-opr-005 | 2026-01-15 |
 |  |  | stable *(default)* | 7.6.14-opr-001 | 2026-11-12 |

@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-12 09:58:18 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 184
-- **Channels:** 408
+- **Channels:** 420
 - **certified-operators:** 184 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -15,7 +15,7 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 4.4.3-2 | 2026-03-09 |
 | `aci-containers-operator` | Cisco ACI Containers Operator | stable *(default)* | 1.0.12 | 2026-08-20 |
 | `aic-operator` | AIC Operator | stable *(default)* | 0.5.0 | 2026-10-22 |
-| `airlock-microgateway` | Airlock Microgateway | 5.0 | 5.0.12 | 2026-11-13 |
+| `airlock-microgateway` | Airlock Microgateway | 5.0 | 5.0.13 | 2026-12-11 |
 |  |  | 5.1 | 5.1.9 | 2026-11-12 |
 |  |  | 5.2 *(default)* | 5.2.3 | 2026-11-11 |
 |  |  | stable | 5.2.3 | 2026-11-11 |
@@ -47,20 +47,21 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 1.19 | 1.19.11-cee.1 | 2026-12-03 |
 |  |  | 1.20 *(default)* | 1.20.5-cee.1 | 2026-12-08 |
 | `cloud-native-postgresql` | EDB Postgres for Kubernetes | candidate | 1.31.0-rc2 | 2026-12-10 |
-|  |  | fast *(default)* | 1.30.2 | 2026-11-20 |
-|  |  | stable | 1.28.6 | 2026-11-20 |
+|  |  | fast *(default)* | 1.31.0 | 2026-12-12 |
+|  |  | stable | 1.31.0 | 2026-12-12 |
 |  |  | stable-v1.25 | 1.25.9 | 2026-07-02 |
 |  |  | stable-v1.26 | 1.26.3 | 2026-07-02 |
 |  |  | stable-v1.27 | 1.27.4 | 2026-07-02 |
-|  |  | stable-v1.28 | 1.28.6 | 2026-11-20 |
+|  |  | stable-v1.28 | 1.28.7 | 2026-12-11 |
 |  |  | stable-v1.29 | 1.29.3 | 2026-09-29 |
-|  |  | stable-v1.30 | 1.30.2 | 2026-11-20 |
+|  |  | stable-v1.30 | 1.30.3 | 2026-12-12 |
+|  |  | stable-v1.31 | 1.31.0 | 2026-12-12 |
 | `cloudcasa-operator` | CloudCasa Operator | stable *(default)* | 4.1.7 | 2026-11-26 |
 | `cloudera-streams-messaging-kubernetes-operator` | Cloudera Streams Messaging - Kubernetes Operator for Apache Kafka | 1.2.x | 1.4.0-b199 | 2026-02-23 |
 |  |  | 1.5.x | 1.5.0-b123 | 2026-02-23 |
 |  |  | stable *(default)* | 1.5.0-b123 | 2026-02-23 |
 | `cloudnative-pg` | CloudNativePG | candidate | 1.31.0-rc2 | 2026-12-04 |
-|  |  | stable-v1 *(default)* | 1.30.2 | 2026-11-19 |
+|  |  | stable-v1 *(default)* | 1.31.0 | 2026-12-12 |
 | `cockroachdb-certified` | CockroachDB Public Operator | stable *(default)* | 2.18.7 | 2026-11-05 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-02-27 |
 | `commvault-operator` | Commvault for OpenShift | stable *(default)* | 1.0.3 | 2026-12-09 |
@@ -138,8 +139,8 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v25.10 | 25.10.1 | 2026-06-10 |
 |  |  | v26.3 | 26.3.3 | 2026-06-25 |
 |  |  | v26.7 *(default)* | 26.7.3 | 2026-11-19 |
-| `habana-ai-operator` | Intel Gaudi Base Operator | 1.24 | 1.24.2-481 | 2026-10-08 |
-|  |  | stable *(default)* | 1.24.2-481 | 2026-10-08 |
+| `habana-ai-operator` | Intel Gaudi Base Operator | 1.24 | 1.24.3-270 | 2026-12-11 |
+|  |  | stable *(default)* | 1.24.3-270 | 2026-12-11 |
 | `hammerspace-csi-operator` | Hammerspace CSI Operator | stable *(default)* | 0.1.1 | 2026-10-21 |
 | `hammu-platform` | Hammu Platform | alpha *(default)* | 0.1.0 | 2026-06-26 |
 | `harness-gitops-operator` | Harness GitOps Operator | alpha *(default)* | 0.6.1 | 2026-10-01 |
@@ -193,7 +194,7 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
 |  |  | stable *(default)* | 0.27.0 | 2026-11-10 |
-| `iomete-operator` | IOMETE Operator | stable *(default)* | 1.0.2 | 2026-12-10 |
+| `iomete-operator` | IOMETE Operator | stable *(default)* | 1.1.0 | 2026-12-11 |
 | `ipm-controller` | Intel® Infrastructure Power Manager | stable *(default)* | 26.11.0 | 2026-11-26 |
 | `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.12 | 2026-12-01 |
 | `k8s-triliovault` | Trilio for Kubernetes | 3.1.x | 3.1.3 | 2026-07-27 |
@@ -290,7 +291,7 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v1.6 *(default)* | 1.6.3 | 2026-10-06 |
 | `runtime-fabric-operator` | Runtime Fabric Operator | alpha | 3.0.41102 | 2026-11-19 |
 |  |  | stable *(default)* | 3.0.41102 | 2026-11-19 |
-| `seawise-backup-operator` | Seawise Backup Dashboard | alpha *(default)* | 0.1.2 | 2026-06-29 |
+| `seawise-backup-operator` | Seawise Backup Dashboard | alpha *(default)* | 0.1.3 | 2026-12-11 |
 | `simplyblock-operator` | Simplyblock Operator | alpha *(default)* | 26.4.0-beta7 | 2026-12-08 |
 | `sn-operator` | StreamNative Operator | alpha *(default)* | 0.21.21 | 2026-11-27 |
 |  |  | beta | 0.21.21 | 2026-11-27 |
@@ -302,7 +303,8 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 | `stackable-airflow-operator` | Stackable Operator for Apache Airflow | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackable-commons-operator` | Stackable Commons Operator | 25.3 | 26.3.0 | 2026-07-27 |
 |  |  | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-09-09 |
@@ -317,19 +319,23 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 | `stackable-hbase-operator` | Stackable Operator for Apache HBase | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackable-hdfs-operator` | Stackable Operator for Apache Hadoop HDFS | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-11 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-11 |
 | `stackable-hive-operator` | Stackable Operator for Apache Hive | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-11 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-11 |
 | `stackable-kafka-operator` | Stackable Operator for Apache Kafka | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackable-listener-operator` | Stackable Listener Operator | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
@@ -342,11 +348,13 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 | `stackable-opa-operator` | Stackable Operator for the Open Policy Agent | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackable-opensearch-operator` | Stackable Operator for OpenSearch | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-11 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-11 |
 | `stackable-secret-operator` | Stackable Secret Operator | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
@@ -355,19 +363,23 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 | `stackable-spark-operator` | Stackable Operator for Apache Spark | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackable-superset-operator` | Stackable Operator for Apache Superset | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackable-trino-operator` | Stackable Operator for Trino | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-11 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-11 |
 | `stackable-zookeeper-operator` | Stackable Operator for Apache ZooKeeper | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackgres-certified` | StackGres | candidate | 1.19.6 | 2026-11-26 |
 |  |  | fast | 1.19.6 | 2026-11-26 |
 |  |  | stable *(default)* | 1.19.6 | 2026-11-26 |
@@ -378,7 +390,7 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
-|  |  | candidate-v3 *(default)* | 3.2.0-rc9 | 2026-12-05 |
+|  |  | candidate-v3 *(default)* | 3.2.1-rc.1 | 2026-12-11 |
 |  |  | candidate-v3.1 | 3.1.2-rc1 | 2026-12-04 |
 |  |  | fast-v3 | 3.1.1 | 2026-10-13 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
@@ -418,4 +430,4 @@ Generated on 2026-12-11 09:42:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v7.0 *(default)* | 7.0.32-1 | 2026-10-22 |
 |  |  | stable-v8.0 | 8.0.0 | 2026-11-10 |
 | `zk-operator` | ZooKeeper Operator | stable *(default)* | 0.0.1 | 2026-09-02 |
-| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.3 | 2026-11-25 |
+| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.4 | 2026-12-11 |

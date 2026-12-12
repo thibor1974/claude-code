@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-11 09:42:27 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-12 09:58:21 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 322
-- **Channels:** 537
+- **Channels:** 538
 - **community-operators:** 322 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -17,14 +17,14 @@ Generated on 2026-12-11 09:42:27 CET by `list_operators.py` from the Red Hat Eco
 | `ack-acm-controller` | AWS Controllers for Kubernetes - Amazon ACM | alpha *(default)* | 1.13.0 | 2026-12-11 |
 | `ack-acmpca-controller` | AWS Controllers for Kubernetes - Amazon ACM PCA | alpha *(default)* | 1.10.0 | 2026-12-11 |
 | `ack-apigateway-controller` | AWS Controllers for Kubernetes - Amazon API Gateway | alpha *(default)* | 1.13.0 | 2026-12-11 |
-| `ack-apigatewayv2-controller` | AWS Controllers for Kubernetes - Amazon API Gateway v2 | alpha *(default)* | 1.9.0 | 2026-11-11 |
+| `ack-apigatewayv2-controller` | AWS Controllers for Kubernetes - Amazon API Gateway v2 | alpha *(default)* | 1.10.0 | 2026-12-11 |
 | `ack-applicationautoscaling-controller` | AWS Controllers for Kubernetes - Amazon Application Auto Scaling | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-athena-controller` | AWS Controllers for Kubernetes - Amazon Athena | alpha *(default)* | 1.12.0 | 2026-12-11 |
 | `ack-autoscaling-controller` | AWS Controllers for Kubernetes - Amazon EC2 Auto Scaling | alpha *(default)* | 1.7.0 | 2026-12-01 |
 | `ack-backup-controller` | AWS Controllers for Kubernetes - Amazon Backup | alpha *(default)* | 1.6.0 | 2026-11-11 |
 | `ack-bedrock-controller` | AWS Controllers for Kubernetes - Amazon Bedrock | alpha *(default)* | 1.7.0 | 2026-11-11 |
 | `ack-bedrockagent-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent | alpha *(default)* | 1.8.0 | 2026-12-11 |
-| `ack-bedrockagentcorecontrol-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent Core Control | alpha *(default)* | 1.21.2 | 2026-12-02 |
+| `ack-bedrockagentcorecontrol-controller` | AWS Controllers for Kubernetes - Amazon Bedrock Agent Core Control | alpha *(default)* | 1.22.0 | 2026-12-12 |
 | `ack-cloudfront-controller` | AWS Controllers for Kubernetes - Amazon CloudFront | alpha *(default)* | 1.12.0 | 2026-12-11 |
 | `ack-cloudtrail-controller` | AWS Controllers for Kubernetes - Amazon CloudTrail | alpha *(default)* | 1.10.0 | 2026-11-11 |
 | `ack-cloudwatch-controller` | AWS Controllers for Kubernetes - Amazon CloudWatch | alpha *(default)* | 1.13.0 | 2026-12-11 |
@@ -32,38 +32,38 @@ Generated on 2026-12-11 09:42:27 CET by `list_operators.py` from the Red Hat Eco
 | `ack-codeartifact-controller` | AWS Controllers for Kubernetes - Amazon codeartifact | alpha *(default)* | 1.10.0 | 2026-11-11 |
 | `ack-cognitoidentityprovider-controller` | AWS Controllers for Kubernetes - Amazon Cognito Identity Provider | alpha *(default)* | 1.10.0 | 2026-11-11 |
 | `ack-dms-controller` | AWS Controllers for Kubernetes - Amazon Database Migration Service | alpha *(default)* | 0.5.0 | 2026-11-12 |
-| `ack-documentdb-controller` | AWS Controllers for Kubernetes - Amazon DocumentDB | alpha *(default)* | 1.10.0 | 2026-11-12 |
-| `ack-dsql-controller` | AWS Controllers for Kubernetes - Amazon Aurora DSQL | alpha *(default)* | 1.5.0 | 2026-11-12 |
-| `ack-dynamodb-controller` | AWS Controllers for Kubernetes - Amazon DynamoDB | alpha *(default)* | 1.16.1 | 2026-12-01 |
+| `ack-documentdb-controller` | AWS Controllers for Kubernetes - Amazon DocumentDB | alpha *(default)* | 1.11.0 | 2026-12-11 |
+| `ack-dsql-controller` | AWS Controllers for Kubernetes - Amazon Aurora DSQL | alpha *(default)* | 1.6.0 | 2026-12-11 |
+| `ack-dynamodb-controller` | AWS Controllers for Kubernetes - Amazon DynamoDB | alpha *(default)* | 1.17.0 | 2026-12-11 |
 | `ack-ec2-controller` | AWS Controllers for Kubernetes - Amazon EC2 | alpha *(default)* | 1.26.0 | 2026-12-08 |
-| `ack-ecr-controller` | AWS Controllers for Kubernetes - Amazon ECR | alpha *(default)* | 1.12.0 | 2026-11-13 |
+| `ack-ecr-controller` | AWS Controllers for Kubernetes - Amazon ECR | alpha *(default)* | 1.13.0 | 2026-12-11 |
 | `ack-ecrpublic-controller` | AWS Controllers for Kubernetes - Amazon ECR PUBLIC | alpha *(default)* | 1.8.0 | 2026-11-13 |
-| `ack-ecs-controller` | AWS Controllers for Kubernetes - Amazon ECS | alpha *(default)* | 1.10.0 | 2026-11-13 |
+| `ack-ecs-controller` | AWS Controllers for Kubernetes - Amazon ECS | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-efs-controller` | AWS Controllers for Kubernetes - Amazon Elastic File System (Amazon EFS) | alpha *(default)* | 1.9.0 | 2026-11-12 |
-| `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.28.1 | 2026-12-08 |
-| `ack-elasticache-controller` | AWS Controllers for Kubernetes - Amazon ElastiCache | alpha *(default)* | 1.13.0 | 2026-11-11 |
-| `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.12.0 | 2026-12-04 |
-| `ack-emr-controller` | AWS Controllers for Kubernetes - Amazon EMR | alpha *(default)* | 0.5.0 | 2026-11-14 |
-| `ack-emrcontainers-controller` | AWS Controllers for Kubernetes - Amazon EMR on EKS | alpha *(default)* | 1.10.0 | 2026-11-13 |
-| `ack-emrserverless-controller` | AWS Controllers for Kubernetes - Amazon EMR Serverless | alpha *(default)* | 1.5.0 | 2026-11-13 |
-| `ack-eventbridge-controller` | AWS Controllers for Kubernetes - Amazon EventBridge | alpha *(default)* | 1.10.0 | 2026-11-14 |
+| `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.29.0 | 2026-12-11 |
+| `ack-elasticache-controller` | AWS Controllers for Kubernetes - Amazon ElastiCache | alpha *(default)* | 1.14.0 | 2026-12-11 |
+| `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.13.0 | 2026-12-11 |
+| `ack-emr-controller` | AWS Controllers for Kubernetes - Amazon EMR | alpha *(default)* | 0.6.0 | 2026-12-11 |
+| `ack-emrcontainers-controller` | AWS Controllers for Kubernetes - Amazon EMR on EKS | alpha *(default)* | 1.11.0 | 2026-12-11 |
+| `ack-emrserverless-controller` | AWS Controllers for Kubernetes - Amazon EMR Serverless | alpha *(default)* | 1.6.0 | 2026-12-11 |
+| `ack-eventbridge-controller` | AWS Controllers for Kubernetes - Amazon EventBridge | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-firehose-controller` | AWS Controllers for Kubernetes - Amazon Firehose | alpha *(default)* | 0.8.1 | 2026-11-05 |
-| `ack-fsx-controller` | AWS Controllers for Kubernetes - Amazon FSx | alpha *(default)* | 0.5.0 | 2026-12-04 |
-| `ack-glue-controller` | AWS Controllers for Kubernetes - Amazon Glue | alpha *(default)* | 1.6.0 | 2026-11-12 |
+| `ack-fsx-controller` | AWS Controllers for Kubernetes - Amazon FSx | alpha *(default)* | 0.6.0 | 2026-12-11 |
+| `ack-glue-controller` | AWS Controllers for Kubernetes - Amazon Glue | alpha *(default)* | 1.7.0 | 2026-12-11 |
 | `ack-iam-controller` | AWS Controllers for Kubernetes - Amazon IAM | alpha *(default)* | 1.13.1 | 2026-12-10 |
 | `ack-kafka-controller` | AWS Controllers for Kubernetes - Amazon Kafka | alpha *(default)* | 1.15.0 | 2026-11-19 |
-| `ack-keyspaces-controller` | AWS Controllers for Kubernetes - Amazon Keyspaces | alpha *(default)* | 1.9.0 | 2026-11-13 |
+| `ack-keyspaces-controller` | AWS Controllers for Kubernetes - Amazon Keyspaces | alpha *(default)* | 1.10.0 | 2026-12-11 |
 | `ack-kinesis-controller` | AWS Controllers for Kubernetes - Amazon Kinesis | alpha *(default)* | 1.8.0 | 2026-11-14 |
-| `ack-kms-controller` | AWS Controllers for Kubernetes - Amazon KMS | alpha *(default)* | 1.8.0 | 2026-11-18 |
+| `ack-kms-controller` | AWS Controllers for Kubernetes - Amazon KMS | alpha *(default)* | 1.9.0 | 2026-12-11 |
 | `ack-lambda-controller` | AWS Controllers for Kubernetes - Amazon Lambda | alpha *(default)* | 1.20.0 | 2026-11-18 |
 | `ack-lambdamicrovms-controller` | AWS Controllers for Kubernetes - Amazon Lambda Microvms | alpha *(default)* | 0.6.0 | 2026-11-13 |
 | `ack-memorydb-controller` | AWS Controllers for Kubernetes - MemoryDB | alpha *(default)* | 1.10.0 | 2026-11-13 |
 | `ack-mq-controller` | AWS Controllers for Kubernetes - Amazon MQ | alpha *(default)* | 1.9.0 | 2026-11-13 |
 | `ack-mwaa-controller` | AWS Controllers for Kubernetes - Amazon Managed Workflows for Apache Airflow | alpha *(default)* | 1.5.0 | 2026-11-14 |
-| `ack-mwaaserverless-controller` | AWS Controllers for Kubernetes - Amazon MWAA Serverless | alpha *(default)* | 0.4.0 | 2026-11-19 |
+| `ack-mwaaserverless-controller` | AWS Controllers for Kubernetes - Amazon MWAA Serverless | alpha *(default)* | 0.5.0 | 2026-12-11 |
 | `ack-networkfirewall-controller` | AWS Controllers for Kubernetes - Amazon Network Firewall | alpha *(default)* | 1.8.0 | 2026-11-12 |
 | `ack-opensearchserverless-controller` | AWS Controllers for Kubernetes - Amazon OpenSearchServerless | alpha *(default)* | 1.7.0 | 2026-11-20 |
-| `ack-opensearchservice-controller` | AWS Controllers for Kubernetes - Amazon OpenSearch Service | alpha *(default)* | 1.10.0 | 2026-11-19 |
+| `ack-opensearchservice-controller` | AWS Controllers for Kubernetes - Amazon OpenSearch Service | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-organizations-controller` | AWS Controllers for Kubernetes - Amazon Organizations | alpha *(default)* | 1.8.0 | 2026-11-20 |
 | `ack-pipes-controller` | AWS Controllers for Kubernetes - Amazon EventBridge Pipes | alpha *(default)* | 1.9.0 | 2026-11-13 |
 | `ack-prometheusservice-controller` | AWS Controllers for Kubernetes - Amazon Prometheus | alpha *(default)* | 1.10.0 | 2026-11-11 |
@@ -80,12 +80,12 @@ Generated on 2026-12-11 09:42:27 CET by `list_operators.py` from the Red Hat Eco
 | `ack-s3vectors-controller` | AWS Controllers for Kubernetes - Amazon S3 Vectors | alpha *(default)* | 1.5.0 | 2026-11-23 |
 | `ack-sagemaker-controller` | AWS Controllers for Kubernetes - Amazon SageMaker | alpha *(default)* | 1.14.0 | 2026-12-11 |
 | `ack-secretsmanager-controller` | AWS Controllers for Kubernetes - Amazon Secrets Manager | alpha *(default)* | 1.9.0 | 2026-11-12 |
-| `ack-ses-controller` | AWS Controllers for Kubernetes - Amazon SES | alpha *(default)* | 1.8.0 | 2026-11-11 |
+| `ack-ses-controller` | AWS Controllers for Kubernetes - Amazon SES | alpha *(default)* | 1.9.0 | 2026-12-11 |
 | `ack-sfn-controller` | AWS Controllers for Kubernetes - Amazon Step Functions | alpha *(default)* | 1.10.0 | 2026-11-12 |
 | `ack-sns-controller` | AWS Controllers for Kubernetes - Amazon SNS | alpha *(default)* | 1.14.0 | 2026-11-14 |
-| `ack-sqs-controller` | AWS Controllers for Kubernetes - Amazon SQS | alpha *(default)* | 1.10.0 | 2026-11-20 |
+| `ack-sqs-controller` | AWS Controllers for Kubernetes - Amazon SQS | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-ssm-controller` | AWS Controllers for Kubernetes - Amazon SSM | alpha *(default)* | 1.9.0 | 2026-11-12 |
-| `ack-wafv2-controller` | AWS Controllers for Kubernetes - Amazon WAFV2 | alpha *(default)* | 1.10.0 | 2026-12-07 |
+| `ack-wafv2-controller` | AWS Controllers for Kubernetes - Amazon WAFV2 | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `aerospike-kubernetes-operator` | Aerospike Kubernetes Operator | alpha | 2.5.0 | 2026-03-20 |
 |  |  | stable *(default)* | 4.7.0 | 2026-11-05 |
 | `agent-router-operator` | The Agent Router (Community) | alpha *(default)* | 0.1.1 | 2026-11-18 |
@@ -365,7 +365,8 @@ Generated on 2026-12-11 09:42:27 CET by `list_operators.py` from the Red Hat Eco
 | `observability-operator` | Observability Operator | candidate | 0.0.28 | 2026-03-20 |
 |  |  | development | 0.0.28 | 2026-03-20 |
 |  |  | stable *(default)* | 0.0.28 | 2026-03-20 |
-| `oc-mirror` | oc-mirror Operator | alpha *(default)* | 0.1.13 | 2026-11-26 |
+| `oc-mirror` | oc-mirror Operator | alpha *(default)* | 0.1.14 | 2026-12-12 |
+|  |  | stable | 0.2.0 | 2026-12-12 |
 | `oci-ccm-operator` | oci-ccm-operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
 | `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.39 | 2026-11-29 |
 | `odoo-operator` | Odoo Operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
