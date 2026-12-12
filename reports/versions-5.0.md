@@ -1,6 +1,6 @@
 # OpenShift 5.0 releases (amd64)
 
-Generated on 2026-12-09 04:25:53 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
+Generated on 2026-12-12 10:15:59 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
 
 - **Releases:** 21
 - **Latest in candidate-5.0:** 5.0.4 (released 2026-12-08)
@@ -11,7 +11,7 @@ Generated on 2026-12-09 04:25:53 CET by `list_versions.py` from the OpenShift up
 | Version | Released | candidate | fast | stable | eus | Errata |
 |---|---|---|---|---|---|---|
 | 5.0.4 | 2026-12-08 | ✓ | ✓ | ✓ |  | [RHSA-2026:108005](https://access.redhat.com/errata/RHSA-2026:108005) |
-| 5.0.3 | 2026-11-30 | ✓ | ✓ | ✓ |  | [RHSA-2026:102899](https://access.redhat.com/errata/RHSA-2026:102899) |
+| 5.0.3 | 2026-11-25* | ✓ | ✓ | ✓ |  | [RHSA-2026:102899](https://access.redhat.com/errata/RHSA-2026:102899) |
 | 5.0.2 | 2026-11-12* | ✓ |  |  |  | [RHSA-2026:99530](https://access.redhat.com/errata/RHSA-2026:99530) |
 | 5.0.1 | 2026-11-06 | ✓ | ✓ | ✓ |  | [RHSA-2026:94538](https://access.redhat.com/errata/RHSA-2026:94538) |
 | 5.0.0 | 2026-11-03 | ✓ | ✓ | ✓ |  | [RHEA-2026:4893](https://access.redhat.com/errata/RHEA-2026:4893) |
