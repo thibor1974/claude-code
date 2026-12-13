@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-12 09:58:18 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-13 08:06:34 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 184
-- **Channels:** 420
+- **Channels:** 422
 - **certified-operators:** 184 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -99,6 +99,7 @@ Generated on 2026-12-12 09:58:18 CET by `list_operators.py` from the Red Hat Eco
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
 | `eda-k8s-operator` | eda-openshift-operator | 6.0 *(default)* | 6.0.1 | 2026-06-02 |
 |  |  | 7.0 | 7.0.1 | 2026-11-19 |
+|  |  | 8.0 | 8.0.0 | 2026-12-13 |
 |  |  | stable | 6.0.0 | 2026-04-30 |
 | `edb-hcp-operator` | EDB Postgres AI | stable *(default)* | 2.3.0 | 2026-11-10 |
 | `edb-plugin-for-cnpg` | EDB Postgres® AI Plugin for CloudNativePG™ | preview *(default)* | 0.0.10 | 2026-12-02 |
@@ -344,7 +345,8 @@ Generated on 2026-12-12 09:58:18 CET by `list_operators.py` from the Red Hat Eco
 | `stackable-nifi-operator` | Stackable Operator for Apache NiFi | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
-|  |  | stable *(default)* | 26.7.0 | 2026-07-30 |
+|  |  | 26.11 | 26.11.0 | 2026-12-12 |
+|  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
 | `stackable-opa-operator` | Stackable Operator for the Open Policy Agent | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
@@ -420,7 +422,7 @@ Generated on 2026-12-12 09:58:18 CET by `list_operators.py` from the Red Hat Eco
 | `vault-secrets-operator` | Vault Secrets Operator | stable *(default)* | 2.0.0 | 2026-11-13 |
 | `vcp-operator` | Venafi Control Plane Operator | alpha | 1.0.0 | 2026-02-23 |
 |  |  | stable *(default)* | 1.11.0 | 2026-11-04 |
-| `vfunction-server-operator` | vFunction Operator | stable *(default)* | 5.1.2245 | 2026-11-26 |
+| `vfunction-server-operator` | vFunction Operator | stable *(default)* | 5.1.2258 | 2026-12-12 |
 | `victoriametrics-operator` | VictoriaMetrics Operator | beta *(default)* | 0.76.0 | 2026-11-27 |
 |  |  | stable | 0.68.5 | 2026-05-27 |
 | `wave` | Wave | stable *(default)* | 3.5.0 | 2026-10-16 |
