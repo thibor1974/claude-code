@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-13 08:06:34 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 184
-- **Channels:** 422
+- **Channels:** 423
 - **certified-operators:** 184 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -244,10 +244,10 @@ Generated on 2026-12-13 08:06:34 CET by `list_operators.py` from the Red Hat Eco
 | `nim-operator-certified` | The NVIDIA NIM Operator for Kubernetes | stable *(default)* | 3.1.2 | 2026-08-19 |
 | `nspc-operator` | NEC Storage Plug-in for Containers | stable *(default)* | 1.18.3 | 2026-10-27 |
 | `nutanixcsioperator` | Nutanix CSI Operator | stable-3.x *(default)* | 3.9.0 | 2026-10-16 |
-| `nvidia-maintenance-operator` | NVIDIA Maintenance Operator | stable *(default)* | 26.10.0 | 2026-11-22 |
+| `nvidia-maintenance-operator` | NVIDIA Maintenance Operator | stable *(default)* | 26.10.1 | 2026-12-13 |
 |  |  | v26.4 | 26.4.0 | 2026-06-15 |
 |  |  | v26.7 | 26.7.1 | 2026-11-18 |
-|  |  | v26.10 | 26.10.0 | 2026-11-22 |
+|  |  | v26.10 | 26.10.1 | 2026-12-13 |
 | `nvidia-network-operator` | NVIDIA Network Operator | stable *(default)* | 26.10.0-1 | 2026-11-26 |
 |  |  | v26.4 | 26.4.1 | 2026-07-23 |
 |  |  | v26.7 | 26.7.1 | 2026-11-19 |
@@ -280,10 +280,11 @@ Generated on 2026-12-13 08:06:34 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 8.2.0-15.1 | 8.2.0-15.1 | 2026-09-10 |
 |  |  | 8.2.0-18.0 | 8.2.0-18.0 | 2026-10-01 |
 |  |  | 8.2.0-19.1 | 8.2.0-19.1 | 2026-10-20 |
-|  |  | 8.2.6 | 8.2.6-26.2 | 2026-11-20 |
+|  |  | 8.2.6 | 8.2.6-32.0 | 2026-12-13 |
 |  |  | 8.2.6-26.1 | 8.2.6-26.1 | 2026-11-19 |
 |  |  | 8.2.6-26.2 | 8.2.6-26.2 | 2026-11-20 |
-|  |  | production *(default)* | 8.2.6-26.2 | 2026-11-20 |
+|  |  | 8.2.6-32.0 | 8.2.6-32.0 | 2026-12-13 |
+|  |  | production *(default)* | 8.2.6-32.0 | 2026-12-13 |
 | `runtime-component-operator-certified` | Runtime Component | beta2 | 0.8.1 | 2026-02-23 |
 |  |  | v1.2 | 1.2.2 | 2026-02-23 |
 |  |  | v1.3 | 1.3.3 | 2026-02-23 |
