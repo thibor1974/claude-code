@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-15 14:30:54 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 322
-- **Channels:** 538
-- **community-operators:** 322 operators
+- **Operators:** 323
+- **Channels:** 540
+- **community-operators:** 323 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -158,8 +158,8 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.16.5 | 2026-03-20 |
 | `cert-utils-operator` | Cert Utils Operator | alpha *(default)* | 1.3.12 | 2026-03-20 |
 | `clickhouse` | Altinity® Kubernetes Operator for ClickHouse® | latest *(default)* | 0.28.0 | 2026-12-08 |
-| `clickhouse-operator` | clickhouse-operator | fast-v0 | 0.0.8 | 2026-12-03 |
-|  |  | stable-v0 *(default)* | 0.0.8 | 2026-12-03 |
+| `clickhouse-operator` | ClickHouse Operator | fast-v0 | 0.0.9 | 2026-12-14 |
+|  |  | stable-v0 *(default)* | 0.0.9 | 2026-12-14 |
 | `cluster-aas-operator` | Cluster as a service operator | alpha *(default)* | 0.1.5 | 2026-03-20 |
 | `cluster-impairment-operator` | cluster-impairment-operator | beta *(default)* | 1.0.4 | 2026-03-20 |
 | `cluster-manager` | Cluster Manager | stable *(default)* | 0.13.1 | 2026-03-20 |
@@ -221,8 +221,8 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 | `fqdn-egress-operator` | FQDN Egress Operator | stable *(default)* | 1.0.7 | 2026-10-05 |
 | `frappe-operator` | Frappe Operator | alpha *(default)* | 5.2.7 | 2026-10-05 |
 | `github-arc-operator` | github-arc-operator | alpha *(default)* | 1.1.0 | 2026-03-20 |
-| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.4 | 2026-12-10 |
-|  |  | unstable | 3.6.4 | 2026-12-10 |
+| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.5 | 2026-12-15 |
+|  |  | unstable | 3.6.5 | 2026-12-15 |
 | `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.55.2 | 2026-12-03 |
 | `gitops-primer` | gitops-primer | alpha *(default)* | 0.0.11 | 2026-03-20 |
 | `gitwebhook-operator` | GitWebhook operator | alpha *(default)* | 0.1.2 | 2026-03-20 |
@@ -240,7 +240,7 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 |  |  | ocm-2.3 | 2.3.3039-60b8a9a | 2026-03-20 |
 |  |  | ocm-2.4 | 2.4.3231-ba51985 | 2026-03-20 |
 | `horreum-operator` | Horreum | alpha *(default)* | 0.7.9 | 2026-03-20 |
-| `hostzero-keycloak-operator` | Keycloak Operator | stable *(default)* | 0.15.0 | 2026-12-06 |
+| `hostzero-keycloak-operator` | Keycloak Config Operator | stable *(default)* | 0.16.0 | 2026-12-15 |
 | `hyperfoil-bundle` | Hyperfoil | alpha *(default)* | 0.29.3 | 2026-11-19 |
 | `ibm-block-csi-operator-community` | IBM block storage CSI driver operator | stable *(default)* | 1.14.1 | 2026-11-01 |
 |  |  | stable-v1.14 | 1.14.1 | 2026-11-01 |
@@ -252,7 +252,7 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 | `infinispan` | Infinispan Operator | 2.2.x | 2.2.5 | 2026-04-02 |
 |  |  | 2.3.x | 2.3.8 | 2026-04-02 |
 |  |  | 2.4.x | 2.4.18 | 2026-04-02 |
-|  |  | stable *(default)* | 2.5.19 | 2026-11-19 |
+|  |  | stable *(default)* | 2.5.20 | 2026-12-14 |
 | `integrity-shield-operator` | K8s Integrity Shield | alpha-0.3.0 | 0.3.0 | 2026-03-20 |
 |  |  | alpha-0.3.1 | 0.3.1 | 2026-03-20 |
 |  |  | alpha-0.3.2 | 0.3.2 | 2026-03-20 |
@@ -261,7 +261,7 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 | `istio-workspace-operator` | Istio Workspace | alpha *(default)* | 0.5.3 | 2026-03-20 |
 | `jaeger` | Community Jaeger Operator | stable *(default)* | 1.65.0 | 2026-03-20 |
 | `jhipster-online-operator` | JHipster Online Operator | alpha *(default)* | 1.1.2 | 2026-05-18 |
-| `jumpstarter-operator` | Jumpstarter Operator | alpha *(default)* | 0.9.0 | 2026-08-18 |
+| `jumpstarter-operator` | Jumpstarter Operator | alpha *(default)* | 0.10.0-rc.1 | 2026-12-14 |
 | `jupyter-notebook-validator-operator` | Jupyter Notebook Validator Operator | stable *(default)* | 1.0.9 | 2026-09-29 |
 | `k8boss-operator` | K8Boss | alpha *(default)* | 0.1.0 | 2026-09-15 |
 | `k8gb` | k8gb | alpha *(default)* | 0.11.4 | 2026-03-20 |
@@ -279,12 +279,12 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 | `klusterlet` | Klusterlet | stable *(default)* | 0.13.1 | 2026-03-20 |
 | `kogito-operator` | Kogito | 1.x *(default)* | 1.44.1 | 2026-03-20 |
 |  |  | alpha | 1.44.1 | 2026-03-20 |
-| `koku-metrics-operator` | Koku Metrics Operator | alpha | 4.5.0 | 2026-09-30 |
-|  |  | beta *(default)* | 4.5.0 | 2026-09-30 |
+| `koku-metrics-operator` | Koku Metrics Operator | alpha | 4.6.0 | 2026-12-14 |
+|  |  | beta *(default)* | 4.6.0 | 2026-12-14 |
 | `kollect` | Kollect | stable *(default)* | 0.18.0 | 2026-08-19 |
 | `konflux-operator` | Konflux | candidate-v0.0 | 0.0.15-rc.7 | 2026-07-29 |
 |  |  | candidate-v0.1 | 0.1.13-rc.0 | 2026-07-29 |
-|  |  | candidate-v0.2 | 0.2.3-rc.12 | 2026-12-07 |
+|  |  | candidate-v0.2 | 0.2.3-rc.13 | 2026-12-14 |
 |  |  | stable-v0.0 | 0.0.14 | 2026-07-29 |
 |  |  | stable-v0.1 | 0.1.13 | 2026-07-29 |
 |  |  | stable-v0.2 *(default)* | 0.2.2 | 2026-09-08 |
@@ -330,8 +330,8 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 | `machine-deletion-remediation` | Machine Deletion Remediation Operator - Community Edition | candidate | 0.1.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.7.1 | 2026-12-07 |
 | `mariadb-operator` | MariaDB Operator | alpha *(default)* | 26.10.2 | 2026-10-28 |
-| `marin3r` | MARIN3R | alpha | 0.13.1 | 2026-03-20 |
-|  |  | stable *(default)* | 0.13.1 | 2026-03-20 |
+| `marin3r` | MARIN3R | alpha | 0.13.6 | 2026-12-15 |
+|  |  | stable *(default)* | 0.13.6 | 2026-12-15 |
 | `mercury-operator` | Mercury Operator | 1.0.x *(default)* | 1.0.1 | 2026-03-20 |
 | `microcks` | Microcks Operator | stable *(default)* | 1.10.0 | 2026-03-20 |
 | `mirror-operator` | The Silvermatic | alpha *(default)* | 0.1.9 | 2026-11-24 |
@@ -380,10 +380,11 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 | `openshift-integration-operator` | OpenShift Integration Operator | candidate-v0 *(default)* | 0.8.2 | 2026-06-19 |
 | `openshift-node-upgrade-mutex-operator` | OpenShift Node Upgrade Mutex Operator | alpha *(default)* | 0.2.66 | 2026-03-20 |
 | `openshift-qiskit-operator` | QiskitPlayground | alpha *(default)* | 0.2.1 | 2026-03-20 |
-| `openstack-lightspeed-operator` | OpenStack Lightspeed (Community) | alpha *(default)* | 0.0.6 | 2026-12-01 |
+| `openstack-lightspeed-operator` | OpenStack Lightspeed (Community) | alpha *(default)* | 0.0.7 | 2026-12-14 |
 | `opentelemetry-operator` | Community OpenTelemetry Operator | alpha *(default)* | 0.165.0 | 2026-12-03 |
 | `paperclip-operator` | Paperclip Operator | stable *(default)* | 0.19.1 | 2026-09-07 |
 | `patch-operator` | Patch Operator | alpha *(default)* | 0.1.11 | 2026-03-20 |
+| `patterns-operator` | Validated Patterns Operator | fast *(default)* | 0.0.85 | 2026-12-15 |
 | `pcc-operator` | Prisma Cloud Compute Operator | stable *(default)* | 0.2.0 | 2026-03-20 |
 | `pelorus-operator` | Pelorus Operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
 | `percona-postgresql-operator` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
@@ -506,7 +507,8 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 |  |  | strimzi-1.1.x | 1.1.0 | 2026-06-28 |
 |  |  | strimzi-1.2.x | 1.2.0 | 2026-08-21 |
 |  |  | strimzi-1.3.x | 1.3.2 | 2026-11-21 |
-|  |  | strimzi-1.x *(default)* | 1.3.2 | 2026-11-21 |
+|  |  | strimzi-1.4.x | 1.4.0-0 | 2026-12-14 |
+|  |  | strimzi-1.x *(default)* | 1.4.0-0 | 2026-12-14 |
 | `susql-operator` | SusQL | alpha *(default)* | 0.0.34 | 2026-03-20 |
 | `syndesis` | Syndesis Operator | 1.12.x | 1.12.0 | 2026-03-20 |
 |  |  | 1.13.x | 1.13.0 | 2026-03-20 |
@@ -534,7 +536,7 @@ Generated on 2026-12-13 08:06:41 CET by `list_operators.py` from the Red Hat Eco
 | `tempo-operator` | Community Tempo Operator | alpha *(default)* | 0.24.0 | 2026-12-01 |
 | `tf-controller` | Weave GitOps Terraform Controller | stable *(default)* | 0.9.0-rc.8 | 2026-03-20 |
 | `tidb-operator` | TiDB Operator | stable *(default)* | 1.3.1 | 2026-03-20 |
-| `tls-compliance-operator` | TLS Compliance Operator | stable *(default)* | 1.2.3 | 2026-12-10 |
+| `tls-compliance-operator` | TLS Compliance Operator | stable *(default)* | 1.2.4 | 2026-12-15 |
 | `trident-operator` | NetApp Trident | stable *(default)* | 26.2.1 | 2026-07-10 |
 | `trustify-operator` | Trustify Operator | alpha *(default)* | 0.1.0-alpha.9 | 2026-03-20 |
 | `ucs-ci-solutions-operator` | UCS-CI-Solutions-Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |

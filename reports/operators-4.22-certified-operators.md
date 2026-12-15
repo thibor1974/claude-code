@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 184
-- **Channels:** 423
-- **certified-operators:** 184 operators
+- **Operators:** 185
+- **Channels:** 435
+- **certified-operators:** 185 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -16,9 +16,9 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 | `aci-containers-operator` | Cisco ACI Containers Operator | stable *(default)* | 1.0.12 | 2026-08-20 |
 | `aic-operator` | AIC Operator | stable *(default)* | 0.5.0 | 2026-10-22 |
 | `airlock-microgateway` | Airlock Microgateway | 5.0 | 5.0.13 | 2026-12-11 |
-|  |  | 5.1 | 5.1.9 | 2026-11-12 |
-|  |  | 5.2 *(default)* | 5.2.3 | 2026-11-11 |
-|  |  | stable | 5.2.3 | 2026-11-11 |
+|  |  | 5.1 | 5.1.10 | 2026-12-14 |
+|  |  | 5.2 *(default)* | 5.2.4 | 2026-12-14 |
+|  |  | stable | 5.2.4 | 2026-12-14 |
 | `alloydb-omni-operator-certified` | AlloyDB Omni Operator | stable *(default)* | 1.9.0 | 2026-10-14 |
 | `amd-gpu-operator` | amd-gpu-operator | alpha *(default)* | 1.5.2 | 2026-07-23 |
 | `anzo-operator` | Altair Graph Studio Operator | stable *(default)* | 3.1.300 | 2026-02-23 |
@@ -27,7 +27,7 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 | `apelocal-csi` | ApeLocal CSI Driver | stable *(default)* | 0.4.3 | 2026-02-27 |
 | `appdynamics-operator` | AppDynamics Operator for Kubernetes | alpha *(default)* | 24.7.0-861 | 2026-02-23 |
 | `appian-operator` | Appian operator | alpha *(default)* | 0.218.0 | 2026-10-26 |
-| `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.3 | 2026-10-30 |
+| `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.4 | 2026-12-15 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-11 |
 | `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.4.0 | 2026-12-10 |
@@ -70,6 +70,17 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 | `conjur-follower-operator` | Conjur Enterprise Follower Operator | 2.5 | 2.5.3 | 2026-02-23 |
 |  |  | preview | 2.10.1 | 2026-09-21 |
 |  |  | stable *(default)* | 2.10.1 | 2026-09-21 |
+| `couchbase-enterprise-certified` | Couchbase Operator | 2.7.0 | 2.7.0-5 | 2026-12-14 |
+|  |  | 2.7.1 | 2.7.1-1 | 2026-12-14 |
+|  |  | 2.8.0 | 2.8.0-2 | 2026-12-14 |
+|  |  | 2.8.1 | 2.8.1-2 | 2026-12-14 |
+|  |  | 2.8.2 | 2.8.2-1 | 2026-12-14 |
+|  |  | 2.9.0 | 2.9.0-3 | 2026-12-14 |
+|  |  | 2.9.1 | 2.9.1-1 | 2026-12-14 |
+|  |  | 2.9.2 | 2.9.2-4 | 2026-12-14 |
+|  |  | 2.9.3 | 2.9.3-5 | 2026-12-14 |
+|  |  | 2.9.4 | 2.9.4-2 | 2026-12-14 |
+|  |  | stable *(default)* | 2.9.4-2 | 2026-12-14 |
 | `cp-fko` | Confluent Distribution of the Apache Flink® Kubernetes Operator | alpha | 0.0.1 | 2026-02-23 |
 |  |  | stable | 1.16.1-cp2 | 2026-11-20 |
 |  |  | stable-v1.13 | 1.13.0-cp7 | 2026-11-21 |
@@ -92,7 +103,7 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable | 24.1.10 | 2026-02-23 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-02-23 |
 |  |  | stable-v24.3 *(default)* | 24.3.6 | 2026-02-23 |
-|  |  | stable-v26.3 | 26.3.2-1 | 2026-12-10 |
+|  |  | stable-v26.3 | 26.3.3-1 | 2026-12-15 |
 | `docling-operator` | Docling Operator | alpha *(default)* | 0.1.0 | 2026-10-13 |
 | `dxoperator` | DxOperator V1 Legacy | alpha *(default)* | 1.0.78 | 2026-03-17 |
 | `dxoperator-v2` | DxOperator | alpha *(default)* | 2.0.89 | 2026-09-10 |
@@ -101,8 +112,9 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 7.0 | 7.0.1 | 2026-11-19 |
 |  |  | 8.0 | 8.0.0 | 2026-12-13 |
 |  |  | stable | 6.0.0 | 2026-04-30 |
-| `edb-hcp-operator` | EDB Postgres AI | stable *(default)* | 2.3.0 | 2026-11-10 |
+| `edb-hcp-operator` | EDB Postgres AI | stable *(default)* | 2.4.0 | 2026-12-14 |
 | `edb-plugin-for-cnpg` | EDB Postgres® AI Plugin for CloudNativePG™ | preview *(default)* | 0.0.10 | 2026-12-02 |
+|  |  | stable | 0.1.0 | 2026-12-15 |
 | `eginnovations-operator` | eG Innovations Universal Agent Operator | beta *(default)* | 0.0.11 | 2026-02-23 |
 | `elasticsearch-eck-operator-certified` | Elasticsearch (ECK) Operator | stable *(default)* | 3.6.0 | 2026-12-07 |
 | `eqube-operator` | eQube® Operator | stable *(default)* | 1.0.4 | 2026-09-16 |
@@ -125,7 +137,7 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 |  |  | unstable | 3.6.3 | 2026-11-26 |
 | `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.54.1 | 2026-10-23 |
 | `google-cloud-cluster-services-for-openshift-telemetry` | Cluster Services for OpenShift Telemetry | alpha | 0.0.6 | 2026-07-14 |
-|  |  | stable *(default)* | 0.0.7 | 2026-07-15 |
+|  |  | stable *(default)* | 0.0.8 | 2026-12-15 |
 | `gpu-operator-certified` | NVIDIA GPU Operator | stable | 26.7.3 | 2026-11-19 |
 |  |  | v1.10 | 1.10.1 | 2026-06-10 |
 |  |  | v1.11 | 1.11.1 | 2026-06-10 |
@@ -190,7 +202,7 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 |  |  | fast *(default)* | 9.3.0 | 2026-12-03 |
 |  |  | stable | 9.2.0 | 2026-06-27 |
 |  |  | stable-9.3 | 9.3.0 | 2026-12-03 |
-| `instana-agent-operator` | Instana Agent Operator | stable *(default)* | 2.2.23 | 2026-10-30 |
+| `instana-agent-operator` | Instana Agent Operator | stable *(default)* | 2.2.24 | 2026-12-14 |
 | `intel-device-plugins-operator` | Intel Device Plugins Operator | alpha | 0.32.2 | 2026-02-23 |
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
@@ -241,7 +253,7 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 | `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.99.0-1 | 2026-12-02 |
 | `nginx-gateway-fabric` | NGINX Gateway Fabric | stable *(default)* | 1.7.1 | 2026-11-23 |
 | `nginx-ingress-operator` | Nginx Ingress Operator | alpha *(default)* | 3.9.2 | 2026-12-09 |
-| `nim-operator-certified` | The NVIDIA NIM Operator for Kubernetes | stable *(default)* | 3.1.2 | 2026-08-19 |
+| `nim-operator-certified` | The NVIDIA NIM Operator for Kubernetes | stable *(default)* | 3.1.4 | 2026-12-15 |
 | `nspc-operator` | NEC Storage Plug-in for Containers | stable *(default)* | 1.18.3 | 2026-10-27 |
 | `nutanixcsioperator` | Nutanix CSI Operator | stable-3.x *(default)* | 3.9.0 | 2026-10-16 |
 | `nvidia-maintenance-operator` | NVIDIA Maintenance Operator | stable *(default)* | 26.10.1 | 2026-12-13 |
@@ -301,7 +313,7 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 | `splunk-operator` | Splunk Operator | stable *(default)* | 3.2.0 | 2026-10-14 |
 | `spyre-operator` | IBM Spyre Operator | stable-v1.3 | 1.3.1 | 2026-08-17 |
 |  |  | stable-v1.4 *(default)* | 1.4.0 | 2026-10-01 |
-| `sriov-fec` | SRIOV-FEC Operator for Intel vRAN Boost Accelerators | stable *(default)* | 2.12.2 | 2026-09-27 |
+| `sriov-fec` | SRIOV-FEC Operator for Intel vRAN Boost Accelerators | stable *(default)* | 2.13.0 | 2026-12-15 |
 | `stackable-airflow-operator` | Stackable Operator for Apache Airflow | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
@@ -395,7 +407,7 @@ Generated on 2026-12-14 08:14:25 CET by `list_operators.py` from the Red Hat Eco
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
 |  |  | candidate-v3 *(default)* | 3.2.1-rc.1 | 2026-12-11 |
 |  |  | candidate-v3.1 | 3.1.2-rc1 | 2026-12-04 |
-|  |  | fast-v3 | 3.1.1 | 2026-10-13 |
+|  |  | fast-v3 | 3.2.0 | 2026-12-15 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
 |  |  | release-0.1 *(default)* | 0.1.8 | 2026-09-17 |
 | `tenant-operator` | Multi Tenant Operator | release-1.2 | 1.2.1 | 2026-02-23 |
