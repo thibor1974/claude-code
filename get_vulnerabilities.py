@@ -15,6 +15,7 @@ import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from typing import List, Dict, Optional, Tuple
+from urllib.parse import quote
 
 OCP_PRODUCT = "Red Hat OpenShift Container Platform"
 CSAF_ADVISORY_BASE = "https://security.access.redhat.com/data/csaf/v2/advisories"
@@ -72,6 +73,8 @@ class VulnerabilityScanner:
         self.hidden_fixed = 0  # full release: CVEs already fixed in it, left out of the report (--show-fixed)
         self.priority = []  # CVE IDs listed first in the report (--priority, --priority-file)
         self.priority_tags = {}  # CVE ID -> tag from the priority file (e.g. P1, P2)
+        self.operators = []  # operator product names to report on, besides OpenShift itself (--operators)
+        self.operator_vulns = []  # CVEs of those operators, one entry per CVE and operator (fetch_operator_vulns)
         self.priority_comments = {}  # priority CVE ID not in the report -> why (explain_priority_missing)
 
     def validate_version(self, version: str) -> bool:
@@ -118,7 +121,11 @@ class VulnerabilityScanner:
     def fetch_vulnerabilities(self, version: str) -> List[Dict]:
         """Fetch all vulnerabilities for a version from Red Hat API (all pages)"""
         print(f"[*] Fetching vulnerabilities for OpenShift {version}...", file=sys.stderr)
-        product = f"{OCP_PRODUCT} {version}".replace(' ', '%20')
+        return self._fetch_product(f"{OCP_PRODUCT} {version}")
+
+    def _fetch_product(self, product: str) -> List[Dict]:
+        """Every CVE Red Hat lists for a product name (all pages)"""
+        product = quote(product, safe='')
         vulns = []
         page = 1
         while True:
@@ -233,17 +240,23 @@ class VulnerabilityScanner:
         data = self.get_cve_details_cached(cve_id)
         if data is None:
             if cve_id in self.cve_not_found:
-                return "not affecting OpenShift (no Red Hat record of this CVE)"
+                return "no Red Hat record of this CVE"
             return "lookup failed: Red Hat API error, try again"
         ocp_releases = [r for r in data.get('affected_release') or [] if OCP_PRODUCT in (r.get('product_name') or '')]
         ocp_states = [p for p in data.get('package_state') or [] if OCP_PRODUCT in (p.get('product_name') or '')]
         if not ocp_releases and all(p.get('fix_state') == 'Not affected' for p in ocp_states):
+            others = self._other_products(data)
+            if others:
+                return f"not in OpenShift core; affects {others}"
+            if not data.get('affected_release') and not data.get('package_state'):
+                return "not in OpenShift core; Red Hat lists no affected product"
             return "not affecting OpenShift"
         if cve_file and cve_id not in cve_file[1]:
             return f"not in {cve_file[0]}"
         info = self.get_fix_info(cve_id, stream)
         if info['fix_status'] in ('No fix listed', 'Not affected'):
-            return f"not affecting OpenShift {stream}"
+            others = self._other_products(data)
+            return f"not in OpenShift {stream}; affects {others}" if others else f"not affecting OpenShift {stream}"
         if info['fix_status'] == 'Lookup failed':
             return "lookup failed"
         severity = (data.get('threat_severity') or '').lower()
@@ -257,6 +270,111 @@ class VulnerabilityScanner:
             return f"no fix in OpenShift {stream} yet ({info['fix_status']}): --include-unfixed to list it"
         return "left out by the filters (e.g. --advisory-prefix)"
 
+    def _other_products(self, data: Dict, limit: int = 3) -> str:
+        """Products other than OpenShift itself that a CVE affects (or affected, when fixed), without their
+        version: the --operators ones first, then the OpenShift add-ons. '' if none"""
+        names = [r.get('product_name') for r in data.get('affected_release') or []]
+        names += [p.get('product_name') for p in data.get('package_state') or []
+                  if p.get('fix_state') != 'Not affected']
+        products = {}  # lower case -> name: Red Hat's capitalization varies
+        for name in names:
+            if name and OCP_PRODUCT not in name:
+                name = re.sub(r'\s+v?\d+(\.\d+)*(?!\S).*$', '', name)
+                products.setdefault(name.lower(), name)
+
+        def rank(name: str) -> int:
+            if any(op.lower() in name for op in self.operators):
+                return 0
+            return 1 if 'openshift' in name else 2
+        ordered = [products[k] for k in sorted(products, key=lambda k: (rank(k), k))]
+        more = len(ordered) - limit
+        return ", ".join(ordered[:limit]) + (f" and {more} more" if more > 0 else "")
+
+    def get_operator_fix_info(self, cve_id: str, operator: str) -> Dict:
+        """Status of a CVE in an operator (product name, any version of it):
+          fix_status   - Red Hat's state when a part of the operator has no fix, else 'Fixed'
+          fixed_in     - operator versions with a fix (e.g. '1.1, 1.2')
+          fix_advisories - advisories delivering those fixes"""
+        data = self.get_cve_details_cached(cve_id)
+        if data is None:
+            return {'fix_status': 'Lookup failed', 'fixed_in': '', 'fix_advisories': []}
+
+        def matches(entry: Dict) -> bool:
+            return operator.lower() in (entry.get('product_name') or '').lower()
+        releases = [r for r in data.get('affected_release') or [] if matches(r)]
+        states = {p.get('fix_state') for p in data.get('package_state') or [] if matches(p)} - {None, 'Not affected'}
+        status = next((s for s in FIX_STATE_PRIORITY if s in states), None) or (sorted(states)[0] if states else None)
+        versions = {m.group(1) for m in (re.search(r'\s(\d+(?:\.\d+)*)(?!\S)', r['product_name']) for r in releases) if m}
+        return {'fix_status': status or ('Fixed' if releases else 'Not affected'),
+                'fixed_in': ', '.join(sorted(versions, key=self._version_key)),
+                'fix_advisories': sorted({r['advisory'] for r in releases if r.get('advisory')}, key=self._advisory_key)}
+
+    def fetch_operator_vulns(self, severity_ok, workers: int = 8):
+        """Fill operator_vulns: the CVEs of each --operators product. Add-on operators are separate Red Hat
+        products with their own versions, so the OpenShift queries never return their CVEs.
+        CVEs not fixed first, then the fixed ones; by priority, severity and CVSS within each"""
+        rows = []
+        for operator in self.operators:
+            print(f"[*] Fetching vulnerabilities for {operator}...", file=sys.stderr)
+            found = self._fetch_product(operator)
+            if not found:
+                print(f"[!] Warning: the API returned no CVEs for '{operator}' - check the product name",
+                      file=sys.stderr)
+            vulns = [dict(v, operator=operator) for v in found if severity_ok(v)]
+            with ThreadPoolExecutor(max_workers=workers) as pool:
+                infos = list(pool.map(lambda v: self.get_operator_fix_info(v.get('CVE', ''), operator), vulns))
+            for vuln, info in zip(vulns, infos):
+                vuln.update(info)
+            failed = sum(1 for v in vulns if v['fix_status'] == 'Lookup failed')
+            if failed:
+                print(f"[!] Warning: fix status lookup failed for {failed} CVEs of {operator}", file=sys.stderr)
+            rows += [v for v in vulns if v['fix_status'] != 'Not affected']
+        rows = self.sort_vulnerabilities(rows)
+        self.operator_vulns = sorted(rows, key=lambda v: v['fix_status'] == 'Fixed')
+
+    def _operator_summary(self) -> str:
+        """Like 'External Secrets Operator: 27 not fixed, 12 fixed in a newer version; ...'"""
+        parts = []
+        for operator in self.operators:
+            statuses = [v['fix_status'] for v in self.operator_vulns if v['operator'] == operator]
+            fixed = statuses.count('Fixed')
+            parts.append(f"{operator}: {len(statuses) - fixed} not fully fixed, {fixed} fixed" if statuses
+                         else f"{operator}: none found")
+        return "; ".join(parts)
+
+    def format_operators(self, markdown: bool = False) -> str:
+        """Section about the operator CVEs, added at the end of the table, stats and markdown reports"""
+        if not self.operators:
+            return ""
+        title = f"Operator CVEs ({len(self.operator_vulns)})"
+        note = ("Add-on operators have their own versions: compare the fixed versions below with the ones installed "
+                "(oc get csv -A). A CVE not fully fixed can still have a fix in some versions.")
+        if not markdown:
+            lines = [f"── {title} ──", self._operator_summary(), note, ""]
+            for v in self.operator_vulns:
+                fixed = f" (fix in {v['fixed_in']})" if v['fixed_in'] else ""
+                lines.append(f"{v['CVE']:<16} {(v.get('severity') or 'N/A').upper():<10} "
+                             f"{v.get('cvss3_score') or 'N/A':<5} {(v.get('public_date') or 'N/A')[:10]:<11} "
+                             f"{v['fix_status'] + fixed:<30} {v['operator']}  "
+                             f"{(v.get('bugzilla_description') or '')[:60]}".rstrip())
+            return "\n".join(lines) + "\n\n"
+
+        def cell(text) -> str:
+            return str(text or '').replace('|', '\\|').replace('\n', ' ').strip()
+        lines = ["", f"## {title}", "", note.replace('oc get csv -A', '`oc get csv -A`'), ""]
+        if not self.operator_vulns:
+            return "\n".join(lines + [f"None found ({cell(self._operator_summary())})."]) + "\n"
+        lines += ["| Tag | CVE | Severity | CVSS | Published | Operator | Status | Fixed In | Advisories | Description |",
+                  "|" + "---|" * 10]
+        for v in self.operator_vulns:
+            tag = f"**{v['priority_tag']}**" if v.get('priority_tag') else ''
+            advisories = ", ".join(f"[{a}]({advisory_url(a)})" for a in v['fix_advisories'])
+            lines.append(f"| {tag} | [{v['CVE']}]({CVE_PAGE_BASE}/{v['CVE']}) | {(v.get('severity') or 'N/A').upper()} "
+                         f"| {v.get('cvss3_score') or 'N/A'} | {(v.get('public_date') or 'N/A')[:10]} "
+                         f"| {cell(v['operator'])} | {v['fix_status']} | {v['fixed_in']} | {advisories} "
+                         f"| {cell(v.get('bugzilla_description'))} |")
+        return "\n".join(lines) + "\n"
+
     def explain_priority_missing(self, vulns: List[Dict], stream: str, severity_ok, include_unfixed: bool = False,
                                  fixed_in_release: Optional[str] = None,
                                  cve_file: Optional[Tuple[str, set]] = None, workers: int = 8):
@@ -269,7 +387,9 @@ class VulnerabilityScanner:
         with ThreadPoolExecutor(max_workers=workers) as pool:
             comments = list(pool.map(lambda c: self._missing_comment(c, stream, severity_ok, include_unfixed,
                                                                      fixed_in_release, cve_file), missing))
-        self.priority_comments = dict(zip(missing, comments))
+        in_operators = {v.get('CVE') for v in self.operator_vulns}
+        self.priority_comments = {c: comment + (" (listed under Operator CVEs)" if c in in_operators else "")
+                                  for c, comment in zip(missing, comments)}
 
     def priority_missing_rows(self, vulns: List[Dict]) -> List[Dict]:
         """Priority CVEs not in the report as {cve, tag, comment}, by tag (P1 first), in file order within"""
@@ -718,6 +838,8 @@ class VulnerabilityScanner:
         missing_rows = self.priority_missing_rows(vulns) if self.priority else []
         if missing_rows:
             output.append(f"- **Priority CVEs not in this report:** {len(missing_rows)} (see the table below)")
+        if self.operators:
+            output.append(f"- **Operator CVEs (not counted above):** {cell(self._operator_summary())}")
         missing_section = ["", f"## Priority CVEs not in this report ({len(missing_rows)})", "",
                            "| Tag | CVE | Comment |", "|---|---|---|"] + [
             f"| {'**' + r['tag'] + '**' if r['tag'] else ''} | [{r['cve']}]({CVE_PAGE_BASE}/{r['cve']}) "
@@ -817,6 +939,8 @@ class VulnerabilityScanner:
                 "priority_not_in_report": self.priority_missing_rows(vulns)} if self.priority else {}),
             **({"not_listed_fixed": self.hidden_fixed} if self.hidden_fixed else {}),
             "vulnerabilities": vulns,
+            **({"operators": self.operators,
+                "operator_vulnerabilities": self.operator_vulns} if self.operators else {}),
             "source": "Red Hat Security Advisory API"
         }
         return json.dumps(data, indent=2)
@@ -990,6 +1114,7 @@ Examples:
   %(prog)s 4.22.18 --cve-file cves.txt   # Same, plus: is each CVE fixed in 4.22.18?
   %(prog)s 4.22.18 --priority CVE-2026-98432,CVE-2026-19630   # These CVEs first, then the others
   %(prog)s 4.22.18 --priority-file watched.csv -f markdown    # Same, from a file with P1/P2 tags
+  %(prog)s 4.22.18 --operators "External Secrets Operator for Red Hat OpenShift"   # Plus this operator's CVEs
         '''
     )
 
@@ -1018,6 +1143,14 @@ Examples:
         help="File with CVE IDs to list first ('-' for stdin). A tag (P1, P2, ...) can be given per CVE, "
              "either as a CSV 'cve,priority' (CVE-2026-1234,P1) or as a line 'P1' before its CVEs; "
              "P1 CVEs come before P2 and the markdown report shows the tag"
+    )
+    parser.add_argument(
+        '--operators',
+        metavar='NAMES',
+        action='append',
+        help="Also list the CVEs of these add-on operators, in their own section: Red Hat product names, "
+             "comma-separated (e.g. 'External Secrets Operator for Red Hat OpenShift,cert-manager Operator for "
+             "Red Hat OpenShift'); can be repeated. --severity and --min-severity apply. Not in the csv format"
     )
     parser.add_argument(
         '--format', '-f',
@@ -1099,6 +1232,10 @@ Examples:
         if not priority:
             print(f"[!] Warning: no CVE IDs found in {args.priority_file}", file=sys.stderr)
     priority = list(dict.fromkeys(priority))
+    operators = list(dict.fromkeys(
+        name.strip() for value in args.operators or [] for name in value.split(',') if name.strip()))
+    if operators and (args.cve or args.cve_file or args.fixed_in or args.no_fix or args.format == 'csv'):
+        parser.error("--operators cannot be combined with --cve, --cve-file, --fixed-in, --no-fix or --format csv")
     if args.severity and args.min_severity:
         parser.error("--severity and --min-severity are mutually exclusive")
 
@@ -1196,6 +1333,7 @@ Examples:
     scanner = VulnerabilityScanner()
     scanner.priority = priority
     scanner.priority_tags = priority_tags
+    scanner.operators = operators
     if not scanner.validate_version(args.version):
         print(f"Error: Invalid version format '{args.version}'", file=sys.stderr)
         print("Use format like: 4.21 or 4.21.17", file=sys.stderr)
@@ -1270,6 +1408,13 @@ Examples:
     if with_fix and args.format != 'stats':
         scanner.add_links(vulns)
 
+    # --operators: CVEs of the add-on operators, in their own section
+    try:
+        scanner.fetch_operator_vulns(severity_ok)
+    except FetchError as e:
+        print(f"[!] Failed to fetch operator vulnerabilities: {e}", file=sys.stderr)
+        sys.exit(1)
+
     # Priority CVEs not in the report: why (not affecting OpenShift, filtered out, ...)
     scanner.explain_priority_missing(vulns, stream, severity_ok, include_unfixed=args.include_unfixed,
                                      fixed_in_release=args.fixed_in)
@@ -1286,6 +1431,8 @@ Examples:
         output = scanner.format_markdown(vulns, args.version, title=title, fixed_in_release=args.fixed_in)
     else:  # table
         output = scanner.format_table(vulns, args.version, title=title, fixed_in_release=args.fixed_in)
+    if args.format not in ('csv', 'json'):
+        output += scanner.format_operators(markdown=args.format == 'markdown')
 
     # Write output
     try:
