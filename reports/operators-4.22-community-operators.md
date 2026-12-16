@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-15 14:30:54 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-16 09:10:51 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 323
 - **Channels:** 540
@@ -274,7 +274,7 @@ Generated on 2026-12-15 14:30:54 CET by `list_operators.py` from the Red Hat Eco
 | `kepler-operator` | Kepler | alpha *(default)* | 0.25.0 | 2026-11-08 |
 | `keycloak-operator` | Keycloak Operator | alpha | 19.0.3 | 2026-03-20 |
 |  |  | candidate | 20.0.0-alpha.7 | 2026-03-20 |
-|  |  | fast *(default)* | 26.8.2 | 2026-11-05 |
+|  |  | fast *(default)* | 26.8.3 | 2026-12-15 |
 | `keycloak-permissions-operator` | Keycloak Permissions Operator | alpha *(default)* | 1.4.1 | 2026-03-20 |
 | `klusterlet` | Klusterlet | stable *(default)* | 0.13.1 | 2026-03-20 |
 | `kogito-operator` | Kogito | 1.x *(default)* | 1.44.1 | 2026-03-20 |
@@ -377,7 +377,7 @@ Generated on 2026-12-15 14:30:54 CET by `list_operators.py` from the Red Hat Eco
 |  |  | rolling | 1.11.0 | 2026-09-03 |
 |  |  | stable | 1.5.0 | 2026-09-03 |
 | `openebs` | OpenEBS | alpha *(default)* | 3.0.0 | 2026-03-20 |
-| `openshift-integration-operator` | OpenShift Integration Operator | candidate-v0 *(default)* | 0.8.2 | 2026-06-19 |
+| `openshift-integration-operator` | OpenShift Integration Operator | candidate-v0 *(default)* | 0.9.1 | 2026-12-16 |
 | `openshift-node-upgrade-mutex-operator` | OpenShift Node Upgrade Mutex Operator | alpha *(default)* | 0.2.66 | 2026-03-20 |
 | `openshift-qiskit-operator` | QiskitPlayground | alpha *(default)* | 0.2.1 | 2026-03-20 |
 | `openstack-lightspeed-operator` | OpenStack Lightspeed (Community) | alpha *(default)* | 0.0.7 | 2026-12-14 |
@@ -399,7 +399,7 @@ Generated on 2026-12-15 14:30:54 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.9 | 3.9.28 | 2026-11-24 |
 |  |  | stable-3.10 | 3.10.28 | 2026-11-24 |
 |  |  | stable-3.11 | 3.11.13 | 2026-03-20 |
-|  |  | stable-3.12 | 3.12.24 | 2026-11-18 |
+|  |  | stable-3.12 | 3.12.25 | 2026-12-15 |
 |  |  | stable-3.13 | 3.13.11 | 2026-03-20 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-10 |
 |  |  | stable-3.15 | 3.15.8 | 2026-09-04 |

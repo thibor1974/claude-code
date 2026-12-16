@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-16 09:10:46 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 185
-- **Channels:** 435
-- **certified-operators:** 185 operators
+- **Operators:** 186
+- **Channels:** 438
+- **certified-operators:** 186 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -99,6 +99,7 @@ Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v24.3 *(default)* | 24.3.6 | 2026-02-23 |
 |  |  | stable-v25.3 | 25.3.10 | 2026-11-03 |
 |  |  | stable-v26.1 | 26.1.6 | 2026-11-04 |
+|  |  | stable-v26.3 | 26.3.2-1 | 2026-12-15 |
 | `digitalai-release-operator` | Digital.ai Release | beta | 26.3.3 | 2026-12-07 |
 |  |  | stable | 24.1.10 | 2026-02-23 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-02-23 |
@@ -133,11 +134,11 @@ Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Eco
 | `fujitsu-enterprise-postgres-operator` | Fujitsu Enterprise Postgres Operator | stable *(default)* | 8.3.8 | 2026-12-10 |
 |  |  | stable-z | 7.3.7 | 2026-09-02 |
 | `function-mesh` | Function Mesh Operator | alpha *(default)* | 0.7.0 | 2026-02-23 |
-| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.3 | 2026-11-26 |
-|  |  | unstable | 3.6.3 | 2026-11-26 |
+| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.5 | 2026-12-15 |
+|  |  | unstable | 3.6.5 | 2026-12-15 |
 | `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.54.1 | 2026-10-23 |
 | `google-cloud-cluster-services-for-openshift-telemetry` | Cluster Services for OpenShift Telemetry | alpha | 0.0.6 | 2026-07-14 |
-|  |  | stable *(default)* | 0.0.8 | 2026-12-15 |
+|  |  | stable *(default)* | 0.0.9 | 2026-12-15 |
 | `gpu-operator-certified` | NVIDIA GPU Operator | stable | 26.7.3 | 2026-11-19 |
 |  |  | v1.10 | 1.10.1 | 2026-06-10 |
 |  |  | v1.11 | 1.11.1 | 2026-06-10 |
@@ -164,7 +165,7 @@ Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Eco
 | `hpe-csi-operator` | HPE CSI Operator for OpenShift | stable *(default)* | 3.3.1 | 2026-11-06 |
 | `hpe-ezmeral-csi-operator` | HPE Ezmeral Data Fabric CSI Operator for Kubernetes | stable *(default)* | 1.0.9 | 2026-02-23 |
 | `hpeoneview-operator` | Hpeoneview Operator | alpha *(default)* | 2.0.0 | 2026-09-03 |
-| `hspc-operator` | Hitachi Storage Plug-in for Containers | stable *(default)* | 1.19.0 | 2026-10-22 |
+| `hspc-operator` | Hitachi Storage Plug-in for Containers | stable *(default)* | 1.19.1 | 2026-12-15 |
 | `hulft` | HULFT10 for Container Platform | stable *(default)* | 10.6.1-A | 2026-11-05 |
 | `human-voice-speaker-verification` | Human_Voice_Speaker_Verification | beta *(default)* | 0.1.4 | 2026-10-20 |
 | `ibm-app-mod-accelerator` | IBM Application Modernization Accelerator (AMA) | v5.1 *(default)* | 5.1.1 | 2026-11-09 |
@@ -260,10 +261,10 @@ Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v26.4 | 26.4.0 | 2026-06-15 |
 |  |  | v26.7 | 26.7.1 | 2026-11-18 |
 |  |  | v26.10 | 26.10.1 | 2026-12-13 |
-| `nvidia-network-operator` | NVIDIA Network Operator | stable *(default)* | 26.10.0-1 | 2026-11-26 |
+| `nvidia-network-operator` | NVIDIA Network Operator | stable *(default)* | 26.10.1 | 2026-12-15 |
 |  |  | v26.4 | 26.4.1 | 2026-07-23 |
 |  |  | v26.7 | 26.7.1 | 2026-11-19 |
-|  |  | v26.10 | 26.10.0-1 | 2026-11-26 |
+|  |  | v26.10 | 26.10.1 | 2026-12-15 |
 | `nxiq-operator-certified` | Nexus IQ Operator | stable *(default)* | 1.204.7-1 | 2026-12-10 |
 | `odigos-operator` | Odigos Operator | alpha *(default)* | 1.37.1 | 2026-09-22 |
 | `open-liberty-certified` | Open Liberty | beta2 | 0.8.1 | 2026-02-23 |
@@ -310,10 +311,12 @@ Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Eco
 | `sn-operator` | StreamNative Operator | alpha *(default)* | 0.21.21 | 2026-11-27 |
 |  |  | beta | 0.21.21 | 2026-11-27 |
 |  |  | stable | 0.21.21 | 2026-11-27 |
+| `solanica-platform` | Solanica Platform | beta *(default)* | 2.0.0-dev.3 | 2026-12-15 |
 | `splunk-operator` | Splunk Operator | stable *(default)* | 3.2.0 | 2026-10-14 |
 | `spyre-operator` | IBM Spyre Operator | stable-v1.3 | 1.3.1 | 2026-08-17 |
-|  |  | stable-v1.4 *(default)* | 1.4.0 | 2026-10-01 |
-| `sriov-fec` | SRIOV-FEC Operator for Intel vRAN Boost Accelerators | stable *(default)* | 2.13.0 | 2026-12-15 |
+|  |  | stable-v1.4 | 1.4.0 | 2026-10-01 |
+|  |  | stable-v1.5 *(default)* | 1.5.0 | 2026-12-15 |
+| `sriov-fec` | SRIOV-FEC Operator for Intel vRAN Boost Accelerators | stable *(default)* | 2.13.1 | 2026-12-16 |
 | `stackable-airflow-operator` | Stackable Operator for Apache Airflow | 25.11 | 25.11.0 | 2026-07-27 |
 |  |  | 26.3 | 26.3.0 | 2026-07-27 |
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
@@ -422,7 +425,7 @@ Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Eco
 |  |  | release-1.11 *(default)* | 1.11.1 | 2026-11-23 |
 | `tenanttab-operator` | Denegra TenantTab | alpha *(default)* | 1.0.0 | 2026-11-24 |
 |  |  | stable | 1.0.0 | 2026-11-24 |
-| `tensormesh-platform` | Tensormesh Platform | stable *(default)* | 1.0.1 | 2026-10-27 |
+| `tensormesh-platform` | Tensormesh Platform | stable *(default)* | 1.1.0 | 2026-12-15 |
 | `tigera-operator` | Tigera Operator v1.38 | release-v1.42 | 1.42.2 | 2026-06-12 |
 |  |  | release-v1.44 *(default)* | 1.44.0 | 2026-11-10 |
 | `trident-operator` | NetApp Trident | stable *(default)* | 26.10.2 | 2026-12-02 |
@@ -445,4 +448,4 @@ Generated on 2026-12-15 14:30:50 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v7.0 *(default)* | 7.0.32-1 | 2026-10-22 |
 |  |  | stable-v8.0 | 8.0.0 | 2026-11-10 |
 | `zk-operator` | ZooKeeper Operator | stable *(default)* | 0.0.1 | 2026-09-02 |
-| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.4 | 2026-12-11 |
+| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.5 | 2026-12-16 |

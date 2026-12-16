@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-16 09:10:45 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 153
 - **Channels:** 481
@@ -74,7 +74,7 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 3.x *(default)* | 3.3.4-r1 | 2026-11-24 |
 | `authorino-operator` | Authorino Operator | stable *(default)* | 1.4.5 | 2026-12-07 |
 |  |  | tech-preview-v1 | 1.1.3 | 2026-01-16 |
-| `automation-orchestrator-operator` | Automation Orchestrator Operator | early-access | 2026.8.1796351428 | 2026-12-04 |
+| `automation-orchestrator-operator` | Automation Orchestrator Operator | early-access | 2026.8.1797333181 | 2026-12-15 |
 |  |  | stable *(default)* | 2026.8.1796940708 | 2026-12-11 |
 | `automation-portal-operator` | Ansible automation portal (Technology Preview) | fast *(default)* | 2.3.20261203 | 2026-12-04 |
 | `aws-efs-csi-driver-operator` | AWS EFS CSI Driver Operator | stable *(default)* | 4.22.0-202612092317 | 2026-12-14 |
@@ -116,7 +116,7 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.16 | 3.16.8 | 2026-12-04 |
 |  |  | stable-3.17 | 3.17.8 | 2026-12-01 |
 |  |  | stable-3.18 *(default)* | 3.18.4 | 2026-11-25 |
-| `costmanagement-metrics-operator` | Cost Management Metrics Operator | stable *(default)* | 4.5.1 | 2026-11-04 |
+| `costmanagement-metrics-operator` | Cost Management Metrics Operator | stable *(default)* | 4.5.2 | 2026-12-15 |
 | `cryostat-operator` | Red Hat build of Cryostat | stable *(default)* | 4.3.0 | 2026-12-04 |
 | `datagrid` | Data Grid | 8.2.x | 8.2.8 | 2026-01-15 |
 |  |  | 8.3.x | 8.3.9 | 2026-01-15 |
@@ -131,7 +131,7 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 | `dns-operator` | DNS Operator | stable *(default)* | 1.4.4 | 2026-12-07 |
 | `dpu-network-operator` | DPU Network Operator | stable *(default)* | 4.13.0-202309181427 | 2026-01-16 |
 | `dpu-operator` | DPU Operator | stable *(default)* | 4.21.0 | 2026-06-09 |
-| `eap` | JBoss EAP | stable *(default)* | 3.2.28 | 2026-12-04 |
+| `eap` | JBoss EAP | stable *(default)* | 3.2.29 | 2026-12-15 |
 | `exploit-iq-operator` | Red Hat Trusted Profile Analyzer exploit intelligence | stable | 0.0.3 | 2026-08-20 |
 |  |  | stable-v3 *(default)* | 3.1.3 | 2026-12-15 |
 | `external-dns-operator` | ExternalDNS Operator | stable-v1 *(default)* | 1.3.13 | 2026-12-07 |
@@ -217,7 +217,7 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 | `mtv-operator` | Migration Toolkit for Virtualization Operator | release-v2.11 | 2.11.7 | 2026-06-08 |
 |  |  | release-v2.12 *(default)* | 2.12.11 | 2026-11-26 |
 |  |  | release-v5.0 | 5.0.0 | 2026-11-05 |
-| `multiarch-tuning-operator` | Multiarch Tuning Operator | stable *(default)* | 1.4.0 | 2026-10-28 |
+| `multiarch-tuning-operator` | Multiarch Tuning Operator | stable *(default)* | 1.4.1+6ad7ae9 | 2026-12-15 |
 | `multicluster-engine` | multicluster engine for Kubernetes | stable-2.11 | 2.11.8 | 2026-11-14 |
 |  |  | stable-2.17 | 2.17.5 | 2026-12-02 |
 |  |  | stable-5.0 *(default)* | 5.0.1 | 2026-11-30 |
@@ -288,9 +288,9 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 |  |  | gitops-1.18 | 1.18.6 | 2026-05-26 |
 |  |  | gitops-1.19 | 1.19.7 | 2026-09-03 |
 |  |  | gitops-1.20 | 1.20.14 | 2026-12-10 |
-|  |  | gitops-1.21 | 1.21.10 | 2026-12-10 |
-|  |  | gitops-1.22 | 1.22.6 | 2026-12-10 |
-|  |  | latest *(default)* | 1.22.6 | 2026-12-10 |
+|  |  | gitops-1.21 | 1.21.11 | 2026-12-15 |
+|  |  | gitops-1.22 | 1.22.7 | 2026-12-15 |
+|  |  | latest *(default)* | 1.22.7 | 2026-12-15 |
 | `openshift-pipelines-operator-rh` | Red Hat OpenShift Pipelines | latest *(default)* | 1.24.4 | 2026-11-30 |
 |  |  | pipelines-1.21 | 1.21.3 | 2026-07-09 |
 |  |  | pipelines-1.22 | 1.22.7 | 2026-10-13 |
@@ -302,7 +302,7 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 | `opentelemetry-product` | Red Hat build of OpenTelemetry | stable *(default)* | 0.158.0-202611240509 | 2026-11-30 |
 | `pf-status-relay-operator` | pf-status-relay-operator | stable *(default)* | 4.22.0-202612092317 | 2026-12-14 |
 | `policy-controller-operator` | Policy Controller Operator | stable *(default)* | 1.1.3 | 2026-12-08 |
-|  |  | stable-v1.0 | 1.0.4 | 2026-11-11 |
+|  |  | stable-v1.0 | 1.0.5 | 2026-12-15 |
 |  |  | stable-v1.1 | 1.1.3 | 2026-12-08 |
 | `ptp-operator` | PTP Operator | stable *(default)* | 4.22.0-202612081239 | 2026-12-14 |
 | `quay-bridge-operator` | Quay Bridge Operator | quay-v3.4 | 3.4.7 | 2026-02-24 |
@@ -377,11 +377,11 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v22.0 | 22.0.13-opr.1 | 2026-06-15 |
 |  |  | stable-v24 | 24.0.11-opr.1 | 2026-06-15 |
 |  |  | stable-v24.0 | 24.0.11-opr.1 | 2026-06-15 |
-|  |  | stable-v26 | 26.6.9-opr.2 | 2026-11-25 |
+|  |  | stable-v26 | 26.6.10-opr.1 | 2026-12-15 |
 |  |  | stable-v26.0 | 26.0.17-opr.1 | 2026-06-15 |
 |  |  | stable-v26.2 | 26.2.16-opr.1 | 2026-06-15 |
-|  |  | stable-v26.4 | 26.4.18-opr.2 | 2026-11-25 |
-|  |  | stable-v26.6 *(default)* | 26.6.9-opr.2 | 2026-11-25 |
+|  |  | stable-v26.4 | 26.4.19-opr.1 | 2026-12-15 |
+|  |  | stable-v26.6 *(default)* | 26.6.10-opr.1 | 2026-12-15 |
 | `rhcl-operator` | Red Hat Connectivity Link | stable *(default)* | 1.4.3 | 2026-09-08 |
 |  |  | stable-1.4 | 1.4.5 | 2026-12-07 |
 |  |  | stable-1.5 | 1.5.1 | 2026-12-07 |
@@ -424,7 +424,7 @@ Generated on 2026-12-15 14:30:49 CET by `list_operators.py` from the Red Hat Eco
 | `rhsso-operator` | Red Hat Single Sign-On Operator | alpha | 7.5.1-opr-005 | 2026-01-15 |
 |  |  | stable *(default)* | 7.6.14-opr-001 | 2026-11-12 |
 | `rhtas-operator` | Red Hat Trusted Artifact Signer | stable *(default)* | 1.5.2 | 2026-12-07 |
-|  |  | stable-v1.4 | 1.4.5 | 2026-11-11 |
+|  |  | stable-v1.4 | 1.4.6 | 2026-12-15 |
 |  |  | stable-v1.5 | 1.5.2 | 2026-12-07 |
 | `rhtpa-operator` | Red Hat Trusted Profile Analyzer | stable-v1.1 | 1.1.9 | 2026-11-05 |
 |  |  | stable-v3 *(default)* | 3.1.3 | 2026-12-14 |
