@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-16 09:10:46 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 186
 - **Channels:** 438
@@ -82,11 +82,11 @@ Generated on 2026-12-16 09:10:46 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 2.9.4 | 2.9.4-2 | 2026-12-14 |
 |  |  | stable *(default)* | 2.9.4-2 | 2026-12-14 |
 | `cp-fko` | Confluent Distribution of the Apache Flink® Kubernetes Operator | alpha | 0.0.1 | 2026-02-23 |
-|  |  | stable | 1.16.1-cp2 | 2026-11-20 |
-|  |  | stable-v1.13 | 1.13.0-cp7 | 2026-11-21 |
-|  |  | stable-v1.14 | 1.14.0-cp5 | 2026-11-20 |
-|  |  | stable-v1.15 | 1.15.0-cp5 | 2026-11-20 |
-|  |  | stable-v1.16 *(default)* | 1.16.1-cp2 | 2026-11-20 |
+|  |  | stable | 1.16.1-cp3 | 2026-12-16 |
+|  |  | stable-v1.13 | 1.13.0-cp8 | 2026-12-16 |
+|  |  | stable-v1.14 | 1.14.0-cp6 | 2026-12-16 |
+|  |  | stable-v1.15 | 1.15.0-cp6 | 2026-12-16 |
+|  |  | stable-v1.16 *(default)* | 1.16.1-cp3 | 2026-12-16 |
 | `crunchy-postgres-operator` | Crunchy Postgres for Kubernetes | v5 *(default)* | 5.8.9 | 2026-08-28 |
 | `cte-k8s-operator` | Thales CipherTrust Transparent Encryption for Kubernetes (CTE-K8s) Operator | candidate | 2.0.33 | 2026-09-17 |
 |  |  | stable *(default)* | 2.0.33 | 2026-09-17 |
