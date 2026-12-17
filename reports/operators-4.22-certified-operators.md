@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-17 22:32:55 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 186
-- **Channels:** 438
-- **certified-operators:** 186 operators
+- **Operators:** 187
+- **Channels:** 441
+- **certified-operators:** 187 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -107,7 +107,7 @@ Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v26.3 | 26.3.3-1 | 2026-12-15 |
 | `docling-operator` | Docling Operator | alpha *(default)* | 0.1.0 | 2026-10-13 |
 | `dxoperator` | DxOperator V1 Legacy | alpha *(default)* | 1.0.78 | 2026-03-17 |
-| `dxoperator-v2` | DxOperator | alpha *(default)* | 2.0.89 | 2026-09-10 |
+| `dxoperator-v2` | DxOperator | alpha *(default)* | 2.0.90 | 2026-12-17 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
 | `eda-k8s-operator` | eda-openshift-operator | 6.0 *(default)* | 6.0.1 | 2026-06-02 |
 |  |  | 7.0 | 7.0.1 | 2026-11-19 |
@@ -134,8 +134,8 @@ Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Eco
 | `fujitsu-enterprise-postgres-operator` | Fujitsu Enterprise Postgres Operator | stable *(default)* | 8.3.8 | 2026-12-10 |
 |  |  | stable-z | 7.3.7 | 2026-09-02 |
 | `function-mesh` | Function Mesh Operator | alpha *(default)* | 0.7.0 | 2026-02-23 |
-| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.5 | 2026-12-15 |
-|  |  | unstable | 3.6.5 | 2026-12-15 |
+| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.7.0 | 2026-12-17 |
+|  |  | unstable | 3.7.0 | 2026-12-17 |
 | `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.54.1 | 2026-10-23 |
 | `google-cloud-cluster-services-for-openshift-telemetry` | Cluster Services for OpenShift Telemetry | alpha | 0.0.6 | 2026-07-14 |
 |  |  | stable *(default)* | 0.0.9 | 2026-12-15 |
@@ -203,14 +203,14 @@ Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Eco
 |  |  | fast *(default)* | 9.3.0 | 2026-12-03 |
 |  |  | stable | 9.2.0 | 2026-06-27 |
 |  |  | stable-9.3 | 9.3.0 | 2026-12-03 |
-| `instana-agent-operator` | Instana Agent Operator | stable *(default)* | 2.2.24 | 2026-12-14 |
+| `instana-agent-operator` | Instana Agent Operator | stable *(default)* | 2.2.25 | 2026-12-17 |
 | `intel-device-plugins-operator` | Intel Device Plugins Operator | alpha | 0.32.2 | 2026-02-23 |
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
 |  |  | stable *(default)* | 0.27.0 | 2026-11-10 |
 | `iomete-operator` | IOMETE Operator | stable *(default)* | 1.1.0 | 2026-12-11 |
 | `ipm-controller` | Intel® Infrastructure Power Manager | stable *(default)* | 26.11.0 | 2026-11-26 |
-| `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.12 | 2026-12-01 |
+| `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.13 | 2026-12-17 |
 | `k8s-triliovault` | Trilio for Kubernetes | 3.1.x | 3.1.3 | 2026-07-27 |
 |  |  | 4.0.x | 4.0.5 | 2026-07-27 |
 |  |  | 5.0.x | 5.0.4 | 2026-07-27 |
@@ -226,16 +226,16 @@ Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Eco
 | `kubecost-operator` | Kubecost | alpha | 2.8.2 | 2026-07-29 |
 |  |  | stable *(default)* | 3.3.2 | 2026-11-20 |
 | `kubeturbo-certified` | Kubeturbo Operator | beta | 8.22.0-beta.1 | 2026-12-10 |
-|  |  | stable *(default)* | 8.21.50 | 2026-11-11 |
+|  |  | stable *(default)* | 8.22.0 | 2026-12-17 |
 | `kurrentdb-operator` | KurrentDB Operator | stable-v1 *(default)* | 1.6.0-0 | 2026-06-08 |
 | `lightbits-operator` | Lightbits Operator | alpha *(default)* | 1.3.0 | 2026-04-27 |
 | `linstor-operator` | LINSTOR Operator | stable-v2 *(default)* | 2.12.1 | 2026-11-06 |
-| `mariadb-enterprise-operator` | MariaDB Enterprise Operator | stable *(default)* | 26.10.3 | 2026-12-02 |
+| `mariadb-enterprise-operator` | MariaDB Enterprise Operator | stable *(default)* | 26.10.4 | 2026-12-17 |
 |  |  | stable-v25.10 | 25.10.7 | 2026-11-13 |
-|  |  | stable-v26.10 | 26.10.3 | 2026-12-02 |
+|  |  | stable-v26.10 | 26.10.4 | 2026-12-17 |
 | `mediation-openstack-operator` | Turbonomic OpenStack Probe Operator | alpha | 8.19.50-beta.1 | 2026-04-24 |
 |  |  | beta | 8.22.0-beta.1 | 2026-12-10 |
-|  |  | stable *(default)* | 8.21.50 | 2026-11-12 |
+|  |  | stable *(default)* | 8.22.0 | 2026-12-17 |
 | `merak-ai-agent` | Merak AI Agent Operator | alpha *(default)* | 0.3.0 | 2026-10-27 |
 | `microsoft-defender-for-containers-operator` | Microsoft Defender for Containers Operator | insiderfast *(default)* | 0.0.2 | 2026-11-19 |
 | `minio-directpv` | DirectPV | stable *(default)* | 2026.4.9130438 | 2026-09-15 |
@@ -279,6 +279,9 @@ Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Eco
 | `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
 | `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.23.1 | 2026-10-08 |
 | `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-02 |
+| `pg4k-pgd` | EDB Postgres Distributed for Kubernetes (v2) | candidate | 2.0.0-rc1 | 2026-12-17 |
+|  |  | stable *(default)* | 1.2.3 | 2026-12-17 |
+|  |  | stable-v2 | 2.2.1 | 2026-12-17 |
 | `portworx-certified` | Portworx Enterprise | alpha | 26.5.0 | 2026-11-12 |
 |  |  | stable *(default)* | 26.5.0 | 2026-11-12 |
 | `portworx-multi-cluster-certified` | Portworx Multi-Cluster Operator | stable *(default)* | 26.2.0 | 2026-10-29 |
@@ -398,13 +401,13 @@ Generated on 2026-12-17 00:36:36 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
 |  |  | 26.11 | 26.11.0 | 2026-12-12 |
 |  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
-| `stackgres-certified` | StackGres | candidate | 1.19.6 | 2026-11-26 |
-|  |  | fast | 1.19.6 | 2026-11-26 |
-|  |  | stable *(default)* | 1.19.6 | 2026-11-26 |
+| `stackgres-certified` | StackGres | candidate | 1.19.8 | 2026-12-17 |
+|  |  | fast | 1.19.8 | 2026-12-17 |
+|  |  | stable *(default)* | 1.19.8 | 2026-12-17 |
 | `synaxg-operator` | SynaXG vDU card 102X Operator | alpha *(default)* | 1.2.0 | 2026-02-23 |
 | `synology-csi-operator` | Synology CSI Operator | alpha *(default)* | 0.4.2 | 2026-09-03 |
 | `t8c-certified` | Turbonomic Platform Operator | beta | 42.120.0-beta.1 | 2026-12-10 |
-|  |  | stable *(default)* | 42.119.0 | 2026-11-12 |
+|  |  | stable *(default)* | 42.120.0 | 2026-12-17 |
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
