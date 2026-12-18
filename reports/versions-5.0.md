@@ -1,15 +1,16 @@
 # OpenShift 5.0 releases (amd64)
 
-Generated on 2026-12-17 00:51:47 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
+Generated on 2026-12-18 22:42:38 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
 
-- **Releases:** 23
-- **Latest in candidate-5.0:** 5.0.6 (released 2026-12-16)
+- **Releases:** 24
+- **Latest in candidate-5.0:** 5.0.7 (released 2026-12-17*)
 - **Latest in fast-5.0:** 5.0.6 (released 2026-12-16)
 - **Latest in stable-5.0:** 5.0.4 (released 2026-12-08)
 - **Latest in eus-5.0:** (none)
 
 | Version | Released | candidate | fast | stable | eus | Errata |
 |---|---|---|---|---|---|---|
+| 5.0.7 | 2026-12-17* | ✓ |  |  |  | [RHSA-2026:117782](https://access.redhat.com/errata/RHSA-2026:117782) |
 | 5.0.6 | 2026-12-16 | ✓ | ✓ |  |  | [RHBA-2026:115076](https://access.redhat.com/errata/RHBA-2026:115076) |
 | 5.0.5 | 2026-12-14 | ✓ | ✓ |  |  | [RHSA-2026:113676](https://access.redhat.com/errata/RHSA-2026:113676) |
 | 5.0.4 | 2026-12-08 | ✓ | ✓ | ✓ |  | [RHSA-2026:108005](https://access.redhat.com/errata/RHSA-2026:108005) |
