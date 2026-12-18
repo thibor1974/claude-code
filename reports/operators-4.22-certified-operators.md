@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-17 22:32:55 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-18 22:20:30 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 187
 - **Channels:** 441
@@ -245,7 +245,7 @@ Generated on 2026-12-17 22:32:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 2.8.0 | 2026-02-23 |
 | `mongodb-kubernetes` | MongoDB Controllers for Kubernetes | stable *(default)* | 1.17.0 | 2026-12-05 |
 | `mto-dependencies-operator` | MTO Dependencies Operator | alpha *(default)* | 0.1.16 | 2026-10-13 |
-| `netai-demo-operator` | netai-demo-operator | alpha *(default)* | 0.0.1 | 2026-02-23 |
+| `netai-demo-operator` | netai-demo-operator | alpha *(default)* | 0.0.2 | 2026-12-18 |
 | `netscaler-adm-agent-operator` | Netscaler Adm Agent Operator | alpha | 141.60.38 | 2026-02-23 |
 |  |  | stable *(default)* | 141.72.57 | 2026-06-10 |
 | `netscaler-operator` | NetScaler Operator | stable *(default)* | 3.7.5 | 2026-11-19 |
@@ -282,11 +282,11 @@ Generated on 2026-12-17 22:32:55 CET by `list_operators.py` from the Red Hat Eco
 | `pg4k-pgd` | EDB Postgres Distributed for Kubernetes (v2) | candidate | 2.0.0-rc1 | 2026-12-17 |
 |  |  | stable *(default)* | 1.2.3 | 2026-12-17 |
 |  |  | stable-v2 | 2.2.1 | 2026-12-17 |
-| `portworx-certified` | Portworx Enterprise | alpha | 26.5.0 | 2026-11-12 |
-|  |  | stable *(default)* | 26.5.0 | 2026-11-12 |
+| `portworx-certified` | Portworx Enterprise | alpha | 26.5.1 | 2026-12-18 |
+|  |  | stable *(default)* | 26.5.1 | 2026-12-18 |
 | `portworx-multi-cluster-certified` | Portworx Multi-Cluster Operator | stable *(default)* | 26.2.0 | 2026-10-29 |
 | `prometurbo-certified` | Prometurbo Operator | beta | 8.22.0-beta.1 | 2026-12-10 |
-|  |  | stable *(default)* | 8.21.50 | 2026-11-11 |
+|  |  | stable *(default)* | 8.22.0 | 2026-12-18 |
 | `pubsubplus-eventbroker-operator` | Solace PubSub+ Event Broker Operator | stable *(default)* | 1.4.2 | 2026-08-12 |
 | `rbln-npu-operator` | RBLN operator | candidate | 0.6.0 | 2026-10-16 |
 |  |  | fast | 0.6.0 | 2026-10-16 |
@@ -307,8 +307,8 @@ Generated on 2026-12-17 22:32:55 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v1.4 | 1.4.4 | 2026-02-23 |
 |  |  | v1.5 | 1.5.2 | 2026-02-23 |
 |  |  | v1.6 *(default)* | 1.6.3 | 2026-10-06 |
-| `runtime-fabric-operator` | Runtime Fabric Operator | alpha | 3.0.41102 | 2026-11-19 |
-|  |  | stable *(default)* | 3.0.41102 | 2026-11-19 |
+| `runtime-fabric-operator` | Runtime Fabric Operator | alpha | 3.0.44701 | 2026-12-18 |
+|  |  | stable *(default)* | 3.0.44701 | 2026-12-18 |
 | `seawise-backup-operator` | Seawise Backup Dashboard | alpha *(default)* | 0.1.3 | 2026-12-11 |
 | `simplyblock-operator` | Simplyblock Operator | alpha *(default)* | 26.4.0-beta7 | 2026-12-08 |
 | `sn-operator` | StreamNative Operator | alpha *(default)* | 0.21.21 | 2026-11-27 |

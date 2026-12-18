@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-18 22:20:35 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 323
-- **Channels:** 541
-- **community-operators:** 323 operators
+- **Operators:** 325
+- **Channels:** 543
+- **community-operators:** 325 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -40,7 +40,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `ack-ecrpublic-controller` | AWS Controllers for Kubernetes - Amazon ECR PUBLIC | alpha *(default)* | 1.9.0 | 2026-12-16 |
 | `ack-ecs-controller` | AWS Controllers for Kubernetes - Amazon ECS | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-efs-controller` | AWS Controllers for Kubernetes - Amazon Elastic File System (Amazon EFS) | alpha *(default)* | 1.10.0 | 2026-12-16 |
-| `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.29.0 | 2026-12-11 |
+| `ack-eks-controller` | AWS Controllers for Kubernetes - Amazon EKS | alpha *(default)* | 1.29.1 | 2026-12-18 |
 | `ack-elasticache-controller` | AWS Controllers for Kubernetes - Amazon ElastiCache | alpha *(default)* | 1.14.0 | 2026-12-11 |
 | `ack-elbv2-controller` | AWS Controllers for Kubernetes - Amazon ELB | alpha *(default)* | 1.13.0 | 2026-12-11 |
 | `ack-emr-controller` | AWS Controllers for Kubernetes - Amazon EMR | alpha *(default)* | 0.6.0 | 2026-12-11 |
@@ -62,6 +62,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `ack-mwaa-controller` | AWS Controllers for Kubernetes - Amazon Managed Workflows for Apache Airflow | alpha *(default)* | 1.5.0 | 2026-11-14 |
 | `ack-mwaaserverless-controller` | AWS Controllers for Kubernetes - Amazon MWAA Serverless | alpha *(default)* | 0.5.0 | 2026-12-11 |
 | `ack-networkfirewall-controller` | AWS Controllers for Kubernetes - Amazon Network Firewall | alpha *(default)* | 1.9.0 | 2026-12-17 |
+| `ack-networkmanager-controller` | AWS Controllers for Kubernetes - Amazon Network Manager | alpha *(default)* | 0.1.0 | 2026-12-18 |
 | `ack-opensearchserverless-controller` | AWS Controllers for Kubernetes - Amazon OpenSearchServerless | alpha *(default)* | 1.8.0 | 2026-12-17 |
 | `ack-opensearchservice-controller` | AWS Controllers for Kubernetes - Amazon OpenSearch Service | alpha *(default)* | 1.11.1 | 2026-12-17 |
 | `ack-organizations-controller` | AWS Controllers for Kubernetes - Amazon Organizations | alpha *(default)* | 1.8.0 | 2026-11-20 |
@@ -69,7 +70,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `ack-prometheusservice-controller` | AWS Controllers for Kubernetes - Amazon Prometheus | alpha *(default)* | 1.11.0 | 2026-12-17 |
 | `ack-quicksight-controller` | AWS Controllers for Kubernetes - Amazon QuickSight | alpha *(default)* | 1.4.0 | 2026-11-12 |
 | `ack-ram-controller` | AWS Controllers for Kubernetes - Amazon RAM | alpha *(default)* | 1.9.0 | 2026-12-17 |
-| `ack-rds-controller` | AWS Controllers for Kubernetes - Amazon RDS | alpha *(default)* | 1.15.1 | 2026-11-21 |
+| `ack-rds-controller` | AWS Controllers for Kubernetes - Amazon RDS | alpha *(default)* | 1.16.1 | 2026-12-18 |
 | `ack-recyclebin-controller` | AWS Controllers for Kubernetes - Amazon Recycle Bin | alpha *(default)* | 1.8.0 | 2026-11-12 |
 | `ack-route53-controller` | AWS Controllers for Kubernetes - Amazon Route53 | alpha *(default)* | 1.10.0 | 2026-12-17 |
 | `ack-route53resolver-controller` | AWS Controllers for Kubernetes - Amazon Route53Resolver | alpha *(default)* | 1.12.0 | 2026-11-13 |
@@ -79,9 +80,9 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `ack-s3tables-controller` | AWS Controllers for Kubernetes - Amazon S3 Tables | alpha *(default)* | 1.5.0 | 2026-11-20 |
 | `ack-s3vectors-controller` | AWS Controllers for Kubernetes - Amazon S3 Vectors | alpha *(default)* | 1.6.0 | 2026-12-12 |
 | `ack-sagemaker-controller` | AWS Controllers for Kubernetes - Amazon SageMaker | alpha *(default)* | 1.15.1 | 2026-12-12 |
-| `ack-secretsmanager-controller` | AWS Controllers for Kubernetes - Amazon Secrets Manager | alpha *(default)* | 1.9.0 | 2026-11-12 |
+| `ack-secretsmanager-controller` | AWS Controllers for Kubernetes - Amazon Secrets Manager | alpha *(default)* | 1.10.0 | 2026-12-18 |
 | `ack-ses-controller` | AWS Controllers for Kubernetes - Amazon SES | alpha *(default)* | 1.9.0 | 2026-12-11 |
-| `ack-sfn-controller` | AWS Controllers for Kubernetes - Amazon Step Functions | alpha *(default)* | 1.10.0 | 2026-11-12 |
+| `ack-sfn-controller` | AWS Controllers for Kubernetes - Amazon Step Functions | alpha *(default)* | 1.11.0 | 2026-12-18 |
 | `ack-sns-controller` | AWS Controllers for Kubernetes - Amazon SNS | alpha *(default)* | 1.14.0 | 2026-11-14 |
 | `ack-sqs-controller` | AWS Controllers for Kubernetes - Amazon SQS | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-ssm-controller` | AWS Controllers for Kubernetes - Amazon SSM | alpha *(default)* | 1.10.0 | 2026-12-17 |
@@ -137,7 +138,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `beegfs-csi-driver-operator` | BeeGFS CSI Driver | stable *(default)* | 1.8.0 | 2026-03-20 |
 | `bpfman-operator` | Bpfman Operator | alpha *(default)* | 0.6.0 | 2026-03-31 |
 | `camel-k` | Camel K Operator | candidate | 2.0.1 | 2026-03-20 |
-|  |  | latest | 2.11.0 | 2026-09-07 |
+|  |  | latest | 2.12.0 | 2026-12-18 |
 |  |  | stable | 1.12.0 | 2026-03-20 |
 |  |  | stable-1.5 | 1.5.1 | 2026-03-20 |
 |  |  | stable-1.6 | 1.6.1 | 2026-03-20 |
@@ -148,7 +149,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-1.11 | 1.11.1 | 2026-03-20 |
 |  |  | stable-1.12 | 1.12.1 | 2026-03-20 |
 |  |  | stable-2.0 | 2.0.1 | 2026-03-20 |
-|  |  | stable-v2 *(default)* | 2.11.0 | 2026-09-07 |
+|  |  | stable-v2 *(default)* | 2.12.0 | 2026-12-18 |
 | `camel-karavan-operator` | Camel Karavan Operator | alpha *(default)* | 3.20.1 | 2026-03-20 |
 | `camel-monitor-operator` | Camel Monitor Operator | latest | 1.0.0 | 2026-10-29 |
 |  |  | stable-v0 | 0.2.1 | 2026-06-03 |
@@ -195,7 +196,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `dns-operator` | DNS Operator | stable *(default)* | 0.6.0 | 2026-03-20 |
 | `dx-delivery-operator` | DX Delivery Operator | alpha *(default)* | 0.17.3 | 2026-12-02 |
 | `dynatrace-operator` | Dynatrace Operator | alpha *(default)* | 1.11.1 | 2026-10-23 |
-| `ea-hub` | E20E-Hub | stable *(default)* | 1.6.33 | 2026-12-17 |
+| `ea-hub` | E20E-Hub | stable *(default)* | 1.6.39 | 2026-12-18 |
 | `eclipse-amlen-operator` | eclipse-amlen-operator | alpha *(default)* | 1.0.0 | 2026-03-20 |
 |  |  | stable | 1.1.3 | 2026-03-20 |
 | `eclipse-che` | Eclipse Che | stable *(default)* | 7.126.0 | 2026-12-17 |
@@ -222,9 +223,9 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `fqdn-egress-operator` | FQDN Egress Operator | stable *(default)* | 1.0.7 | 2026-10-05 |
 | `frappe-operator` | Frappe Operator | alpha *(default)* | 5.2.7 | 2026-10-05 |
 | `github-arc-operator` | github-arc-operator | alpha *(default)* | 1.1.0 | 2026-03-20 |
-| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.6.5 | 2026-12-15 |
-|  |  | unstable | 3.6.5 | 2026-12-15 |
-| `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.55.2 | 2026-12-03 |
+| `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.7.0 | 2026-12-18 |
+|  |  | unstable | 3.7.0 | 2026-12-18 |
+| `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.56.0 | 2026-12-18 |
 | `gitops-primer` | gitops-primer | alpha *(default)* | 0.0.11 | 2026-03-20 |
 | `gitwebhook-operator` | GitWebhook operator | alpha *(default)* | 0.1.2 | 2026-03-20 |
 | `global-load-balancer-operator` | Global Load Balancer Operator | alpha *(default)* | 1.4.2 | 2026-03-20 |
@@ -236,7 +237,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `headscale-operator` | Headscale Operator | alpha *(default)* | 0.1.1 | 2026-07-27 |
 | `hedvig-operator` | Hedvig Operator | stable *(default)* | 1.0.2 | 2026-03-20 |
 | `hermes-operator` | Hermes Operator | stable *(default)* | 0.2.0 | 2026-09-07 |
-| `hive-operator` | Hive for Red Hat OpenShift | alpha *(default)* | 1.2.5419-06eabad | 2026-12-03 |
+| `hive-operator` | Hive for Red Hat OpenShift | alpha *(default)* | 1.2.5495-42c35da | 2026-12-18 |
 |  |  | mce-2.0 | 2.5.3516-a2ed9b3 | 2026-03-20 |
 |  |  | ocm-2.3 | 2.3.3039-60b8a9a | 2026-03-20 |
 |  |  | ocm-2.4 | 2.4.3231-ba51985 | 2026-03-20 |
@@ -262,7 +263,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `istio-workspace-operator` | Istio Workspace | alpha *(default)* | 0.5.3 | 2026-03-20 |
 | `jaeger` | Community Jaeger Operator | stable *(default)* | 1.65.0 | 2026-03-20 |
 | `jhipster-online-operator` | JHipster Online Operator | alpha *(default)* | 1.1.2 | 2026-05-18 |
-| `jumpstarter-operator` | Jumpstarter Operator | alpha *(default)* | 0.10.0-rc.2 | 2026-12-17 |
+| `jumpstarter-operator` | Jumpstarter Operator | alpha *(default)* | 0.10.0-rc.4 | 2026-12-18 |
 | `jupyter-notebook-validator-operator` | Jupyter Notebook Validator Operator | stable *(default)* | 1.0.9 | 2026-09-29 |
 | `k8boss-operator` | K8Boss | alpha *(default)* | 0.1.0 | 2026-09-15 |
 | `k8gb` | k8gb | alpha *(default)* | 0.11.4 | 2026-03-20 |
@@ -282,6 +283,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 |  |  | alpha | 1.44.1 | 2026-03-20 |
 | `koku-metrics-operator` | Koku Metrics Operator | alpha | 4.6.0 | 2026-12-14 |
 |  |  | beta *(default)* | 4.6.0 | 2026-12-14 |
+| `koku-service-operator` | Koku Service Operator | beta *(default)* | 0.9.1 | 2026-12-18 |
 | `kollect` | Kollect | stable *(default)* | 0.18.0 | 2026-08-19 |
 | `konflux-operator` | Konflux | candidate-v0.0 | 0.0.15-rc.7 | 2026-07-29 |
 |  |  | candidate-v0.1 | 0.1.13-rc.0 | 2026-07-29 |
@@ -321,7 +323,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.0 | 2026-07-24 |
 | `lbconfig-operator` | External Load-Balancer Configuration Operator | beta *(default)* | 0.7.0 | 2026-10-27 |
 | `lib-bucket-provisioner` | lib-bucket-provisioner | alpha *(default)* | 2.0.0 | 2026-03-20 |
-| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 1.3.0 | 2026-11-11 |
+| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.0.0 | 2026-12-18 |
 | `limitador-operator` | Limitador | alpha | 0.5.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.11.0 | 2026-03-20 |
 | `logging-operator` | Logging Operator | beta *(default)* | 0.4.0 | 2026-03-20 |
@@ -336,7 +338,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `mercury-operator` | Mercury Operator | 1.0.x *(default)* | 1.0.1 | 2026-03-20 |
 | `microcks` | Microcks Operator | stable *(default)* | 1.10.0 | 2026-03-20 |
 | `mirror-operator` | The Silvermatic | alpha *(default)* | 0.1.9 | 2026-11-24 |
-| `mongodb-atlas-kubernetes` | MongoDB Atlas Operator | stable *(default)* | 2.19.0 | 2026-11-25 |
+| `mongodb-atlas-kubernetes` | MongoDB Atlas Operator | stable *(default)* | 2.20.0 | 2026-12-18 |
 | `mongodb-operator` | MongoDB Operator | alpha *(default)* | 0.3.0 | 2026-03-20 |
 | `move2kube-operator` | Konveyor Move2Kube | alpha | 0.3.10 | 2026-03-20 |
 |  |  | prerelease | 0.3.15-rc.0 | 2026-03-20 |
@@ -385,11 +387,11 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `opentelemetry-operator` | Community OpenTelemetry Operator | alpha *(default)* | 0.165.0 | 2026-12-03 |
 | `paperclip-operator` | Paperclip Operator | stable *(default)* | 0.19.1 | 2026-09-07 |
 | `patch-operator` | Patch Operator | alpha *(default)* | 0.1.11 | 2026-03-20 |
-| `patterns-operator` | Validated Patterns Operator | fast *(default)* | 0.0.85 | 2026-12-15 |
+| `patterns-operator` | Validated Patterns Operator | fast *(default)* | 0.0.86 | 2026-12-18 |
 | `pcc-operator` | Prisma Cloud Compute Operator | stable *(default)* | 0.2.0 | 2026-03-20 |
 | `pelorus-operator` | Pelorus Operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
 | `percona-postgresql-operator` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
-| `percona-server-mongodb-operator` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.23.1 | 2026-10-09 |
+| `percona-server-mongodb-operator` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.24.0 | 2026-12-18 |
 | `percona-server-mysql-operator` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-24 |
 | `percona-xtradb-cluster-operator` | Percona XtraDB Cluster Operator | stable *(default)* | 1.9.0 | 2026-03-20 |
 | `proactive-node-scaling-operator` | Proactive Node Scaling Operator | alpha *(default)* | 0.4.2 | 2026-03-20 |
@@ -397,7 +399,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `project-quay` | Project Quay | stable-3.6 | 3.6.2 | 2026-03-20 |
 |  |  | stable-3.7 | 3.7.11 | 2026-03-20 |
 |  |  | stable-3.8 | 3.8.13 | 2026-03-20 |
-|  |  | stable-3.9 | 3.9.28 | 2026-11-24 |
+|  |  | stable-3.9 | 3.9.29 | 2026-12-18 |
 |  |  | stable-3.10 | 3.10.28 | 2026-11-24 |
 |  |  | stable-3.11 | 3.11.13 | 2026-03-20 |
 |  |  | stable-3.12 | 3.12.25 | 2026-12-15 |
@@ -428,7 +430,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.4.12 | 2026-11-27 |
 | `sailoperator` | Sail Operator | 1.31-nightly | 1.31.0-nightly-2026-09-30 | 2026-09-30 |
 |  |  | candidates | 0.1.0 | 2026-07-23 |
-|  |  | stable *(default)* | 1.31.4 | 2026-12-03 |
+|  |  | stable *(default)* | 1.31.5 | 2026-12-18 |
 |  |  | stable-1.0 | 1.0.0 | 2026-07-23 |
 |  |  | stable-1.25 | 1.25.2 | 2026-07-23 |
 |  |  | stable-1.26 | 1.26.3 | 2026-07-23 |
@@ -436,7 +438,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-1.28 | 1.28.3 | 2026-07-23 |
 |  |  | stable-1.29 | 1.29.2 | 2026-07-23 |
 |  |  | stable-1.30 | 1.30.4 | 2026-09-04 |
-|  |  | stable-1.31 | 1.31.4 | 2026-12-03 |
+|  |  | stable-1.31 | 1.31.5 | 2026-12-18 |
 | `sap-commerce-operator` | SAP Commerce Operator | alpha *(default)* | 0.0.4 | 2026-03-20 |
 | `sap-data-intelligence-observer-operator` | SAP Data Intelligence 3 - Observer Operator | alpha | 0.0.3 | 2026-03-20 |
 |  |  | stable *(default)* | 1.0.12 | 2026-03-20 |
@@ -471,9 +473,9 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 | `sosreport-operator` | sosreport-operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `spark-helm-operator` | Spark Helm Operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `special-resource-operator` | Special Resource Operator | alpha *(default)* | 4.9.0 | 2026-03-20 |
-| `stackgres-community` | StackGres | candidate | 1.19.6 | 2026-11-30 |
-|  |  | fast | 1.19.6 | 2026-11-30 |
-|  |  | stable *(default)* | 1.19.6 | 2026-11-30 |
+| `stackgres-community` | StackGres | candidate | 1.19.8 | 2026-12-18 |
+|  |  | fast | 1.19.8 | 2026-12-18 |
+|  |  | stable *(default)* | 1.19.8 | 2026-12-18 |
 | `strimzi-kafka-operator` | Strimzi | stable | 0.51.0 | 2026-03-20 |
 |  |  | strimzi-0.23.x | 0.23.0 | 2026-03-20 |
 |  |  | strimzi-0.24.x | 0.24.0 | 2026-03-20 |
@@ -534,7 +536,7 @@ Generated on 2026-12-17 22:32:57 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v42.21.0 | 42.21.0 | 2026-03-20 |
 |  |  | v42.22.0 | 42.22.0 | 2026-03-20 |
 | `tagger` | Tagger | alpha *(default)* | 2.1.17 | 2026-03-20 |
-| `tempo-operator` | Community Tempo Operator | alpha *(default)* | 0.24.0 | 2026-12-01 |
+| `tempo-operator` | Community Tempo Operator | alpha *(default)* | 0.25.0 | 2026-12-18 |
 | `tf-controller` | Weave GitOps Terraform Controller | stable *(default)* | 0.9.0-rc.8 | 2026-03-20 |
 | `tidb-operator` | TiDB Operator | stable *(default)* | 1.3.1 | 2026-03-20 |
 | `tls-compliance-operator` | TLS Compliance Operator | stable *(default)* | 1.2.4 | 2026-12-15 |
