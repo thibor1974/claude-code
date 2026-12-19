@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-18 22:20:35 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-19 21:37:43 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 325
 - **Channels:** 543
@@ -91,7 +91,7 @@ Generated on 2026-12-18 22:20:35 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 4.7.0 | 2026-11-05 |
 | `agent-router-operator` | The Agent Router (Community) | alpha *(default)* | 0.1.1 | 2026-11-18 |
 | `ahv-to-ove-operator` | AHV to OVE Migration Operator | alpha *(default)* | 0.1.0 | 2026-07-16 |
-| `aibom-operator` | Project AIBOM | alpha *(default)* | 1.4.2 | 2026-12-08 |
+| `aibom-operator` | Project AIBOM | alpha *(default)* | 1.5.0 | 2026-12-19 |
 | `airflow-helm-operator` | Airflow Helm Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `alibaba-cloud-csi-operator` | Alibaba Cloud CSI Operator | stable *(default)* | 0.1.14 | 2026-07-16 |
 | `alvearie-imaging-ingestion` | Alvearie Imaging Ingestion Operator | alpha *(default)* | 0.0.3 | 2026-03-20 |
@@ -323,7 +323,7 @@ Generated on 2026-12-18 22:20:35 CET by `list_operators.py` from the Red Hat Eco
 | `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.0 | 2026-07-24 |
 | `lbconfig-operator` | External Load-Balancer Configuration Operator | beta *(default)* | 0.7.0 | 2026-10-27 |
 | `lib-bucket-provisioner` | lib-bucket-provisioner | alpha *(default)* | 2.0.0 | 2026-03-20 |
-| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.0.0 | 2026-12-18 |
+| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.4.0 | 2026-12-19 |
 | `limitador-operator` | Limitador | alpha | 0.5.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.11.0 | 2026-03-20 |
 | `logging-operator` | Logging Operator | beta *(default)* | 0.4.0 | 2026-03-20 |

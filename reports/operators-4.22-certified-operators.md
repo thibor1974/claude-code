@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-18 22:20:30 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-19 21:37:39 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 187
 - **Channels:** 441
@@ -174,10 +174,10 @@ Generated on 2026-12-18 22:20:30 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-1.14.0 | 1.14.0 | 2026-09-16 |
 |  |  | stable-1.14.1 | 1.14.1 | 2026-11-01 |
 |  |  | stable-v1.14 | 1.14.1 | 2026-11-01 |
-| `ibm-data-reporter-operator` | IBM Data Reporter Operator | beta | 2.25.0 | 2026-12-09 |
-|  |  | stable *(default)* | 2.25.0 | 2026-12-09 |
-| `ibm-metrics-operator` | IBM Metrics Operator | beta | 2.25.0 | 2026-12-09 |
-|  |  | stable *(default)* | 2.25.0 | 2026-12-09 |
+| `ibm-data-reporter-operator` | IBM Data Reporter Operator | beta | 2.25.1 | 2026-12-19 |
+|  |  | stable *(default)* | 2.25.1 | 2026-12-19 |
+| `ibm-metrics-operator` | IBM Metrics Operator | beta | 2.25.1 | 2026-12-19 |
+|  |  | stable *(default)* | 2.25.1 | 2026-12-19 |
 | `ibm-security-verify-access-operator` | IBM Verify Identity Access Operator | stable *(default)* | 26.5.0 | 2026-05-26 |
 | `ibm-storage-odf-operator` | IBM Storage ODF operator | stable-v1.9 *(default)* | 1.9.1 | 2026-10-06 |
 | `infinibox-operator-certified` | InfiniBox CSI Driver - Operator | alpha | 2.31.0 | 2026-11-13 |
