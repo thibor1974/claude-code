@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-19 21:37:38 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-20 21:48:49 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 153
 - **Channels:** 488
@@ -14,10 +14,10 @@ Generated on 2026-12-19 21:37:38 CET by `list_operators.py` from the Red Hat Eco
 | `3scale-operator` | Red Hat Integration - 3scale | threescale-2.13 | 0.10.5 | 2026-01-16 |
 |  |  | threescale-2.16 *(default)* | 0.13.4 | 2026-07-09 |
 |  |  | threescale-mas | 0.11.8-mas | 2026-01-16 |
-| `advanced-cluster-management` | Advanced Cluster Management for Kubernetes | release-2.16 | 2.16.7 | 2026-11-14 |
-|  |  | release-2.17 | 2.17.5 | 2026-12-02 |
-|  |  | release-5.0 *(default)* | 5.0.1 | 2026-12-01 |
-|  |  | stable-5.0 | 5.0.1 | 2026-12-01 |
+| `advanced-cluster-management` | Advanced Cluster Management for Kubernetes | release-2.16 | 2.16.8 | 2026-12-20 |
+|  |  | release-2.17 | 2.17.6 | 2026-12-20 |
+|  |  | release-5.0 *(default)* | 5.0.2 | 2026-12-20 |
+|  |  | stable-5.0 | 5.0.2 | 2026-12-20 |
 | `agent-sandbox-operator` | Red Hat build of Agent Sandbox | preview-0.9 | 0.9.0 | 2026-06-25 |
 |  |  | stable *(default)* | 1.0.0 | 2026-12-14 |
 | `amq-broker-rhel8` | Red Hat Integration - AMQ Broker for RHEL 8 (Multiarch) | 7.10.x | 7.10.7-opr-1 | 2026-01-15 |
@@ -80,7 +80,7 @@ Generated on 2026-12-19 21:37:38 CET by `list_operators.py` from the Red Hat Eco
 | `aws-efs-csi-driver-operator` | AWS EFS CSI Driver Operator | stable *(default)* | 4.22.0-202612092317 | 2026-12-14 |
 | `aws-load-balancer-operator` | AWS Load Balancer Operator | stable-v1 *(default)* | 1.3.5 | 2026-12-17 |
 |  |  | stable-v1.1 | 1.1.1 | 2026-05-11 |
-|  |  | stable-v1.2 | 1.2.2 | 2026-12-17 |
+|  |  | stable-v1.2 | 1.2.3 | 2026-12-20 |
 |  |  | stable-v1.3 | 1.3.5 | 2026-12-17 |
 | `bamoe-businessautomation-operator` | IBM Business Automation | 8.x-stable *(default)* | 8.0.9-3 | 2026-06-29 |
 | `bamoe-kogito-operator` | IBM BAMOE Kogito Operator | 8.x *(default)* | 8.0.5-3 | 2026-01-15 |
@@ -95,8 +95,8 @@ Generated on 2026-12-19 21:37:38 CET by `list_operators.py` from the Red Hat Eco
 | `cluster-logging` | Red Hat OpenShift Logging | stable-6.5 | 6.5.5 | 2026-12-09 |
 |  |  | stable-6.6 | 6.6.4 | 2026-12-18 |
 |  |  | stable-6.7 *(default)* | 6.7.2 | 2026-12-19 |
-| `cluster-observability-operator` | Cluster Observability Operator | fast | 1.5.6 | 2026-12-08 |
-|  |  | stable *(default)* | 1.5.6 | 2026-12-08 |
+| `cluster-observability-operator` | Cluster Observability Operator | fast | 1.5.7 | 2026-12-20 |
+|  |  | stable *(default)* | 1.5.7 | 2026-12-20 |
 | `clusterresourceoverride` | ClusterResourceOverride Operator | stable *(default)* | 4.22.0-202612090223 | 2026-12-14 |
 | `compliance-operator` | Compliance Operator | 4.7 | 0.1.32 | 2026-03-31 |
 |  |  | release-0.1 | 0.1.61 | 2026-03-31 |
@@ -306,8 +306,8 @@ Generated on 2026-12-19 21:37:38 CET by `list_operators.py` from the Red Hat Eco
 | `openstack-operator` | OpenStack | stable-v1.0 *(default)* | 1.24.0 | 2026-11-24 |
 | `opentelemetry-product` | Red Hat build of OpenTelemetry | stable *(default)* | 0.158.0-202612181007 | 2026-12-19 |
 | `pf-status-relay-operator` | pf-status-relay-operator | stable *(default)* | 4.22.0-202612092317 | 2026-12-14 |
-| `policy-controller-operator` | Policy Controller Operator | stable *(default)* | 1.1.3 | 2026-12-08 |
-|  |  | stable-v1.0 | 1.0.5 | 2026-12-15 |
+| `policy-controller-operator` | Policy Controller Operator | stable *(default)* | 1.1.4 | 2026-12-20 |
+|  |  | stable-v1.0 | 1.1.4 | 2026-12-20 |
 |  |  | stable-v1.1 | 1.1.3 | 2026-12-08 |
 | `ptp-operator` | PTP Operator | stable *(default)* | 4.22.0-202612081239 | 2026-12-14 |
 | `quay-bridge-operator` | Quay Bridge Operator | quay-v3.4 | 3.4.7 | 2026-02-24 |
@@ -342,10 +342,10 @@ Generated on 2026-12-19 21:37:38 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-5.0 *(default)* | 5.0.1 | 2026-12-19 |
 | `recipe` | Recipe | stable-4.21 | 4.21.18-rhodf | 2026-12-09 |
 |  |  | stable-4.22 *(default)* | 4.22.12-rhodf | 2026-12-09 |
-| `red-hat-hawtio-operator` | HawtIO Operator | latest | 2.0.1+0.1793013910.p | 2026-10-28 |
+| `red-hat-hawtio-operator` | HawtIO Operator | latest | 2.0.2 | 2026-12-20 |
 |  |  | stable-v1 | 1.3.1+0.1779241702.p | 2026-05-26 |
 |  |  | stable-v1.0 | 1.0.3 | 2026-01-16 |
-|  |  | v2 *(default)* | 2.0.1+0.1793013910.p | 2026-10-28 |
+|  |  | v2 *(default)* | 2.0.2 | 2026-12-20 |
 | `redhat-oadp-operator` | OADP Operator | stable *(default)* | 1.6.2 | 2026-10-28 |
 | `rh-service-binding-operator` | Service Binding Operator | beta | 0.9.1 | 2026-01-15 |
 |  |  | candidate | 0.11.0 | 2026-01-15 |

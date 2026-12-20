@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-19 21:37:39 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-20 21:48:50 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 187
 - **Channels:** 441
@@ -30,7 +30,7 @@ Generated on 2026-12-19 21:37:39 CET by `list_operators.py` from the Red Hat Eco
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.4 | 2026-12-15 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-11 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.4.0 | 2026-12-10 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.5.0 | 2026-12-20 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-02-23 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-02-23 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-02-23 |
