@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-20 21:48:54 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-22 00:51:15 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 325
-- **Channels:** 543
+- **Channels:** 545
 - **community-operators:** 325 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -103,7 +103,7 @@ Generated on 2026-12-20 21:48:54 CET by `list_operators.py` from the Red Hat Eco
 | `apicurio-api-controller` | Apicurio API Controller | 0.x *(default)* | 0.0.1 | 2026-03-20 |
 | `apicurio-registry` | Apicurio Registry Operator | 2.x *(default)* | 1.1.3-v2.6.4.final | 2026-03-20 |
 | `apicurio-registry-3` | Apicurio Registry 3 | 3.2.x | 3.2.6 | 2026-08-04 |
-|  |  | 3.3.x | 3.3.6 | 2026-11-28 |
+|  |  | 3.3.x | 3.3.7 | 2026-12-21 |
 |  |  | 3.4.x | 3.4.0 | 2026-12-17 |
 |  |  | 3.x *(default)* | 3.4.0 | 2026-12-17 |
 | `apicurito` | API Designer | 1.0.x | 1.0.3 | 2026-03-20 |
@@ -182,7 +182,7 @@ Generated on 2026-12-20 21:48:54 CET by `list_operators.py` from the Red Hat Eco
 |  |  | dapr-1.19 | 1.19.1 | 2026-11-24 |
 | `dash0-operator` | Dash0 Operator | stable-v0 *(default)* | 0.166.0 | 2026-12-17 |
 | `datadog-operator` | Datadog Operator | alpha | 0.8.4 | 2026-03-20 |
-|  |  | stable *(default)* | 1.32.0 | 2026-11-20 |
+|  |  | stable *(default)* | 1.33.0 | 2026-12-21 |
 | `datatrucker-operator` | DataTrucker.IO | alpha *(default)* | 2.0.0 | 2026-03-20 |
 | `dbaas-operator` | OpenShift Database Access Operator | stable *(default)* | 0.5.0 | 2026-03-20 |
 | `debezium-operator` | Debezium Operator | debezium-2.4.x | 2.4.2 | 2026-03-20 |
@@ -276,7 +276,7 @@ Generated on 2026-12-20 21:48:54 CET by `list_operators.py` from the Red Hat Eco
 | `kepler-operator` | Kepler | alpha *(default)* | 0.25.0 | 2026-11-08 |
 | `keycloak-operator` | Keycloak Operator | alpha | 19.0.3 | 2026-03-20 |
 |  |  | candidate | 20.0.0-alpha.7 | 2026-03-20 |
-|  |  | fast *(default)* | 26.8.3 | 2026-12-15 |
+|  |  | fast *(default)* | 26.8.4 | 2026-12-21 |
 | `keycloak-permissions-operator` | Keycloak Permissions Operator | alpha *(default)* | 1.4.1 | 2026-03-20 |
 | `klusterlet` | Klusterlet | stable *(default)* | 0.13.1 | 2026-03-20 |
 | `kogito-operator` | Kogito | 1.x *(default)* | 1.44.1 | 2026-03-20 |
@@ -287,7 +287,7 @@ Generated on 2026-12-20 21:48:54 CET by `list_operators.py` from the Red Hat Eco
 | `kollect` | Kollect | stable *(default)* | 0.18.0 | 2026-08-19 |
 | `konflux-operator` | Konflux | candidate-v0.0 | 0.0.15-rc.7 | 2026-07-29 |
 |  |  | candidate-v0.1 | 0.1.13-rc.0 | 2026-07-29 |
-|  |  | candidate-v0.2 | 0.2.3-rc.13 | 2026-12-14 |
+|  |  | candidate-v0.2 | 0.2.3-rc.15 | 2026-12-21 |
 |  |  | stable-v0.0 | 0.0.14 | 2026-07-29 |
 |  |  | stable-v0.1 | 0.1.13 | 2026-07-29 |
 |  |  | stable-v0.2 *(default)* | 0.2.2 | 2026-09-08 |
@@ -308,9 +308,11 @@ Generated on 2026-12-20 21:48:54 CET by `list_operators.py` from the Red Hat Eco
 |  |  | release-0.7 | 0.7.0-rc.1 | 2026-03-20 |
 | `korrel8r` | Korrel8r | stable *(default)* | 0.1.8 | 2026-03-20 |
 | `krkn-operator` | Krkn Operator | stable-ocp | 1.0.10 | 2026-09-26 |
-|  |  | stable-ocp-1.1 *(default)* | 1.1.1 | 2026-11-10 |
+|  |  | stable-ocp-1.1 | 1.1.1 | 2026-11-10 |
+|  |  | stable-ocp-1.2 *(default)* | 1.2.0 | 2026-12-21 |
 | `krkn-operator-acm` | Krkn Operator ACM | stable-acm *(default)* | 1.0.8 | 2026-09-28 |
 |  |  | stable-acm-1.1 | 1.1.0 | 2026-10-18 |
+|  |  | stable-acm-1.2 | 1.2.0 | 2026-12-21 |
 | `kuadrant-operator` | Kuadrant Operator | alpha | 0.3.1 | 2026-03-20 |
 |  |  | stable *(default)* | 0.11.1 | 2026-03-20 |
 | `kube-green` | kube-green | alpha *(default)* | 0.7.1 | 2026-08-26 |

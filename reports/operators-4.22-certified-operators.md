@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-20 21:48:50 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-22 00:51:12 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 187
 - **Channels:** 441
@@ -27,7 +27,7 @@ Generated on 2026-12-20 21:48:50 CET by `list_operators.py` from the Red Hat Eco
 | `apelocal-csi` | ApeLocal CSI Driver | stable *(default)* | 0.4.3 | 2026-02-27 |
 | `appdynamics-operator` | AppDynamics Operator for Kubernetes | alpha *(default)* | 24.7.0-861 | 2026-02-23 |
 | `appian-operator` | Appian operator | alpha *(default)* | 0.218.0 | 2026-10-26 |
-| `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.4 | 2026-12-15 |
+| `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.5 | 2026-12-21 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-11 |
 | `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.5.0 | 2026-12-20 |
@@ -91,7 +91,7 @@ Generated on 2026-12-20 21:48:50 CET by `list_operators.py` from the Red Hat Eco
 | `cte-k8s-operator` | Thales CipherTrust Transparent Encryption for Kubernetes (CTE-K8s) Operator | candidate | 2.0.33 | 2026-09-17 |
 |  |  | stable *(default)* | 2.0.33 | 2026-09-17 |
 | `datadog-operator-certified` | Datadog Operator | alpha | 1.0.4 | 2026-02-23 |
-|  |  | stable *(default)* | 1.32.0 | 2026-11-20 |
+|  |  | stable *(default)* | 1.33.0 | 2026-12-21 |
 | `dell-csm-operator-certified` | Dell Container Storage Modules | stable *(default)* | 1.14.0 | 2026-12-03 |
 | `digitalai-deploy-operator` | Digital.ai Deploy | beta | 26.3.2 | 2026-11-03 |
 |  |  | stable | 24.1.10 | 2026-02-23 |
@@ -277,7 +277,7 @@ Generated on 2026-12-20 21:48:50 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 0.1.28 | 2026-11-26 |
 | `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.3 | 2026-12-01 |
 | `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
-| `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.23.1 | 2026-10-08 |
+| `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.24.0 | 2026-12-21 |
 | `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-02 |
 | `pg4k-pgd` | EDB Postgres Distributed for Kubernetes (v2) | candidate | 2.0.0-rc1 | 2026-12-17 |
 |  |  | stable *(default)* | 1.2.3 | 2026-12-17 |
