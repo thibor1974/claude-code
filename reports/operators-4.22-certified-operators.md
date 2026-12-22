@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-22 00:51:12 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 187
 - **Channels:** 441
@@ -237,26 +237,26 @@ Generated on 2026-12-22 00:51:12 CET by `list_operators.py` from the Red Hat Eco
 |  |  | beta | 8.22.0-beta.1 | 2026-12-10 |
 |  |  | stable *(default)* | 8.22.0 | 2026-12-17 |
 | `merak-ai-agent` | Merak AI Agent Operator | alpha *(default)* | 0.3.0 | 2026-10-27 |
-| `microsoft-defender-for-containers-operator` | Microsoft Defender for Containers Operator | insiderfast *(default)* | 0.0.2 | 2026-11-19 |
+| `microsoft-defender-for-containers-operator` | Microsoft Defender for Containers Operator | insiderfast *(default)* | 0.0.3 | 2026-12-22 |
 | `minio-directpv` | DirectPV | stable *(default)* | 2026.4.9130438 | 2026-09-15 |
 | `minio-minkms-operator` | Minio AIStor Key management System (KMS) | stable *(default)* | 2026.11.13230251 | 2026-11-20 |
 | `minio-object-store-operator` | MinIO AIStor | stable *(default)* | 2026.11.13230251 | 2026-11-20 |
 | `mongodb-atlas-kubernetes` | MongoDB Atlas Operator | beta | 1.0.0 | 2026-02-23 |
 |  |  | stable *(default)* | 2.8.0 | 2026-02-23 |
 | `mongodb-kubernetes` | MongoDB Controllers for Kubernetes | stable *(default)* | 1.17.0 | 2026-12-05 |
-| `mto-dependencies-operator` | MTO Dependencies Operator | alpha *(default)* | 0.1.16 | 2026-10-13 |
+| `mto-dependencies-operator` | MTO Dependencies Operator | alpha *(default)* | 0.1.17 | 2026-12-22 |
 | `netai-demo-operator` | netai-demo-operator | alpha *(default)* | 0.0.2 | 2026-12-18 |
 | `netscaler-adm-agent-operator` | Netscaler Adm Agent Operator | alpha | 141.60.38 | 2026-02-23 |
 |  |  | stable *(default)* | 141.72.57 | 2026-06-10 |
 | `netscaler-operator` | NetScaler Operator | stable *(default)* | 3.7.5 | 2026-11-19 |
 |  |  | tech-preview | 3.0.1 | 2026-02-23 |
 | `neuvector-certified-operator` | NeuVector Operator | beta *(default)* | 1.6.0 | 2026-11-26 |
-| `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.99.0-1 | 2026-12-02 |
+| `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.99.2-1 | 2026-12-22 |
 | `nginx-gateway-fabric` | NGINX Gateway Fabric | stable *(default)* | 1.7.1 | 2026-11-23 |
 | `nginx-ingress-operator` | Nginx Ingress Operator | alpha *(default)* | 3.9.2 | 2026-12-09 |
 | `nim-operator-certified` | The NVIDIA NIM Operator for Kubernetes | stable *(default)* | 3.1.4 | 2026-12-15 |
 | `nspc-operator` | NEC Storage Plug-in for Containers | stable *(default)* | 1.18.3 | 2026-10-27 |
-| `nutanixcsioperator` | Nutanix CSI Operator | stable-3.x *(default)* | 3.9.0 | 2026-10-16 |
+| `nutanixcsioperator` | Nutanix CSI Operator | stable-3.x *(default)* | 3.10.0 | 2026-12-22 |
 | `nvidia-maintenance-operator` | NVIDIA Maintenance Operator | stable *(default)* | 26.10.1 | 2026-12-13 |
 |  |  | v26.4 | 26.4.0 | 2026-06-15 |
 |  |  | v26.7 | 26.7.1 | 2026-11-18 |
@@ -275,7 +275,7 @@ Generated on 2026-12-22 00:51:12 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v1.6 *(default)* | 1.6.3 | 2026-10-07 |
 | `operator-aims-mobile` | AIMS Mobile Operator | alpha | 0.0.27 | 2026-08-21 |
 |  |  | stable *(default)* | 0.1.28 | 2026-11-26 |
-| `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.3 | 2026-12-01 |
+| `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.4 | 2026-12-22 |
 | `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
 | `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.24.0 | 2026-12-21 |
 | `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-02 |
@@ -411,7 +411,7 @@ Generated on 2026-12-22 00:51:12 CET by `list_operators.py` from the Red Hat Eco
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
-|  |  | candidate-v3 *(default)* | 3.2.1-rc.1 | 2026-12-11 |
+|  |  | candidate-v3 *(default)* | 3.2.1-rc.2 | 2026-12-22 |
 |  |  | candidate-v3.1 | 3.1.2-rc1 | 2026-12-04 |
 |  |  | fast-v3 | 3.2.0 | 2026-12-15 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
@@ -425,7 +425,7 @@ Generated on 2026-12-22 00:51:12 CET by `list_operators.py` from the Red Hat Eco
 |  |  | release-1.8 | 1.8.3 | 2026-07-06 |
 |  |  | release-1.9 | 1.9.1 | 2026-08-12 |
 |  |  | release-1.10 | 1.10.2 | 2026-10-20 |
-|  |  | release-1.11 *(default)* | 1.11.1 | 2026-11-23 |
+|  |  | release-1.11 *(default)* | 1.11.2 | 2026-12-22 |
 | `tenanttab-operator` | Denegra TenantTab | alpha *(default)* | 1.0.0 | 2026-11-24 |
 |  |  | stable | 1.0.0 | 2026-11-24 |
 | `tensormesh-platform` | Tensormesh Platform | stable *(default)* | 1.1.0 | 2026-12-15 |

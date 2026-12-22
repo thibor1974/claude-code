@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-22 00:51:15 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 325
-- **Channels:** 545
-- **community-operators:** 325 operators
+- **Operators:** 326
+- **Channels:** 546
+- **community-operators:** 326 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -129,6 +129,7 @@ Generated on 2026-12-22 00:51:15 CET by `list_operators.py` from the Red Hat Eco
 | `attune` | Attune | stable *(default)* | 0.1.42 | 2026-12-17 |
 | `authorino-operator` | Authorino Operator | alpha | 0.8.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.16.0 | 2026-03-20 |
+| `automotive-dev-operator` | CentOS Automotive Suite | alpha *(default)* | 0.3.0 | 2026-12-22 |
 | `automotive-infra` | Automotive-CI | alpha *(default)* | 0.0.10 | 2026-03-20 |
 | `aws-efs-operator` | AWS EFS Operator | stable *(default)* | 0.0.8 | 2026-03-20 |
 | `aws-neuron-operator` | Aws Neuron Operator | Fast *(default)* | 1.3.1 | 2026-11-20 |
@@ -322,7 +323,7 @@ Generated on 2026-12-22 00:51:15 CET by `list_operators.py` from the Red Hat Eco
 | `kubernaut-operator` | Kubernaut Operator | candidate-v1 *(default)* | 1.5.0 | 2026-06-11 |
 | `kubernetes-imagepuller-operator` | Kubernetes Image Puller Operator | stable *(default)* | 1.1.2 | 2026-07-20 |
 | `l5-operator` | L5 Operator | alpha *(default)* | 0.0.3 | 2026-03-20 |
-| `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.0 | 2026-07-24 |
+| `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.1 | 2026-12-22 |
 | `lbconfig-operator` | External Load-Balancer Configuration Operator | beta *(default)* | 0.7.0 | 2026-10-27 |
 | `lib-bucket-provisioner` | lib-bucket-provisioner | alpha *(default)* | 2.0.0 | 2026-03-20 |
 | `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.5.0 | 2026-12-20 |
@@ -335,8 +336,8 @@ Generated on 2026-12-22 00:51:15 CET by `list_operators.py` from the Red Hat Eco
 | `machine-deletion-remediation` | Machine Deletion Remediation Operator - Community Edition | candidate | 0.1.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.7.1 | 2026-12-07 |
 | `mariadb-operator` | MariaDB Operator | alpha *(default)* | 26.10.2 | 2026-10-28 |
-| `marin3r` | MARIN3R | alpha | 0.13.6 | 2026-12-15 |
-|  |  | stable *(default)* | 0.13.6 | 2026-12-15 |
+| `marin3r` | MARIN3R | alpha | 0.14.1 | 2026-12-22 |
+|  |  | stable *(default)* | 0.14.1 | 2026-12-22 |
 | `mercury-operator` | Mercury Operator | 1.0.x *(default)* | 1.0.1 | 2026-03-20 |
 | `microcks` | Microcks Operator | stable *(default)* | 1.10.0 | 2026-03-20 |
 | `mirror-operator` | The Silvermatic | alpha *(default)* | 0.1.9 | 2026-11-24 |
@@ -443,7 +444,7 @@ Generated on 2026-12-22 00:51:15 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-1.31 | 1.31.5 | 2026-12-18 |
 | `sap-commerce-operator` | SAP Commerce Operator | alpha *(default)* | 0.0.4 | 2026-03-20 |
 | `sap-data-intelligence-observer-operator` | SAP Data Intelligence 3 - Observer Operator | alpha | 0.0.3 | 2026-03-20 |
-|  |  | stable *(default)* | 1.0.12 | 2026-03-20 |
+|  |  | stable *(default)* | 1.0.13 | 2026-12-22 |
 | `sap-hana-express-operator` | SAP Hana Express Operator | stable *(default)* | 1.0.2 | 2026-03-20 |
 | `seldon-operator` | Seldon Operator | stable *(default)* | 1.14.1 | 2026-03-20 |
 | `service-binding-operator` | Service Binding Operator | beta | 0.10.0 | 2026-03-20 |
