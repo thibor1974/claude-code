@@ -1,18 +1,18 @@
 # OpenShift 5.0 releases (amd64)
 
-Generated on 2026-12-18 22:42:38 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
+Generated on 2026-12-22 01:11:49 CET by `list_versions.py` from the OpenShift update graph (Cincinnati).
 
 - **Releases:** 24
 - **Latest in candidate-5.0:** 5.0.7 (released 2026-12-17*)
 - **Latest in fast-5.0:** 5.0.6 (released 2026-12-16)
-- **Latest in stable-5.0:** 5.0.4 (released 2026-12-08)
+- **Latest in stable-5.0:** 5.0.5 (released 2026-12-14)
 - **Latest in eus-5.0:** (none)
 
 | Version | Released | candidate | fast | stable | eus | Errata |
 |---|---|---|---|---|---|---|
 | 5.0.7 | 2026-12-17* | ✓ |  |  |  | [RHSA-2026:117782](https://access.redhat.com/errata/RHSA-2026:117782) |
 | 5.0.6 | 2026-12-16 | ✓ | ✓ |  |  | [RHBA-2026:115076](https://access.redhat.com/errata/RHBA-2026:115076) |
-| 5.0.5 | 2026-12-14 | ✓ | ✓ |  |  | [RHSA-2026:113676](https://access.redhat.com/errata/RHSA-2026:113676) |
+| 5.0.5 | 2026-12-14 | ✓ | ✓ | ✓ |  | [RHSA-2026:113676](https://access.redhat.com/errata/RHSA-2026:113676) |
 | 5.0.4 | 2026-12-08 | ✓ | ✓ | ✓ |  | [RHSA-2026:108005](https://access.redhat.com/errata/RHSA-2026:108005) |
 | 5.0.3 | 2026-11-30 | ✓ | ✓ | ✓ |  | [RHSA-2026:102899](https://access.redhat.com/errata/RHSA-2026:102899) |
 | 5.0.2 | 2026-11-12* | ✓ |  |  |  | [RHSA-2026:99530](https://access.redhat.com/errata/RHSA-2026:99530) |
