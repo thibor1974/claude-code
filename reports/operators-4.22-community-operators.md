@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-23 23:19:26 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 326
-- **Channels:** 546
+- **Channels:** 547
 - **community-operators:** 326 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -34,7 +34,7 @@ Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Eco
 | `ack-dms-controller` | AWS Controllers for Kubernetes - Amazon Database Migration Service | alpha *(default)* | 0.6.0 | 2026-12-16 |
 | `ack-documentdb-controller` | AWS Controllers for Kubernetes - Amazon DocumentDB | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-dsql-controller` | AWS Controllers for Kubernetes - Amazon Aurora DSQL | alpha *(default)* | 1.6.0 | 2026-12-11 |
-| `ack-dynamodb-controller` | AWS Controllers for Kubernetes - Amazon DynamoDB | alpha *(default)* | 1.17.0 | 2026-12-11 |
+| `ack-dynamodb-controller` | AWS Controllers for Kubernetes - Amazon DynamoDB | alpha *(default)* | 1.17.1 | 2026-12-22 |
 | `ack-ec2-controller` | AWS Controllers for Kubernetes - Amazon EC2 | alpha *(default)* | 1.27.3 | 2026-12-17 |
 | `ack-ecr-controller` | AWS Controllers for Kubernetes - Amazon ECR | alpha *(default)* | 1.13.0 | 2026-12-11 |
 | `ack-ecrpublic-controller` | AWS Controllers for Kubernetes - Amazon ECR PUBLIC | alpha *(default)* | 1.9.0 | 2026-12-16 |
@@ -47,7 +47,7 @@ Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Eco
 | `ack-emrcontainers-controller` | AWS Controllers for Kubernetes - Amazon EMR on EKS | alpha *(default)* | 1.11.0 | 2026-12-11 |
 | `ack-emrserverless-controller` | AWS Controllers for Kubernetes - Amazon EMR Serverless | alpha *(default)* | 1.6.0 | 2026-12-11 |
 | `ack-eventbridge-controller` | AWS Controllers for Kubernetes - Amazon EventBridge | alpha *(default)* | 1.11.0 | 2026-12-11 |
-| `ack-firehose-controller` | AWS Controllers for Kubernetes - Amazon Firehose | alpha *(default)* | 0.8.1 | 2026-11-05 |
+| `ack-firehose-controller` | AWS Controllers for Kubernetes - Amazon Firehose | alpha *(default)* | 0.11.0 | 2026-12-22 |
 | `ack-fsx-controller` | AWS Controllers for Kubernetes - Amazon FSx | alpha *(default)* | 0.6.0 | 2026-12-11 |
 | `ack-glue-controller` | AWS Controllers for Kubernetes - Amazon Glue | alpha *(default)* | 1.7.0 | 2026-12-11 |
 | `ack-iam-controller` | AWS Controllers for Kubernetes - Amazon IAM | alpha *(default)* | 1.13.1 | 2026-12-10 |
@@ -288,7 +288,7 @@ Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Eco
 | `kollect` | Kollect | stable *(default)* | 0.18.0 | 2026-08-19 |
 | `konflux-operator` | Konflux | candidate-v0.0 | 0.0.15-rc.7 | 2026-07-29 |
 |  |  | candidate-v0.1 | 0.1.13-rc.0 | 2026-07-29 |
-|  |  | candidate-v0.2 | 0.2.3-rc.15 | 2026-12-21 |
+|  |  | candidate-v0.2 | 0.2.3-rc.16 | 2026-12-23 |
 |  |  | stable-v0.0 | 0.0.14 | 2026-07-29 |
 |  |  | stable-v0.1 | 0.1.13 | 2026-07-29 |
 |  |  | stable-v0.2 *(default)* | 0.2.2 | 2026-09-08 |
@@ -393,7 +393,7 @@ Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Eco
 | `patterns-operator` | Validated Patterns Operator | fast *(default)* | 0.0.86 | 2026-12-18 |
 | `pcc-operator` | Prisma Cloud Compute Operator | stable *(default)* | 0.2.0 | 2026-03-20 |
 | `pelorus-operator` | Pelorus Operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
-| `percona-postgresql-operator` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
+| `percona-postgresql-operator` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.2 | 2026-12-23 |
 | `percona-server-mongodb-operator` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.24.0 | 2026-12-18 |
 | `percona-server-mysql-operator` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-24 |
 | `percona-xtradb-cluster-operator` | Percona XtraDB Cluster Operator | stable *(default)* | 1.9.0 | 2026-03-20 |
@@ -402,16 +402,17 @@ Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Eco
 | `project-quay` | Project Quay | stable-3.6 | 3.6.2 | 2026-03-20 |
 |  |  | stable-3.7 | 3.7.11 | 2026-03-20 |
 |  |  | stable-3.8 | 3.8.13 | 2026-03-20 |
-|  |  | stable-3.9 | 3.9.29 | 2026-12-18 |
-|  |  | stable-3.10 | 3.10.28 | 2026-11-24 |
+|  |  | stable-3.9 | 3.9.30 | 2026-12-22 |
+|  |  | stable-3.10 | 3.10.29 | 2026-12-23 |
 |  |  | stable-3.11 | 3.11.13 | 2026-03-20 |
 |  |  | stable-3.12 | 3.12.25 | 2026-12-15 |
 |  |  | stable-3.13 | 3.13.11 | 2026-03-20 |
 |  |  | stable-3.14 | 3.14.11 | 2026-12-10 |
 |  |  | stable-3.15 | 3.15.8 | 2026-09-04 |
-|  |  | stable-3.16 | 3.16.8 | 2026-12-07 |
+|  |  | stable-3.16 | 3.16.9 | 2026-12-22 |
 |  |  | stable-3.17 *(default)* | 3.17.7 | 2026-11-19 |
 |  |  | stable-3.18 | 3.18.3 | 2026-11-24 |
+|  |  | stable-5.0 | 5.0.1 | 2026-12-23 |
 | `prometheus` | Prometheus Operator | beta *(default)* | 0.56.3 | 2026-03-20 |
 | `prometheus-exporter-operator` | Prometheus Exporter Operator | alpha *(default)* | 0.7.0 | 2026-03-20 |
 | `pubsubplus-eventbroker-operator` | Solace PubSub+ Event Broker Operator | stable *(default)* | 1.4.2 | 2026-08-19 |
@@ -444,7 +445,7 @@ Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-1.31 | 1.31.5 | 2026-12-18 |
 | `sap-commerce-operator` | SAP Commerce Operator | alpha *(default)* | 0.0.4 | 2026-03-20 |
 | `sap-data-intelligence-observer-operator` | SAP Data Intelligence 3 - Observer Operator | alpha | 0.0.3 | 2026-03-20 |
-|  |  | stable *(default)* | 1.0.13 | 2026-12-22 |
+|  |  | stable *(default)* | 1.0.14 | 2026-12-22 |
 | `sap-hana-express-operator` | SAP Hana Express Operator | stable *(default)* | 1.0.2 | 2026-03-20 |
 | `seldon-operator` | Seldon Operator | stable *(default)* | 1.14.1 | 2026-03-20 |
 | `service-binding-operator` | Service Binding Operator | beta | 0.10.0 | 2026-03-20 |
@@ -543,7 +544,7 @@ Generated on 2026-12-22 23:32:47 CET by `list_operators.py` from the Red Hat Eco
 | `tf-controller` | Weave GitOps Terraform Controller | stable *(default)* | 0.9.0-rc.8 | 2026-03-20 |
 | `tidb-operator` | TiDB Operator | stable *(default)* | 1.3.1 | 2026-03-20 |
 | `tls-compliance-operator` | TLS Compliance Operator | stable *(default)* | 1.2.4 | 2026-12-15 |
-| `trident-operator` | NetApp Trident | stable *(default)* | 26.2.1 | 2026-07-10 |
+| `trident-operator` | NetApp Trident | stable *(default)* | 26.10.2 | 2026-12-23 |
 | `trustify-operator` | Trustify Operator | alpha *(default)* | 0.1.0-alpha.9 | 2026-03-20 |
 | `ucs-ci-solutions-operator` | UCS-CI-Solutions-Operator | alpha *(default)* | 0.0.1 | 2026-03-20 |
 | `universal-crossplane` | Upbound Universal Crossplane (UXP) | stable *(default)* | 1.5.1-up.1 | 2026-03-20 |

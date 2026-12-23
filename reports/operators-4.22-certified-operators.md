@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-23 23:19:24 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 187
 - **Channels:** 441
@@ -122,7 +122,7 @@ Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Eco
 | `exascaler-csi-driver-operator` | EXAScaler CSI File Driver | alpha *(default)* | 2.10.0 | 2026-09-19 |
 | `f5-ai-security-operator` | F5 Ai Security Operator | alpha | 0.4.3 | 2026-09-04 |
 |  |  | release-testing | 0.0.3 | 2026-09-04 |
-|  |  | stable *(default)* | 0.20.0 | 2026-12-10 |
+|  |  | stable *(default)* | 0.21.0 | 2026-12-23 |
 | `f5-bigip-ctlr-operator` | F5 Container Ingress Services | alpha | 1.24.0 | 2026-11-20 |
 |  |  | beta | 1.24.0 | 2026-11-20 |
 |  |  | stable *(default)* | 1.24.0 | 2026-11-20 |
@@ -168,7 +168,7 @@ Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Eco
 | `hspc-operator` | Hitachi Storage Plug-in for Containers | stable *(default)* | 1.19.1 | 2026-12-15 |
 | `hulft` | HULFT10 for Container Platform | stable *(default)* | 10.6.1-A | 2026-11-05 |
 | `human-voice-speaker-verification` | Human_Voice_Speaker_Verification | beta *(default)* | 0.1.4 | 2026-10-20 |
-| `ibm-app-mod-accelerator` | IBM Application Modernization Accelerator (AMA) | v5.1 *(default)* | 5.1.1 | 2026-11-09 |
+| `ibm-app-mod-accelerator` | IBM Application Modernization Accelerator (AMA) | v5.1 *(default)* | 5.1.4 | 2026-12-23 |
 | `ibm-application-gateway-operator` | IBM Application Gateway Operator | stable *(default)* | 26.7.1 | 2026-07-30 |
 | `ibm-block-csi-operator` | IBM block storage CSI driver operator | stable *(default)* | 1.14.1 | 2026-11-01 |
 |  |  | stable-1.14.0 | 1.14.0 | 2026-09-16 |
@@ -207,7 +207,7 @@ Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Eco
 | `intel-device-plugins-operator` | Intel Device Plugins Operator | alpha | 0.32.2 | 2026-02-23 |
 |  |  | stable *(default)* | 0.37.1 | 2026-10-14 |
 | `intel-tdx-dcap-operator` | Intel TDX DCAP Operator | alpha | 0.1.0 | 2026-06-16 |
-|  |  | stable *(default)* | 0.27.0 | 2026-11-10 |
+|  |  | stable *(default)* | 0.28.0 | 2026-12-23 |
 | `iomete-operator` | IOMETE Operator | stable *(default)* | 1.1.0 | 2026-12-11 |
 | `ipm-controller` | Intel® Infrastructure Power Manager | stable *(default)* | 26.11.0 | 2026-11-26 |
 | `k10-kasten-operator-rhmp` | Veeam Kasten | stable *(default)* | 9.0.13 | 2026-12-17 |
@@ -276,7 +276,7 @@ Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Eco
 | `operator-aims-mobile` | AIMS Mobile Operator | alpha | 0.0.27 | 2026-08-21 |
 |  |  | stable *(default)* | 0.1.28 | 2026-11-26 |
 | `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.4 | 2026-12-22 |
-| `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.1 | 2026-12-07 |
+| `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.2 | 2026-12-23 |
 | `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.24.0 | 2026-12-21 |
 | `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-02 |
 | `pg4k-pgd` | EDB Postgres Distributed for Kubernetes (v2) | candidate | 2.0.0-rc1 | 2026-12-17 |
@@ -288,9 +288,9 @@ Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Eco
 | `prometurbo-certified` | Prometurbo Operator | beta | 8.22.0-beta.1 | 2026-12-10 |
 |  |  | stable *(default)* | 8.22.0 | 2026-12-18 |
 | `pubsubplus-eventbroker-operator` | Solace PubSub+ Event Broker Operator | stable *(default)* | 1.4.2 | 2026-08-12 |
-| `rbln-npu-operator` | RBLN operator | candidate | 0.6.0 | 2026-10-16 |
-|  |  | fast | 0.6.0 | 2026-10-16 |
-|  |  | stable *(default)* | 0.6.0 | 2026-10-16 |
+| `rbln-npu-operator` | RBLN operator | candidate | 0.7.0 | 2026-12-23 |
+|  |  | fast | 0.7.0 | 2026-12-23 |
+|  |  | stable *(default)* | 0.7.0 | 2026-12-23 |
 | `redis-enterprise-operator-cert` | Redis Enterprise Operator | 8.2.0 | 8.2.0-19.1 | 2026-10-20 |
 |  |  | 8.2.0-12.0 | 8.2.0-12.0 | 2026-07-21 |
 |  |  | 8.2.0-15.1 | 8.2.0-15.1 | 2026-09-10 |
@@ -307,8 +307,8 @@ Generated on 2026-12-22 23:32:44 CET by `list_operators.py` from the Red Hat Eco
 |  |  | v1.4 | 1.4.4 | 2026-02-23 |
 |  |  | v1.5 | 1.5.2 | 2026-02-23 |
 |  |  | v1.6 *(default)* | 1.6.3 | 2026-10-06 |
-| `runtime-fabric-operator` | Runtime Fabric Operator | alpha | 3.0.44701 | 2026-12-18 |
-|  |  | stable *(default)* | 3.0.44701 | 2026-12-18 |
+| `runtime-fabric-operator` | Runtime Fabric Operator | alpha | 3.0.44901 | 2026-12-23 |
+|  |  | stable *(default)* | 3.0.44901 | 2026-12-23 |
 | `seawise-backup-operator` | Seawise Backup Dashboard | alpha *(default)* | 0.1.3 | 2026-12-11 |
 | `simplyblock-operator` | Simplyblock Operator | alpha *(default)* | 26.4.0-beta7 | 2026-12-08 |
 | `sn-operator` | StreamNative Operator | alpha *(default)* | 0.21.21 | 2026-11-27 |

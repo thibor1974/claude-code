@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-22 23:32:43 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 153
-- **Channels:** 488
+- **Channels:** 489
 - **redhat-operators:** 153 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -24,7 +24,7 @@ Generated on 2026-12-22 23:32:43 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 7.11.x | 7.11.8-opr-1 | 2026-01-15 |
 |  |  | 7.12.x *(default)* | 7.12.7-opr-1+0.1780501200.p | 2026-06-04 |
 | `amq-broker-rhel9` | Red Hat Integration - AMQ Broker for RHEL 9 (Multiarch) | 7.13.x | 7.13.7-opr-1 | 2026-12-07 |
-|  |  | 7.14.x *(default)* | 7.14.2-opr-2 | 2026-12-22 |
+|  |  | 7.14.x *(default)* | 7.14.2-opr-3 | 2026-12-23 |
 | `amq-streams` | Red Hat Integration - AMQ Streams | amq-streams-2.2.x | 2.2.2-2 | 2026-01-15 |
 |  |  | amq-streams-2.3.x | 2.3.0-4 | 2026-01-15 |
 |  |  | amq-streams-2.4.x | 2.4.0-3 | 2026-01-15 |
@@ -191,7 +191,7 @@ Generated on 2026-12-22 23:32:43 CET by `list_operators.py` from the Red Hat Eco
 | `limitador-operator` | Limitador Operator | stable *(default)* | 1.4.5 | 2026-12-16 |
 | `local-storage-operator` | Local Storage | stable *(default)* | 4.22.0-202612081239 | 2026-12-14 |
 | `logic-operator` | OpenShift Serverless Logic Operator | stable *(default)* | 1.39.3 | 2026-12-08 |
-|  |  | stable-1.37 | 1.37.7 | 2026-12-11 |
+|  |  | stable-1.37 | 1.37.8 | 2026-12-23 |
 |  |  | stable-1.38 | 1.38.5 | 2026-12-11 |
 | `logic-operator-rhel8` | OpenShift Serverless Logic Operator (Alpha) | alpha *(default)* | 1.36.1 | 2026-01-22 |
 | `loki-operator` | Loki Operator | stable-6.5 | 6.5.5 | 2026-12-09 |
@@ -231,8 +231,8 @@ Generated on 2026-12-22 23:32:43 CET by `list_operators.py` from the Red Hat Eco
 | `node-healthcheck-operator` | Node Health Check Operator | stable *(default)* | 0.12.2 | 2026-12-14 |
 | `node-maintenance-operator` | Node Maintenance Operator | stable *(default)* | 5.7.2 | 2026-12-14 |
 | `node-observability-operator` | Node Observability Operator | alpha *(default)* | 0.2.0 | 2026-01-15 |
-| `numaresources-operator` | NUMA Resources Operator | 4.22 *(default)* | 4.22.3 | 2026-11-05 |
-|  |  | stable | 4.22.3 | 2026-11-05 |
+| `numaresources-operator` | NUMA Resources Operator | 4.22 *(default)* | 4.22.4 | 2026-12-23 |
+|  |  | stable | 4.22.4 | 2026-12-23 |
 | `o-cloud-manager` | o-cloud manager | 4.22.0 | 4.22.0 | 2026-08-04 |
 |  |  | 4.22.1 | 4.22.1 | 2026-08-04 |
 |  |  | 4.22.2 | 4.22.2 | 2026-09-24 |
@@ -265,7 +265,8 @@ Generated on 2026-12-22 23:32:43 CET by `list_operators.py` from the Red Hat Eco
 |  |  | alpha *(default)* | 4.22.0 | 2026-07-08 |
 | `openshift-builds-operator` | Builds for Red Hat OpenShift Operator | builds-1.8 | 1.8.4 | 2026-12-18 |
 |  |  | builds-1.9 | 1.9.4 | 2026-12-18 |
-|  |  | latest *(default)* | 1.9.4 | 2026-12-18 |
+|  |  | builds-1.10 | 1.10.0 | 2026-12-23 |
+|  |  | latest *(default)* | 1.10.0 | 2026-12-23 |
 | `openshift-cert-manager-operator` | cert-manager Operator for Red Hat OpenShift | stable-v1 *(default)* | 1.21.1 | 2026-12-22 |
 |  |  | stable-v1.19 | 1.19.3 | 2026-12-22 |
 |  |  | stable-v1.20 | 1.20.2 | 2026-12-22 |
@@ -303,7 +304,7 @@ Generated on 2026-12-22 23:32:43 CET by `list_operators.py` from the Red Hat Eco
 |  |  | pipelines-1.25 | 1.25.0 | 2026-12-17 |
 | `openshift-secondary-scheduler-operator` | Secondary Scheduler Operator for Red Hat OpenShift | stable *(default)* | 1.6.1 | 2026-11-04 |
 | `openshift-zero-trust-workload-identity-manager` | Zero Trust Workload Identity Manager | stable-v1 *(default)* | 1.2.0 | 2026-12-17 |
-| `openstack-operator` | OpenStack | stable-v1.0 *(default)* | 1.24.0 | 2026-11-24 |
+| `openstack-operator` | OpenStack | stable-v1.0 *(default)* | 1.24.1 | 2026-12-23 |
 | `opentelemetry-product` | Red Hat build of OpenTelemetry | stable *(default)* | 0.158.0-202612181007 | 2026-12-19 |
 | `pf-status-relay-operator` | pf-status-relay-operator | stable *(default)* | 4.22.0-202612092317 | 2026-12-14 |
 | `policy-controller-operator` | Policy Controller Operator | stable *(default)* | 1.1.4 | 2026-12-20 |
@@ -485,7 +486,7 @@ Generated on 2026-12-22 23:32:43 CET by `list_operators.py` from the Red Hat Eco
 | `storage-based-remediation` | Storage-Based Remediation Operator | stable *(default)* | 0.3.2 | 2026-12-14 |
 | `submariner` | Submariner | stable-0.24 | 0.24.3 | 2026-12-14 |
 |  |  | stable-0.25 *(default)* | 0.25.0 | 2026-11-04 |
-| `support-log-gather-operator` | support log gather | tech-preview *(default)* | 4.22.0-202612092317 | 2026-12-14 |
+| `support-log-gather-operator` | support log gather | tech-preview *(default)* | 4.22.0-202612220643 | 2026-12-23 |
 | `tang-operator` | NBDE Tang Server | alpha *(default)* | 1.0.0 | 2026-01-15 |
 |  |  | stable | 1.0.3 | 2026-01-16 |
 | `tempo-product` | Tempo Operator | stable *(default)* | 0.22.0-7 | 2026-12-17 |
