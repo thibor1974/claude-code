@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-23 23:19:24 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-24 23:14:42 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 187
-- **Channels:** 441
+- **Channels:** 442
 - **certified-operators:** 187 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -79,8 +79,8 @@ Generated on 2026-12-23 23:19:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 2.9.1 | 2.9.1-1 | 2026-12-14 |
 |  |  | 2.9.2 | 2.9.2-4 | 2026-12-14 |
 |  |  | 2.9.3 | 2.9.3-5 | 2026-12-14 |
-|  |  | 2.9.4 | 2.9.4-2 | 2026-12-14 |
-|  |  | stable *(default)* | 2.9.4-2 | 2026-12-14 |
+|  |  | 2.9.4 | 2.9.4-3 | 2026-12-24 |
+|  |  | stable *(default)* | 2.9.4-3 | 2026-12-24 |
 | `cp-fko` | Confluent Distribution of the Apache Flink® Kubernetes Operator | alpha | 0.0.1 | 2026-02-23 |
 |  |  | stable | 1.16.1-cp3 | 2026-12-16 |
 |  |  | stable-v1.13 | 1.13.0-cp8 | 2026-12-16 |
@@ -136,7 +136,7 @@ Generated on 2026-12-23 23:19:24 CET by `list_operators.py` from the Red Hat Eco
 | `function-mesh` | Function Mesh Operator | alpha *(default)* | 0.7.0 | 2026-02-23 |
 | `gitlab-operator-kubernetes` | GitLab | stable *(default)* | 3.7.0 | 2026-12-17 |
 |  |  | unstable | 3.7.0 | 2026-12-17 |
-| `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.54.1 | 2026-10-23 |
+| `gitlab-runner-operator` | GitLab Runner | stable *(default)* | 1.54.2 | 2026-12-24 |
 | `google-cloud-cluster-services-for-openshift-telemetry` | Cluster Services for OpenShift Telemetry | alpha | 0.0.6 | 2026-07-14 |
 |  |  | stable *(default)* | 0.0.9 | 2026-12-15 |
 | `gpu-operator-certified` | NVIDIA GPU Operator | stable | 26.7.3 | 2026-11-19 |
@@ -217,7 +217,8 @@ Generated on 2026-12-23 23:19:24 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 5.1.x | 5.1.2 | 2026-07-27 |
 |  |  | 5.2.x | 5.2.0 | 2026-07-27 |
 |  |  | 5.3.x | 5.3.1 | 2026-07-27 |
-|  |  | 5.4.x *(default)* | 5.4.2 | 2026-12-02 |
+|  |  | 5.4.x | 5.4.2 | 2026-12-02 |
+|  |  | 5.5.x *(default)* | 5.5.0 | 2026-12-24 |
 | `kalybr-ent-operator` | Kalybr Enterprise operator | stable *(default)* | 0.2.0 | 2026-09-19 |
 | `kove-operator` | Kove:SDM™ Operator | stable *(default)* | 3.2.1 | 2026-11-23 |
 | `kubearmor-operator-certified` | Kubearmor Operator | alpha | 1.0.0 | 2026-02-23 |
@@ -278,7 +279,7 @@ Generated on 2026-12-23 23:19:24 CET by `list_operators.py` from the Red Hat Eco
 | `operator-certification-operator` | Operator Certification Operator | alpha *(default)* | 1.6.4 | 2026-12-22 |
 | `percona-postgresql-operator-certified` | Percona Operator for PostgreSQL | stable *(default)* | 3.1.2 | 2026-12-23 |
 | `percona-server-mongodb-operator-certified` | Percona Distribution for MongoDB Operator | stable *(default)* | 1.24.0 | 2026-12-21 |
-| `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.0 | 2026-11-02 |
+| `percona-server-mysql-operator-certified` | Percona Operator for MySQL based on Percona Server for MySQL | stable *(default)* | 1.3.1 | 2026-12-24 |
 | `pg4k-pgd` | EDB Postgres Distributed for Kubernetes (v2) | candidate | 2.0.0-rc1 | 2026-12-17 |
 |  |  | stable *(default)* | 1.2.3 | 2026-12-17 |
 |  |  | stable-v2 | 2.2.1 | 2026-12-17 |
@@ -444,7 +445,7 @@ Generated on 2026-12-23 23:19:24 CET by `list_operators.py` from the Red Hat Eco
 | `vfunction-server-operator` | vFunction Operator | stable *(default)* | 5.1.2258 | 2026-12-12 |
 | `victoriametrics-operator` | VictoriaMetrics Operator | beta *(default)* | 0.76.0 | 2026-11-27 |
 |  |  | stable | 0.68.5 | 2026-05-27 |
-| `wave` | Wave | stable *(default)* | 3.5.0 | 2026-10-16 |
+| `wave` | Wave | stable *(default)* | 3.5.1 | 2026-12-24 |
 | `xspc-operator` | HPE XP Storage Plug-in for Containers | stable *(default)* | 1.18.3 | 2026-08-20 |
 | `zabbix-operator-certified` | Zabbix Operator | lts | 6.0.49 | 2026-10-21 |
 |  |  | stable-v6.0 | 6.0.49 | 2026-10-21 |

@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-24 23:14:41 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 153
 - **Channels:** 489
@@ -12,7 +12,7 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 | Package | Name | Channel | Version | Published |
 |---|---|---|---|---|
 | `3scale-operator` | Red Hat Integration - 3scale | threescale-2.13 | 0.10.5 | 2026-01-16 |
-|  |  | threescale-2.16 *(default)* | 0.13.4 | 2026-07-09 |
+|  |  | threescale-2.16 *(default)* | 0.13.5 | 2026-12-24 |
 |  |  | threescale-mas | 0.11.8-mas | 2026-01-16 |
 | `advanced-cluster-management` | Advanced Cluster Management for Kubernetes | release-2.16 | 2.16.8 | 2026-12-20 |
 |  |  | release-2.17 | 2.17.6 | 2026-12-20 |
@@ -67,7 +67,7 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | threescale-2.12 | 0.6.4 | 2026-01-16 |
 |  |  | threescale-2.13 | 0.7.5 | 2026-01-16 |
 |  |  | threescale-2.14 | 0.8.1 | 2026-01-16 |
-|  |  | threescale-2.16 *(default)* | 0.13.4 | 2026-07-09 |
+|  |  | threescale-2.16 *(default)* | 0.13.5 | 2026-12-24 |
 |  |  | threescale-mas | 0.7.9-mas | 2026-01-16 |
 | `apicurio-registry-3` | Red Hat build of Apicurio Registry 3 | 3.2.x | 3.2.6-r2 | 2026-07-30 |
 |  |  | 3.3.x | 3.3.4-r2 | 2026-12-17 |
@@ -87,11 +87,11 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 | `bgp-cloud-connector` | BGP cloud connector | stable *(default)* | 1.2.1 | 2026-12-17 |
 | `bpfman-operator` | eBPF Manager Operator | stable *(default)* | 0.6.1 | 2026-12-22 |
 | `businessautomation-operator` | Business Automation | stable *(default)* | 7.13.5-23 | 2026-06-04 |
-| `cephcsi-operator` | CephCSI operator | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
+| `cephcsi-operator` | CephCSI operator | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
 | `cincinnati-operator` | OpenShift Update Service | v1 *(default)* | 5.0.3 | 2026-01-16 |
 | `cli-manager` | CLI Manager | tech-preview *(default)* | 0.2.0 | 2026-04-29 |
-| `cluster-kube-descheduler-operator` | Kube Descheduler Operator | stable *(default)* | 5.4.4 | 2026-11-04 |
+| `cluster-kube-descheduler-operator` | Kube Descheduler Operator | stable *(default)* | 5.4.5 | 2026-12-24 |
 | `cluster-logging` | Red Hat OpenShift Logging | stable-6.5 | 6.5.5 | 2026-12-09 |
 |  |  | stable-6.6 | 6.6.4 | 2026-12-18 |
 |  |  | stable-6.7 *(default)* | 6.7.2 | 2026-12-19 |
@@ -190,9 +190,9 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 2.0.3 | 2026-12-17 |
 | `limitador-operator` | Limitador Operator | stable *(default)* | 1.4.5 | 2026-12-16 |
 | `local-storage-operator` | Local Storage | stable *(default)* | 4.22.0-202612081239 | 2026-12-14 |
-| `logic-operator` | OpenShift Serverless Logic Operator | stable *(default)* | 1.39.3 | 2026-12-08 |
+| `logic-operator` | OpenShift Serverless Logic Operator | stable *(default)* | 1.39.4 | 2026-12-24 |
 |  |  | stable-1.37 | 1.37.8 | 2026-12-23 |
-|  |  | stable-1.38 | 1.38.5 | 2026-12-11 |
+|  |  | stable-1.38 | 1.38.6 | 2026-12-24 |
 | `logic-operator-rhel8` | OpenShift Serverless Logic Operator (Alpha) | alpha *(default)* | 1.36.1 | 2026-01-22 |
 | `loki-operator` | Loki Operator | stable-6.5 | 6.5.5 | 2026-12-09 |
 |  |  | stable-6.6 | 6.6.4 | 2026-12-18 |
@@ -200,8 +200,8 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 | `lvms-operator` | LVM Storage | stable-4.21 | 4.21.2 | 2026-12-11 |
 |  |  | stable-4.22 *(default)* | 4.22.1 | 2026-12-11 |
 | `machine-deletion-remediation` | Machine Deletion Remediation operator | stable *(default)* | 0.7.2 | 2026-12-14 |
-| `mcg-operator` | NooBaa Operator | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
+| `mcg-operator` | NooBaa Operator | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
 | `mcp-gateway` | MCP Gateway Operator (Tech Preview) | preview *(default)* | 0.7.1 | 2026-06-25 |
 | `metallb-operator` | MetalLB Operator | stable *(default)* | 4.22.0-202612090832 | 2026-12-14 |
 | `model-validation-operator` | Model Validation Operator | tech-preview *(default)* | 0.1.5 | 2026-12-07 |
@@ -239,28 +239,28 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 4.22.3 | 4.22.3 | 2026-10-14 |
 |  |  | 4.22.4 | 4.22.4 | 2026-12-17 |
 |  |  | stable *(default)* | 4.22.4 | 2026-12-17 |
-| `ocs-client-operator` | OpenShift Data Foundation Client | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `ocs-operator` | OpenShift Container Storage | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `ocs-tls-profiles` | OCS TLS Profiles | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odf-csi-addons-operator` | CSI Addons | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odf-dependencies` | Data Foundation Dependencies | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odf-external-snapshotter-operator` | Snapshot Controller | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odf-multicluster-orchestrator` | ODF Multicluster Orchestrator | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odf-operator` | OpenShift Data Foundation | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odf-prometheus-operator` | Prometheus Operator | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odr-cluster-operator` | Openshift DR Cluster Operator | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odr-hub-operator` | Openshift DR Hub Operator | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `odr-volsync-plugin-operator` | OpenShift DR VolSync Plugin Operator | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
+| `ocs-client-operator` | OpenShift Data Foundation Client | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `ocs-operator` | OpenShift Container Storage | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `ocs-tls-profiles` | OCS TLS Profiles | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odf-csi-addons-operator` | CSI Addons | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odf-dependencies` | Data Foundation Dependencies | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odf-external-snapshotter-operator` | Snapshot Controller | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odf-multicluster-orchestrator` | ODF Multicluster Orchestrator | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odf-operator` | OpenShift Data Foundation | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odf-prometheus-operator` | Prometheus Operator | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odr-cluster-operator` | Openshift DR Cluster Operator | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odr-hub-operator` | Openshift DR Hub Operator | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `odr-volsync-plugin-operator` | OpenShift DR VolSync Plugin Operator | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
 | `openperouter-operator` | OpenPERouter Operator | 4.22 | 4.22.0 | 2026-07-08 |
 |  |  | alpha *(default)* | 4.22.0 | 2026-07-08 |
 | `openshift-builds-operator` | Builds for Red Hat OpenShift Operator | builds-1.8 | 1.8.4 | 2026-12-18 |
@@ -302,7 +302,7 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | pipelines-1.23 | 1.23.6 | 2026-12-22 |
 |  |  | pipelines-1.24 | 1.24.5 | 2026-12-17 |
 |  |  | pipelines-1.25 | 1.25.0 | 2026-12-17 |
-| `openshift-secondary-scheduler-operator` | Secondary Scheduler Operator for Red Hat OpenShift | stable *(default)* | 1.6.1 | 2026-11-04 |
+| `openshift-secondary-scheduler-operator` | Secondary Scheduler Operator for Red Hat OpenShift | stable *(default)* | 1.6.2 | 2026-12-24 |
 | `openshift-zero-trust-workload-identity-manager` | Zero Trust Workload Identity Manager | stable-v1 *(default)* | 1.2.0 | 2026-12-17 |
 | `openstack-operator` | OpenStack | stable-v1.0 *(default)* | 1.24.1 | 2026-12-23 |
 | `opentelemetry-product` | Red Hat build of OpenTelemetry | stable *(default)* | 0.158.0-202612181007 | 2026-12-19 |
@@ -341,8 +341,8 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-3.17 | 3.17.9 | 2026-12-19 |
 |  |  | stable-3.18 | 3.18.5 | 2026-12-19 |
 |  |  | stable-5.0 *(default)* | 5.0.1 | 2026-12-19 |
-| `recipe` | Recipe | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
+| `recipe` | Recipe | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
 | `red-hat-hawtio-operator` | HawtIO Operator | latest | 2.0.2 | 2026-12-20 |
 |  |  | stable-v1 | 1.3.1+0.1779241702.p | 2026-05-26 |
 |  |  | stable-v1.0 | 1.0.3 | 2026-01-16 |
@@ -436,9 +436,9 @@ Generated on 2026-12-23 23:19:23 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v1.5 | 1.5.3 | 2026-12-19 |
 | `rhtpa-operator` | Red Hat Trusted Profile Analyzer | stable-v1.1 | 1.1.9 | 2026-11-05 |
 |  |  | stable-v3 *(default)* | 3.1.3 | 2026-12-14 |
-| `rook-ceph-operator` | Rook-Ceph | stable-4.21 | 4.21.19-rhodf | 2026-12-21 |
-|  |  | stable-4.22 *(default)* | 4.22.13-rhodf | 2026-12-21 |
-| `run-once-duration-override-operator` | Run Once Duration Override Operator | stable *(default)* | 1.4.2 | 2026-09-17 |
+| `rook-ceph-operator` | Rook-Ceph | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
+|  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
+| `run-once-duration-override-operator` | Run Once Duration Override Operator | stable *(default)* | 1.4.3 | 2026-12-24 |
 | `runtimes-inventory-operator` | Runtimes Inventory Operator | stable *(default)* | 1.0.7 | 2026-12-21 |
 | `sandboxed-containers-operator` | OpenShift sandboxed containers Operator | preview-1.0 | 1.0.2 | 2026-01-15 |
 |  |  | preview-1.1 | 1.1.0 | 2026-01-15 |
