@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-24 23:14:41 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-25 23:13:58 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 153
 - **Channels:** 489
@@ -141,7 +141,7 @@ Generated on 2026-12-24 23:14:41 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v1.3 | 1.3.14 | 2026-12-17 |
 | `external-secrets-management-console-operator` | External Secrets Management Console | stable-v1 *(default)* | 1.0.0 | 2026-12-10 |
 |  |  | stable-v1.0 | 1.0.0 | 2026-12-10 |
-| `fence-agents-remediation` | Fence Agents Remediation Operator | stable *(default)* | 0.8.2 | 2026-12-14 |
+| `fence-agents-remediation` | Fence Agents Remediation Operator | stable *(default)* | 0.8.3 | 2026-12-25 |
 | `file-integrity-operator` | File Integrity Operator | 4.7 | 0.1.13 | 2026-03-31 |
 |  |  | release-0.1 | 0.1.32 | 2026-03-31 |
 |  |  | stable *(default)* | 1.6.0 | 2026-12-04 |
@@ -199,7 +199,7 @@ Generated on 2026-12-24 23:14:41 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-6.7 *(default)* | 6.7.2 | 2026-12-19 |
 | `lvms-operator` | LVM Storage | stable-4.21 | 4.21.2 | 2026-12-11 |
 |  |  | stable-4.22 *(default)* | 4.22.1 | 2026-12-11 |
-| `machine-deletion-remediation` | Machine Deletion Remediation operator | stable *(default)* | 0.7.2 | 2026-12-14 |
+| `machine-deletion-remediation` | Machine Deletion Remediation operator | stable *(default)* | 0.7.3 | 2026-12-25 |
 | `mcg-operator` | NooBaa Operator | stable-4.21 | 4.21.20-rhodf | 2026-12-24 |
 |  |  | stable-4.22 *(default)* | 4.22.14-rhodf | 2026-12-24 |
 | `mcp-gateway` | MCP Gateway Operator (Tech Preview) | preview *(default)* | 0.7.1 | 2026-06-25 |
@@ -228,8 +228,8 @@ Generated on 2026-12-24 23:14:41 CET by `list_operators.py` from the Red Hat Eco
 | `netobserv-operator` | Network Observability | stable *(default)* | 2.0.1 | 2026-12-01 |
 |  |  | v1.0.x | 1.3.0 | 2026-02-18 |
 | `nfd` | Node Feature Discovery Operator | stable *(default)* | 4.22.0-202612201748 | 2026-12-21 |
-| `node-healthcheck-operator` | Node Health Check Operator | stable *(default)* | 0.12.2 | 2026-12-14 |
-| `node-maintenance-operator` | Node Maintenance Operator | stable *(default)* | 5.7.2 | 2026-12-14 |
+| `node-healthcheck-operator` | Node Health Check Operator | stable *(default)* | 0.12.3 | 2026-12-25 |
+| `node-maintenance-operator` | Node Maintenance Operator | stable *(default)* | 5.7.3 | 2026-12-25 |
 | `node-observability-operator` | Node Observability Operator | alpha *(default)* | 0.2.0 | 2026-01-15 |
 | `numaresources-operator` | NUMA Resources Operator | 4.22 *(default)* | 4.22.4 | 2026-12-23 |
 |  |  | stable | 4.22.4 | 2026-12-23 |
@@ -447,7 +447,7 @@ Generated on 2026-12-24 23:14:41 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-1.3 | 1.3.3 | 2026-01-16 |
 | `secrets-store-csi-driver-operator` | Secrets Store CSI Driver Operator | stable *(default)* | 4.22.0-202612081239 | 2026-12-14 |
 | `security-profiles-operator` | Security Profiles Operator | release-alpha-rhel-8 *(default)* | 1.0.2 | 2026-12-18 |
-| `self-node-remediation` | Self Node Remediation Operator | stable *(default)* | 0.13.2 | 2026-12-14 |
+| `self-node-remediation` | Self Node Remediation Operator | stable *(default)* | 0.13.3 | 2026-12-25 |
 | `serverless-operator` | Red Hat OpenShift Serverless | stable *(default)* | 1.37.5 | 2026-12-18 |
 |  |  | stable-1.29 | 1.29.1 | 2026-01-16 |
 |  |  | stable-1.30 | 1.30.2 | 2026-01-16 |
@@ -483,7 +483,7 @@ Generated on 2026-12-24 23:14:41 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-2.2 | 2.2.4-rh-2 | 2026-11-04 |
 | `smb-csi-driver-operator` | CIFS/SMB CSI Driver Operator | stable *(default)* | 4.22.0-202612081239 | 2026-12-14 |
 | `sriov-network-operator` | SR-IOV Network Operator | stable *(default)* | 4.22.0-202612081239 | 2026-12-14 |
-| `storage-based-remediation` | Storage-Based Remediation Operator | stable *(default)* | 0.3.2 | 2026-12-14 |
+| `storage-based-remediation` | Storage-Based Remediation Operator | stable *(default)* | 0.3.3 | 2026-12-25 |
 | `submariner` | Submariner | stable-0.24 | 0.24.3 | 2026-12-14 |
 |  |  | stable-0.25 *(default)* | 0.25.0 | 2026-11-04 |
 | `support-log-gather-operator` | support log gather | tech-preview *(default)* | 4.22.0-202612220643 | 2026-12-23 |

@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-24 23:14:45 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-25 23:14:01 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 325
 - **Channels:** 546
@@ -160,7 +160,7 @@ Generated on 2026-12-24 23:14:45 CET by `list_operators.py` from the Red Hat Eco
 | `cert-manager` | cert-manager | candidate | 1.16.5 | 2026-03-20 |
 |  |  | stable *(default)* | 1.16.5 | 2026-03-20 |
 | `cert-utils-operator` | Cert Utils Operator | alpha *(default)* | 1.3.12 | 2026-03-20 |
-| `clickhouse` | Altinity® Kubernetes Operator for ClickHouse® | latest *(default)* | 0.28.0 | 2026-12-08 |
+| `clickhouse` | Altinity® Kubernetes Operator for ClickHouse® | latest *(default)* | 0.28.1 | 2026-12-25 |
 | `clickhouse-operator` | ClickHouse Operator | fast-v0 | 0.0.9 | 2026-12-14 |
 |  |  | stable-v0 *(default)* | 0.0.9 | 2026-12-14 |
 | `cluster-aas-operator` | Cluster as a service operator | alpha *(default)* | 0.1.5 | 2026-03-20 |
@@ -325,7 +325,7 @@ Generated on 2026-12-24 23:14:45 CET by `list_operators.py` from the Red Hat Eco
 | `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.1 | 2026-12-22 |
 | `lbconfig-operator` | External Load-Balancer Configuration Operator | beta *(default)* | 0.7.0 | 2026-10-27 |
 | `lib-bucket-provisioner` | lib-bucket-provisioner | alpha *(default)* | 2.0.0 | 2026-03-20 |
-| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.6.0 | 2026-12-24 |
+| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.7.0 | 2026-12-25 |
 | `limitador-operator` | Limitador | alpha | 0.5.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.11.0 | 2026-03-20 |
 | `logging-operator` | Logging Operator | beta *(default)* | 0.4.0 | 2026-03-20 |
