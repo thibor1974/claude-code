@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-29 02:18:22 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-29 23:53:21 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 325
-- **Channels:** 546
+- **Channels:** 548
 - **community-operators:** 325 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -126,7 +126,7 @@ Generated on 2026-12-29 02:18:22 CET by `list_operators.py` from the Red Hat Eco
 |  |  | ocm-2.10 | 0.7.71 | 2026-03-20 |
 |  |  | ocm-2.11 | 0.7.73 | 2026-03-20 |
 |  |  | ocm-2.13 | 0.7.74 | 2026-03-20 |
-| `attune` | Attune | stable *(default)* | 0.1.42 | 2026-12-17 |
+| `attune` | Attune | stable *(default)* | 0.1.43 | 2026-12-29 |
 | `authorino-operator` | Authorino Operator | alpha | 0.8.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.16.0 | 2026-03-20 |
 | `automotive-dev-operator` | CentOS Automotive Suite | alpha *(default)* | 0.3.0 | 2026-12-22 |
@@ -245,10 +245,12 @@ Generated on 2026-12-29 02:18:22 CET by `list_operators.py` from the Red Hat Eco
 | `horreum-operator` | Horreum | alpha *(default)* | 0.7.9 | 2026-03-20 |
 | `hostzero-keycloak-operator` | Keycloak Config Operator | stable *(default)* | 0.16.0 | 2026-12-15 |
 | `hyperfoil-bundle` | Hyperfoil | alpha *(default)* | 0.29.3 | 2026-11-19 |
-| `ibm-block-csi-operator-community` | IBM block storage CSI driver operator | stable *(default)* | 1.14.1 | 2026-11-01 |
+| `ibm-block-csi-operator-community` | IBM block storage CSI driver operator | stable *(default)* | 1.15.0 | 2026-12-29 |
 |  |  | stable-v1.14 | 1.14.1 | 2026-11-01 |
 |  |  | stable-v1.14.0 | 1.14.0 | 2026-09-22 |
 |  |  | stable-v1.14.1 | 1.14.1 | 2026-11-01 |
+|  |  | stable-v1.15 | 1.15.0 | 2026-12-29 |
+|  |  | stable-v1.15.0 | 1.15.0 | 2026-12-29 |
 | `ibm-security-verify-access-operator` | IBM Security Verify Access Operator | stable *(default)* | 23.3.0 | 2026-03-20 |
 | `ibm-spectrum-scale-csi-operator` | IBM Spectrum Scale CSI Plugin Operator | stable *(default)* | 2.6.0 | 2026-03-20 |
 | `ibmcloud-operator` | IBM Cloud Operator | stable *(default)* | 1.1.0 | 2026-03-20 |

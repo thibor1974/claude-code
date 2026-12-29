@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-29 02:18:18 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-29 23:53:18 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 187
-- **Channels:** 442
-- **certified-operators:** 187 operators
+- **Operators:** 188
+- **Channels:** 443
+- **certified-operators:** 188 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -30,7 +30,7 @@ Generated on 2026-12-29 02:18:18 CET by `list_operators.py` from the Red Hat Eco
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.5 | 2026-12-21 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-11 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.6.0 | 2026-12-28 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.7.0 | 2026-12-29 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-02-23 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-02-23 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-02-23 |
@@ -63,6 +63,7 @@ Generated on 2026-12-29 02:18:18 CET by `list_operators.py` from the Red Hat Eco
 | `cloudnative-pg` | CloudNativePG | candidate | 1.31.0-rc2 | 2026-12-04 |
 |  |  | stable-v1 *(default)* | 1.31.0 | 2026-12-12 |
 | `cockroachdb-certified` | CockroachDB Public Operator | stable *(default)* | 2.18.7 | 2026-11-05 |
+| `cockroachdb-operator-v2` | CockroachDB Enterprise Operator | stable *(default)* | 1.3.0 | 2026-12-29 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-02-27 |
 | `commvault-operator` | Commvault for OpenShift | stable *(default)* | 1.0.3 | 2026-12-09 |
 | `confluent-for-kubernetes` | Confluent for Kubernetes | 3.3 | 3.3.2 | 2026-11-25 |
@@ -92,7 +93,7 @@ Generated on 2026-12-29 02:18:18 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 2.0.33 | 2026-09-17 |
 | `datadog-operator-certified` | Datadog Operator | alpha | 1.0.4 | 2026-02-23 |
 |  |  | stable *(default)* | 1.33.0 | 2026-12-21 |
-| `dell-csm-operator-certified` | Dell Container Storage Modules | stable *(default)* | 1.14.0 | 2026-12-03 |
+| `dell-csm-operator-certified` | Dell Container Storage Modules | stable *(default)* | 1.14.1 | 2026-12-29 |
 | `digitalai-deploy-operator` | Digital.ai Deploy | beta | 26.3.2 | 2026-11-03 |
 |  |  | stable | 24.1.10 | 2026-02-23 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-02-23 |
@@ -412,7 +413,7 @@ Generated on 2026-12-29 02:18:18 CET by `list_operators.py` from the Red Hat Eco
 | `t8c-tsc-client-certified` | Turbonomic Secure Connect Client | candidate | 1.7.4-candidate-20261001163912000 | 2026-10-06 |
 |  |  | stable *(default)* | 1.7.4 | 2026-10-12 |
 | `tawon-operator` | Tawon | alpha | 2.29.1 | 2026-02-23 |
-|  |  | candidate-v3 *(default)* | 3.2.1-rc.2 | 2026-12-22 |
+|  |  | candidate-v3 *(default)* | 3.2.1-rc.3 | 2026-12-29 |
 |  |  | candidate-v3.1 | 3.1.2-rc2 | 2026-12-28 |
 |  |  | fast-v3 | 3.2.0 | 2026-12-15 |
 | `template-operator` | Template Operator | release-0.0 | 0.0.1 | 2026-02-23 |
