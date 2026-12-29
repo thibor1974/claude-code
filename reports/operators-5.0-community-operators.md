@@ -1,6 +1,6 @@
 # Operators for OpenShift 5.0
 
-Generated on 2026-12-26 20:22:31 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-29 03:10:05 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 300
 - **Channels:** 493
@@ -300,7 +300,7 @@ Generated on 2026-12-26 20:22:31 CET by `list_operators.py` from the Red Hat Eco
 | `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.1 | 2026-12-22 |
 | `lbconfig-operator` | External Load-Balancer Configuration Operator | beta *(default)* | 0.7.0 | 2026-10-27 |
 | `lib-bucket-provisioner` | lib-bucket-provisioner | alpha *(default)* | 2.0.0 | 2026-06-09 |
-| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.7.0 | 2026-12-25 |
+| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.8.0 | 2026-12-28 |
 | `limitador-operator` | Limitador | alpha | 0.5.0 | 2026-06-09 |
 |  |  | stable *(default)* | 0.11.0 | 2026-06-09 |
 | `logging-operator` | Logging Operator | beta *(default)* | 0.4.0 | 2026-06-09 |
@@ -381,8 +381,8 @@ Generated on 2026-12-26 20:22:31 CET by `list_operators.py` from the Red Hat Eco
 | `rhoas-operator` | OpenShift Application Services (RHOAS) | beta *(default)* | 0.13.0 | 2026-06-09 |
 | `ripsaw` | benchmark-operator | alpha *(default)* | 0.1.0 | 2026-06-09 |
 | `rsct-operator` | RSCT Operator for IBM Power Systems | alpha *(default)* | 0.0.1-alpha4 | 2026-12-07 |
-| `ruptura-operator` | Ruptura Operator | alpha | 1.4.12 | 2026-11-27 |
-|  |  | stable *(default)* | 1.4.12 | 2026-11-27 |
+| `ruptura-operator` | Ruptura Operator | alpha | 1.6.2 | 2026-12-28 |
+|  |  | stable *(default)* | 1.6.2 | 2026-12-28 |
 | `sailoperator` | Sail Operator | 1.31-nightly | 1.31.0-nightly-2026-09-30 | 2026-12-05 |
 |  |  | candidates | 0.1.0 | 2026-12-05 |
 |  |  | stable *(default)* | 1.31.5 | 2026-12-18 |
