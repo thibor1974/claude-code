@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.23
 
-Generated on 2026-12-26 20:22:27 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-29 03:05:13 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 275
 - **Channels:** 442
@@ -345,8 +345,8 @@ Generated on 2026-12-26 20:22:27 CET by `list_operators.py` from the Red Hat Eco
 | `resource-locker-operator` | Resource Locker Operator | alpha *(default)* | 1.1.3 | 2026-06-08 |
 | `rhoas-operator` | OpenShift Application Services (RHOAS) | beta *(default)* | 0.13.0 | 2026-06-08 |
 | `ripsaw` | benchmark-operator | alpha *(default)* | 0.1.0 | 2026-06-08 |
-| `ruptura-operator` | Ruptura Operator | alpha | 1.4.12 | 2026-11-27 |
-|  |  | stable *(default)* | 1.4.12 | 2026-11-27 |
+| `ruptura-operator` | Ruptura Operator | alpha | 1.6.2 | 2026-12-28 |
+|  |  | stable *(default)* | 1.6.2 | 2026-12-28 |
 | `sap-commerce-operator` | SAP Commerce Operator | alpha *(default)* | 0.0.4 | 2026-06-08 |
 | `sap-data-intelligence-observer-operator` | SAP Data Intelligence 3 - Observer Operator | alpha | 0.0.3 | 2026-06-08 |
 |  |  | stable *(default)* | 1.0.14 | 2026-12-22 |

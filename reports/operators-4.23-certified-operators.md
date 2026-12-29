@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.23
 
-Generated on 2026-12-26 20:22:23 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-29 03:05:08 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 117
 - **Channels:** 223
@@ -30,7 +30,7 @@ Generated on 2026-12-26 20:22:23 CET by `list_operators.py` from the Red Hat Eco
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.5 | 2026-12-21 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-10 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.5.0 | 2026-12-20 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.6.0 | 2026-12-28 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-06-08 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-06-08 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-06-08 |
@@ -164,7 +164,7 @@ Generated on 2026-12-26 20:22:23 CET by `list_operators.py` from the Red Hat Eco
 | `netscaler-operator` | NetScaler Operator | stable *(default)* | 3.7.5 | 2026-11-19 |
 |  |  | tech-preview | 3.0.1 | 2026-06-08 |
 | `neuvector-certified-operator` | NeuVector Operator | beta *(default)* | 1.6.0 | 2026-11-26 |
-| `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.99.2-1 | 2026-12-22 |
+| `nexus-repository-ha-operator-certified` | Nexus Repository HA Operator | stable *(default)* | 3.99.3-1 | 2026-12-28 |
 | `nginx-gateway-fabric` | NGINX Gateway Fabric | stable *(default)* | 1.4.0 | 2026-06-08 |
 | `nginx-ingress-operator` | Nginx Ingress Operator | alpha *(default)* | 3.9.2 | 2026-12-09 |
 | `nim-operator-certified` | The NVIDIA NIM Operator for Kubernetes | stable *(default)* | 3.1.4 | 2026-12-15 |
