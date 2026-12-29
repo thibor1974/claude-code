@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.23
 
-Generated on 2026-12-29 03:05:08 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-30 00:56:06 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 117
-- **Channels:** 223
-- **certified-operators:** 117 operators
+- **Operators:** 118
+- **Channels:** 224
+- **certified-operators:** 118 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -30,7 +30,7 @@ Generated on 2026-12-29 03:05:08 CET by `list_operators.py` from the Red Hat Eco
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.5 | 2026-12-21 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-10 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.6.0 | 2026-12-28 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.7.0 | 2026-12-29 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-06-08 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-06-08 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-06-08 |
@@ -44,6 +44,7 @@ Generated on 2026-12-29 03:05:08 CET by `list_operators.py` from the Red Hat Eco
 | `cloudera-streams-messaging-kubernetes-operator` | Cloudera Streams Messaging - Kubernetes Operator for Apache Kafka | 1.2.x | 1.4.0-b199 | 2026-06-08 |
 |  |  | 1.5.x | 1.5.0-b123 | 2026-06-08 |
 |  |  | stable *(default)* | 1.5.0-b123 | 2026-06-08 |
+| `cockroachdb-operator-v2` | CockroachDB Enterprise Operator | stable *(default)* | 1.3.0 | 2026-12-29 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-06-08 |
 | `commvault-operator` | Commvault for OpenShift | stable *(default)* | 1.0.3 | 2026-12-09 |
 | `conjur-follower-operator` | Conjur Enterprise Follower Operator | 2.5 | 2.5.3 | 2026-06-08 |
