@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-29 23:53:21 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-31 00:45:19 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 325
 - **Channels:** 548
@@ -217,7 +217,7 @@ Generated on 2026-12-29 23:53:21 CET by `list_operators.py` from the Red Hat Eco
 | `file-integrity-console-plugin` | File Integrity Console Plugin | stable-4.22 *(default)* | 0.4.1 | 2026-08-08 |
 | `flink-kubernetes-operator` | Flink Kubernetes Operator | alpha *(default)* | 1.16.1 | 2026-11-03 |
 | `flux` | Flux | stable *(default)* | 2.3.0 | 2026-03-20 |
-| `flux-operator` | Flux Operator | stable *(default)* | 0.65.0 | 2026-12-10 |
+| `flux-operator` | Flux Operator | stable *(default)* | 0.66.0 | 2026-12-30 |
 | `flyway-operator` | Flyway Operator | stable-v0 | 0.7.1 | 2026-11-10 |
 |  |  | stable-v0.7 *(default)* | 0.7.1 | 2026-11-10 |
 | `fossul-operator` | Fossul Operator | alpha *(default)* | 0.6.0 | 2026-03-20 |

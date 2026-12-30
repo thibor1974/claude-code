@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-29 23:53:18 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-31 00:45:12 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 188
 - **Channels:** 443
@@ -403,9 +403,9 @@ Generated on 2026-12-29 23:53:18 CET by `list_operators.py` from the Red Hat Eco
 |  |  | 26.7 | 26.7.0 | 2026-07-30 |
 |  |  | 26.11 | 26.11.0 | 2026-12-12 |
 |  |  | stable *(default)* | 26.11.0 | 2026-12-12 |
-| `stackgres-certified` | StackGres | candidate | 1.19.8 | 2026-12-17 |
-|  |  | fast | 1.19.8 | 2026-12-17 |
-|  |  | stable *(default)* | 1.19.8 | 2026-12-17 |
+| `stackgres-certified` | StackGres | candidate | 1.19.9 | 2026-12-30 |
+|  |  | fast | 1.19.9 | 2026-12-30 |
+|  |  | stable *(default)* | 1.19.9 | 2026-12-30 |
 | `synaxg-operator` | SynaXG vDU card 102X Operator | alpha *(default)* | 1.2.0 | 2026-02-23 |
 | `synology-csi-operator` | Synology CSI Operator | alpha *(default)* | 0.4.2 | 2026-09-03 |
 | `t8c-certified` | Turbonomic Platform Operator | beta | 42.120.0-beta.1 | 2026-12-10 |

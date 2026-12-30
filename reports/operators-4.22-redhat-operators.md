@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-25 23:13:58 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-31 00:45:11 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 153
 - **Channels:** 489
@@ -218,7 +218,7 @@ Generated on 2026-12-25 23:13:58 CET by `list_operators.py` from the Red Hat Eco
 | `mtr-operator` | Migration Toolkit for Runtimes Operator | alpha *(default)* | 1.2.7 | 2026-01-15 |
 | `mtv-operator` | Migration Toolkit for Virtualization Operator | release-v2.11 | 2.11.7 | 2026-06-08 |
 |  |  | release-v2.12 | 2.12.12 | 2026-12-22 |
-|  |  | release-v5.0 *(default)* | 5.0.1 | 2026-12-17 |
+|  |  | release-v5.0 *(default)* | 5.0.2 | 2026-12-30 |
 | `multiarch-tuning-operator` | Multiarch Tuning Operator | stable *(default)* | 1.4.1+6ad7ae9 | 2026-12-15 |
 | `multicluster-engine` | multicluster engine for Kubernetes | stable-2.11 | 2.11.9 | 2026-12-17 |
 |  |  | stable-2.17 | 2.17.6 | 2026-12-17 |
