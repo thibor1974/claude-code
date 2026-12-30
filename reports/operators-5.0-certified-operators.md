@@ -1,10 +1,10 @@
 # Operators for OpenShift 5.0
 
-Generated on 2026-12-29 03:10:02 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-30 01:06:04 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 150
-- **Channels:** 346
-- **certified-operators:** 150 operators
+- **Operators:** 151
+- **Channels:** 347
+- **certified-operators:** 151 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -28,7 +28,7 @@ Generated on 2026-12-29 03:10:02 CET by `list_operators.py` from the Red Hat Eco
 | `appsentinels-sslsniffer-operator` | AppSentinels SSL Sniffer | alpha *(default)* | 0.0.5 | 2026-12-21 |
 | `aqua-operator-certified` | Aqua Security Operator | 2022.4 *(default)* | 2022.4.992 | 2026-12-02 |
 | `aviz-operator` | Aviz Operator | alpha *(default)* | 0.1.0 | 2026-12-10 |
-| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.6.0 | 2026-12-28 |
+| `axera-operator` | Axera Microsegmentation & NDR | alpha *(default)* | 3.7.0 | 2026-12-29 |
 | `cfm-operator` | Cloudera Flow Management - Kubernetes Operator for Apache NiFi | alpha | 2.9.0-b96 | 2026-06-09 |
 |  |  | stable *(default)* | 2.11.0-b57 | 2026-06-09 |
 | `cilium-enterprise` | Cilium Enterprise | 1.10 | 1.10.13+xed86eae | 2026-06-09 |
@@ -59,6 +59,7 @@ Generated on 2026-12-29 03:10:02 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.5.0-b123 | 2026-06-09 |
 | `cloudnative-pg` | CloudNativePG | candidate | 1.31.0-rc2 | 2026-12-04 |
 |  |  | stable-v1 *(default)* | 1.31.0 | 2026-12-12 |
+| `cockroachdb-operator-v2` | CockroachDB Enterprise Operator | stable *(default)* | 1.3.0 | 2026-12-29 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-06-09 |
 | `conjur-follower-operator` | Conjur Enterprise Follower Operator | 2.5 | 2.5.3 | 2026-06-09 |
 |  |  | preview | 2.10.1 | 2026-09-21 |
@@ -84,7 +85,7 @@ Generated on 2026-12-29 03:10:02 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 2.0.33 | 2026-09-17 |
 | `datadog-operator-certified` | Datadog Operator | alpha | 1.0.4 | 2026-06-09 |
 |  |  | stable *(default)* | 1.33.0 | 2026-12-21 |
-| `dell-csm-operator-certified` | Dell Container Storage Modules | stable *(default)* | 1.14.0 | 2026-12-03 |
+| `dell-csm-operator-certified` | Dell Container Storage Modules | stable *(default)* | 1.14.1 | 2026-12-29 |
 | `digitalai-deploy-operator` | Digital.ai Deploy | beta | 25.1.0-beta.5 | 2026-06-09 |
 |  |  | stable | 24.1.10 | 2026-06-09 |
 |  |  | stable-v24.1 | 24.1.17 | 2026-06-09 |
