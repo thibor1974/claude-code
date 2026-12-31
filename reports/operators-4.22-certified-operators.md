@@ -1,9 +1,9 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-31 00:45:12 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2026-12-31 23:53:02 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 188
-- **Channels:** 443
+- **Channels:** 446
 - **certified-operators:** 188 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
@@ -62,7 +62,7 @@ Generated on 2026-12-31 00:45:12 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.5.0-b123 | 2026-02-23 |
 | `cloudnative-pg` | CloudNativePG | candidate | 1.31.0-rc2 | 2026-12-04 |
 |  |  | stable-v1 *(default)* | 1.31.0 | 2026-12-12 |
-| `cockroachdb-certified` | CockroachDB Public Operator | stable *(default)* | 2.18.7 | 2026-11-05 |
+| `cockroachdb-certified` | CockroachDB Public Operator | stable *(default)* | 2.18.8 | 2026-12-31 |
 | `cockroachdb-operator-v2` | CockroachDB Enterprise Operator | stable *(default)* | 1.3.0 | 2026-12-29 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-02-27 |
 | `commvault-operator` | Commvault for OpenShift | stable *(default)* | 1.0.3 | 2026-12-09 |
@@ -171,10 +171,12 @@ Generated on 2026-12-31 00:45:12 CET by `list_operators.py` from the Red Hat Eco
 | `human-voice-speaker-verification` | Human_Voice_Speaker_Verification | beta *(default)* | 0.1.4 | 2026-10-20 |
 | `ibm-app-mod-accelerator` | IBM Application Modernization Accelerator (AMA) | v5.1 *(default)* | 5.1.4 | 2026-12-23 |
 | `ibm-application-gateway-operator` | IBM Application Gateway Operator | stable *(default)* | 26.7.1 | 2026-07-30 |
-| `ibm-block-csi-operator` | IBM block storage CSI driver operator | stable *(default)* | 1.14.1 | 2026-11-01 |
+| `ibm-block-csi-operator` | IBM block storage CSI driver operator | stable *(default)* | 1.15.0 | 2026-12-31 |
 |  |  | stable-1.14.0 | 1.14.0 | 2026-09-16 |
 |  |  | stable-1.14.1 | 1.14.1 | 2026-11-01 |
+|  |  | stable-1.15.0 | 1.15.0 | 2026-12-31 |
 |  |  | stable-v1.14 | 1.14.1 | 2026-11-01 |
+|  |  | stable-v1.15 | 1.15.0 | 2026-12-31 |
 | `ibm-data-reporter-operator` | IBM Data Reporter Operator | beta | 2.25.1 | 2026-12-19 |
 |  |  | stable *(default)* | 2.25.1 | 2026-12-19 |
 | `ibm-metrics-operator` | IBM Metrics Operator | beta | 2.25.1 | 2026-12-19 |
@@ -439,6 +441,7 @@ Generated on 2026-12-31 00:45:12 CET by `list_operators.py` from the Red Hat Eco
 | `tvo-operator` | Trilio for OpenStack | 6.0.x *(default)* | 6.1.1 | 2026-02-23 |
 |  |  | 6.1.x | 6.1.13 | 2026-05-22 |
 |  |  | 6.2.x | 6.2.6 | 2026-11-19 |
+|  |  | 6.3.x | 6.3.0 | 2026-12-31 |
 | `vast-csi-operator` | VAST CSI driver operator | stable *(default)* | 2.7.5 | 2026-12-09 |
 | `vault-secrets-operator` | Vault Secrets Operator | stable *(default)* | 2.0.0 | 2026-11-13 |
 | `vcp-operator` | Venafi Control Plane Operator | alpha | 1.0.0 | 2026-02-23 |
@@ -453,4 +456,4 @@ Generated on 2026-12-31 00:45:12 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable-v7.0 *(default)* | 7.0.32-1 | 2026-10-22 |
 |  |  | stable-v8.0 | 8.0.0 | 2026-11-10 |
 | `zk-operator` | ZooKeeper Operator | stable *(default)* | 0.0.1 | 2026-09-02 |
-| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.5 | 2026-12-16 |
+| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.6 | 2026-12-31 |
