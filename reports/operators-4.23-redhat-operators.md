@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.23
 
-Generated on 2026-12-26 20:22:16 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2027-01-01 00:54:25 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 96
 - **Channels:** 248
@@ -52,10 +52,10 @@ Generated on 2026-12-26 20:22:16 CET by `list_operators.py` from the Red Hat Eco
 | `amq7-interconnect-operator` | Red Hat Integration - AMQ Interconnect | 1.2.0 | 1.10.20 | 2026-05-13 |
 |  |  | 1.10.x *(default)* | 1.10.20 | 2026-05-13 |
 |  |  | latest | 1.10.20 | 2026-05-13 |
-| `ansible-automation-platform-operator` | Ansible Automation Platform | stable-2.6 | 2.6.0+0.1797526312 | 2026-12-18 |
-|  |  | stable-2.6-cluster-scoped | 2.6.0+0.1797526019 | 2026-12-18 |
-|  |  | stable-2.7 *(default)* | 2.7.0+0.1797550173 | 2026-12-18 |
-|  |  | stable-2.7-cluster-scoped | 2.7.0+0.1797549981 | 2026-12-18 |
+| `ansible-automation-platform-operator` | Ansible Automation Platform | stable-2.6 | 2.6.0+0.1798560639 | 2026-12-31 |
+|  |  | stable-2.6-cluster-scoped | 2.6.0+0.1798560628 | 2026-12-31 |
+|  |  | stable-2.7 *(default)* | 2.7.0+0.1798557977 | 2026-12-31 |
+|  |  | stable-2.7-cluster-scoped | 2.7.0+0.1798557986 | 2026-12-31 |
 | `ansible-cloud-addons-operator` | Ansible Cloud Addons | stable-2.5-cluster-scoped *(default)* | 2.5.0+0.1761049779 | 2026-05-13 |
 | `apicast-operator` | Red Hat Integration - 3scale APIcast gateway | threescale-2.11 | 0.5.3 | 2026-05-13 |
 |  |  | threescale-2.12 | 0.6.4 | 2026-05-13 |
