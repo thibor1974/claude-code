@@ -1,10 +1,10 @@
 # Operators for OpenShift 5.0
 
-Generated on 2026-12-30 01:06:04 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2027-01-01 00:59:16 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 151
-- **Channels:** 347
-- **certified-operators:** 151 operators
+- **Operators:** 153
+- **Channels:** 352
+- **certified-operators:** 153 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## certified-operators
@@ -59,6 +59,7 @@ Generated on 2026-12-30 01:06:04 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.5.0-b123 | 2026-06-09 |
 | `cloudnative-pg` | CloudNativePG | candidate | 1.31.0-rc2 | 2026-12-04 |
 |  |  | stable-v1 *(default)* | 1.31.0 | 2026-12-12 |
+| `cockroachdb-certified` | CockroachDB Public Operator | stable *(default)* | 2.18.8 | 2026-12-31 |
 | `cockroachdb-operator-v2` | CockroachDB Enterprise Operator | stable *(default)* | 1.3.0 | 2026-12-29 |
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-06-09 |
 | `conjur-follower-operator` | Conjur Enterprise Follower Operator | 2.5 | 2.5.3 | 2026-06-09 |
@@ -131,6 +132,9 @@ Generated on 2026-12-30 01:06:04 CET by `list_operators.py` from the Red Hat Eco
 | `hpe-ezmeral-csi-operator` | HPE Ezmeral Data Fabric CSI Operator for Kubernetes | stable *(default)* | 1.0.9 | 2026-06-09 |
 | `hspc-operator` | Hitachi Storage Plug-in for Containers | stable *(default)* | 1.19.1 | 2026-12-15 |
 | `ibm-application-gateway-operator` | IBM Application Gateway Operator | stable *(default)* | 26.7.1 | 2026-07-30 |
+| `ibm-block-csi-operator` | IBM block storage CSI driver operator | stable *(default)* | 1.15.0 | 2026-12-31 |
+|  |  | stable-1.15.0 | 1.15.0 | 2026-12-31 |
+|  |  | stable-v1.15 | 1.15.0 | 2026-12-31 |
 | `ibm-data-reporter-operator` | IBM Data Reporter Operator | beta | 2.25.1 | 2026-12-19 |
 |  |  | stable *(default)* | 2.25.1 | 2026-12-19 |
 | `ibm-metrics-operator` | IBM Metrics Operator | beta | 2.25.1 | 2026-12-19 |
@@ -348,6 +352,7 @@ Generated on 2026-12-30 01:06:04 CET by `list_operators.py` from the Red Hat Eco
 | `tvo-operator` | Trilio for OpenStack | 6.0.x *(default)* | 6.1.1 | 2026-06-09 |
 |  |  | 6.1.x | 6.1.13 | 2026-06-09 |
 |  |  | 6.2.x | 6.2.6 | 2026-11-19 |
+|  |  | 6.3.x | 6.3.0 | 2026-12-31 |
 | `vast-csi-operator` | VAST CSI driver operator | stable *(default)* | 2.7.5 | 2026-12-09 |
 | `vault-secrets-operator` | Vault Secrets Operator | stable *(default)* | 2.0.0 | 2026-11-13 |
 | `vcp-operator` | Venafi Control Plane Operator | alpha | 1.0.0 | 2026-06-09 |
@@ -357,4 +362,4 @@ Generated on 2026-12-30 01:06:04 CET by `list_operators.py` from the Red Hat Eco
 | `wave` | Wave | stable *(default)* | 3.5.1 | 2026-12-24 |
 | `zabbix-operator-certified` | Zabbix Operator | lts *(default)* | 6.0.46 | 2026-06-24 |
 | `zk-operator` | ZooKeeper Operator | stable *(default)* | 0.0.1 | 2026-09-02 |
-| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.5 | 2026-12-16 |
+| `ztouch-os-operator` | zTouch.OS | stable *(default)* | 1.0.6 | 2026-12-31 |
