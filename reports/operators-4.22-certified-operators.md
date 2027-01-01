@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-31 23:53:02 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2027-01-01 23:56:42 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 188
 - **Channels:** 446
@@ -67,7 +67,7 @@ Generated on 2026-12-31 23:53:02 CET by `list_operators.py` from the Red Hat Eco
 | `coherence-operator` | Coherence Kubernetes Operator | stable *(default)* | 3.5.9 | 2026-02-27 |
 | `commvault-operator` | Commvault for OpenShift | stable *(default)* | 1.0.3 | 2026-12-09 |
 | `confluent-for-kubernetes` | Confluent for Kubernetes | 3.3 | 3.3.2 | 2026-11-25 |
-|  |  | 3.4 *(default)* | 3.4.1 | 2026-11-25 |
+|  |  | 3.4 *(default)* | 3.4.2 | 2027-01-01 |
 | `conjur-follower-operator` | Conjur Enterprise Follower Operator | 2.5 | 2.5.3 | 2026-02-23 |
 |  |  | preview | 2.10.1 | 2026-09-21 |
 |  |  | stable *(default)* | 2.10.1 | 2026-09-21 |
@@ -119,7 +119,7 @@ Generated on 2026-12-31 23:53:02 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable | 0.1.0 | 2026-12-15 |
 | `eginnovations-operator` | eG Innovations Universal Agent Operator | beta *(default)* | 0.0.11 | 2026-02-23 |
 | `elasticsearch-eck-operator-certified` | Elasticsearch (ECK) Operator | stable *(default)* | 3.6.0 | 2026-12-07 |
-| `eqube-operator` | eQube® Operator | stable *(default)* | 1.0.4 | 2026-09-16 |
+| `eqube-operator` | eQube® Operator | stable *(default)* | 1.0.5 | 2027-01-01 |
 | `exascaler-csi-driver-operator` | EXAScaler CSI File Driver | alpha *(default)* | 2.10.0 | 2026-09-19 |
 | `f5-ai-security-operator` | F5 Ai Security Operator | alpha | 0.4.3 | 2026-09-04 |
 |  |  | release-testing | 0.0.3 | 2026-09-04 |

@@ -1,10 +1,10 @@
 # Operators for OpenShift 4.22
 
-Generated on 2026-12-31 00:45:19 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2027-01-01 23:56:48 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
-- **Operators:** 325
-- **Channels:** 548
-- **community-operators:** 325 operators
+- **Operators:** 324
+- **Channels:** 547
+- **community-operators:** 324 operators
 - Default channel (installed when no channel is chosen) marked *(default)*
 
 ## community-operators
@@ -176,7 +176,6 @@ Generated on 2026-12-31 00:45:19 CET by `list_operators.py` from the Red Hat Eco
 |  |  | stable *(default)* | 1.18.1 | 2026-06-28 |
 | `community-trivy-operator` | Community Trivy Operator | stable *(default)* | 2.4.0 | 2026-03-20 |
 | `community-windows-machine-config-operator` | Community Windows Machine Config Operator | preview *(default)* | 6.0.0 | 2026-03-20 |
-| `commvault-operator` | Commvault for OpenShift | alpha *(default)* | 0.8.8 | 2026-09-01 |
 | `customized-user-remediation` | Customized User Remediation Operator - Community Edition | alpha *(default)* | 0.1.0 | 2026-03-20 |
 | `dapr-kubernetes-operator` | Dapr Control Plane Operator | alpha *(default)* | 1.19.1 | 2026-11-24 |
 |  |  | dapr-1.18 | 1.18.10 | 2026-11-24 |
@@ -327,7 +326,7 @@ Generated on 2026-12-31 00:45:19 CET by `list_operators.py` from the Red Hat Eco
 | `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.1 | 2026-12-22 |
 | `lbconfig-operator` | External Load-Balancer Configuration Operator | beta *(default)* | 0.7.0 | 2026-10-27 |
 | `lib-bucket-provisioner` | lib-bucket-provisioner | alpha *(default)* | 2.0.0 | 2026-03-20 |
-| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.8.0 | 2026-12-28 |
+| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.9.0 | 2027-01-01 |
 | `limitador-operator` | Limitador | alpha | 0.5.0 | 2026-03-20 |
 |  |  | stable *(default)* | 0.11.0 | 2026-03-20 |
 | `logging-operator` | Logging Operator | beta *(default)* | 0.4.0 | 2026-03-20 |
@@ -375,7 +374,7 @@ Generated on 2026-12-31 00:45:19 CET by `list_operators.py` from the Red Hat Eco
 | `oc-mirror` | oc-mirror Operator | alpha *(default)* | 0.1.14 | 2026-12-12 |
 |  |  | stable | 0.2.0 | 2026-12-12 |
 | `oci-ccm-operator` | oci-ccm-operator | alpha *(default)* | 0.0.9 | 2026-03-20 |
-| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.40 | 2026-12-24 |
+| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.41 | 2027-01-01 |
 | `odoo-operator` | Odoo Operator | alpha *(default)* | 0.0.2 | 2026-03-20 |
 | `openclaw-operator` | OpenClaw Operator | stable *(default)* | 0.40.0 | 2026-09-07 |
 | `opendatahub-operator` | Open Data Hub Operator | fast | 2.35.0 | 2026-09-03 |
