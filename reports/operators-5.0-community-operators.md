@@ -1,6 +1,6 @@
 # Operators for OpenShift 5.0
 
-Generated on 2026-12-30 01:06:05 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2027-01-02 01:29:25 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 301
 - **Channels:** 496
@@ -303,7 +303,7 @@ Generated on 2026-12-30 01:06:05 CET by `list_operators.py` from the Red Hat Eco
 | `layer7-operator` | Layer7 Operator | preview *(default)* | 1.3.1 | 2026-12-22 |
 | `lbconfig-operator` | External Load-Balancer Configuration Operator | beta *(default)* | 0.7.0 | 2026-10-27 |
 | `lib-bucket-provisioner` | lib-bucket-provisioner | alpha *(default)* | 2.0.0 | 2026-06-09 |
-| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.8.0 | 2026-12-28 |
+| `libredb-studio-operator` | LibreDB Studio | alpha *(default)* | 2.9.0 | 2027-01-01 |
 | `limitador-operator` | Limitador | alpha | 0.5.0 | 2026-06-09 |
 |  |  | stable *(default)* | 0.11.0 | 2026-06-09 |
 | `logging-operator` | Logging Operator | beta *(default)* | 0.4.0 | 2026-06-09 |
@@ -351,7 +351,7 @@ Generated on 2026-12-30 01:06:05 CET by `list_operators.py` from the Red Hat Eco
 | `oc-mirror` | oc-mirror Operator | candidate-v0.1 | 0.1.14 | 2026-12-12 |
 |  |  | stable-v0.2 *(default)* | 0.2.0 | 2026-12-12 |
 | `oci-ccm-operator` | oci-ccm-operator | alpha *(default)* | 0.0.9 | 2026-06-09 |
-| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.40 | 2026-12-24 |
+| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.41 | 2027-01-01 |
 | `odoo-operator` | Odoo Operator | alpha *(default)* | 0.0.2 | 2026-06-09 |
 | `openclaw-operator` | OpenClaw Operator | stable *(default)* | 0.40.0 | 2026-09-07 |
 | `openebs` | OpenEBS | alpha *(default)* | 3.0.0 | 2026-06-09 |
