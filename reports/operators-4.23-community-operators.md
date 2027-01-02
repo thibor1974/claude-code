@@ -1,6 +1,6 @@
 # Operators for OpenShift 4.23
 
-Generated on 2026-12-30 00:56:08 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
+Generated on 2027-01-02 01:11:46 CET by `list_operators.py` from the Red Hat Ecosystem Catalog (Pyxis).
 
 - **Operators:** 275
 - **Channels:** 444
@@ -319,7 +319,7 @@ Generated on 2026-12-30 00:56:08 CET by `list_operators.py` from the Red Hat Eco
 |  |  | development | 0.0.28 | 2026-06-08 |
 |  |  | stable *(default)* | 0.0.28 | 2026-06-08 |
 | `oci-ccm-operator` | oci-ccm-operator | alpha *(default)* | 0.0.9 | 2026-06-08 |
-| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.40 | 2026-12-24 |
+| `ocp-kea-dhcp` | Kea DHCP Operator | alpha *(default)* | 0.0.41 | 2027-01-01 |
 | `odoo-operator` | Odoo Operator | alpha *(default)* | 0.0.2 | 2026-06-08 |
 | `openclaw-operator` | OpenClaw Operator | stable *(default)* | 0.40.0 | 2026-09-07 |
 | `openebs` | OpenEBS | alpha *(default)* | 3.0.0 | 2026-06-08 |
